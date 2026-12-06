@@ -1,6 +1,6 @@
 """Collect recent posts + engagement of other magazines via Instagram Graph API Business Discovery.
 
-Env: IG_TOKEN (long-lived user or system-user token), IG_USER_ID (moreseoulmag's IG business user id)
+Env: IG_TOKEN (system-user token, no expiry). IG_USER_ID optional - found automatically via the token.
 Output: data/competitors/YYYY-MM-DD.json
 Shares/saves are owner-only, so they are not available for other accounts.
 """
@@ -18,10 +18,22 @@ def get(user_id, token, username):
         return json.load(r)["business_discovery"]
 
 
+def find_user_id(token):
+    url = f"{API}/me/accounts?" + urllib.parse.urlencode(
+        {"fields": "instagram_business_account{id,username}", "access_token": token})
+    with urllib.request.urlopen(url, timeout=30) as r:
+        for page in json.load(r).get("data", []):
+            ig = page.get("instagram_business_account") or {}
+            if ig.get("username") == "moreseoulmag" or ig.get("id"):
+                return ig["id"]
+    raise SystemExit("moreseoulmag Instagram account not found for this token")
+
+
 def main():
-    token, uid = os.environ.get("IG_TOKEN"), os.environ.get("IG_USER_ID")
-    if not token or not uid:
-        print("IG_TOKEN / IG_USER_ID not set - skipping"); return
+    token = os.environ.get("IG_TOKEN")
+    if not token:
+        print("IG_TOKEN not set - skipping"); return
+    uid = os.environ.get("IG_USER_ID") or find_user_id(token)
     kst = datetime.timezone(datetime.timedelta(hours=9))
     today = datetime.datetime.now(kst).date().isoformat()
     out = {"collected_at": datetime.datetime.now(kst).isoformat(), "accounts": {}}
