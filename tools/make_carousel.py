@@ -108,6 +108,13 @@ def slide(bg, s, lang, idx, total):
     cw = d.textlength(cat, font=cf)
     d.rectangle((M, y, M + cw + 32, y + 46), fill=ACCENT)
     d.text((M + 16, y + 7), cat, font=cf, fill="black")
+    if s.get("translations"):  # tell readers EN/JP/CN summaries are at the end
+        tf_ = font("bold", "ko", 24)
+        label = "EN · 日本語 · 中文 번역은 마지막 장에 →"
+        x0 = M + cw + 32 + 14
+        tw = d.textlength(label, font=tf_)
+        d.rounded_rectangle((x0, y, x0 + tw + 32, y + 46), radius=23, fill=(20, 20, 20), outline="white", width=2)
+        d.text((x0 + 16, y + 9), label, font=tf_, fill="white")
     y += 70
 
     for ln in head:
@@ -212,7 +219,8 @@ def build_v2(spec, out_dir, photo=None):
         return fallback
     bg = cover_fit(Image.open(photo)) if photo else load(spec["cover"]["ko"].get("photo"), mood_background(spec.get("seed", 7)), spec["cover"]["ko"].get("focus_y"), spec["cover"]["ko"].get("zoom", 1.0))
     cat, credit = spec["category"], spec.get("credit", "")
-    plan = [("cover", "ko", dict(spec["cover"]["ko"], category=cat, credit=credit))]
+    plan = [("cover", "ko", dict(spec["cover"]["ko"], category=cat, credit=credit,
+                                 translations=bool(spec.get("global"))))]
     plan += [("detail", "ko", x) for x in spec.get("details", [])]
     for lang in ("en", "ja", "zh"):
         if lang in spec.get("global", {}):
