@@ -139,8 +139,14 @@ def build(spec, out_dir, photo=None):
 # ---------- v2: cover + detail slides (richer carousel) ----------
 
 def detail_slide(bg, d_spec, lang, idx, total, category, credit):
-    base = bg.copy().filter(ImageFilter.GaussianBlur(28))
-    img = Image.blend(base, Image.new("RGB", (W, H), (10, 10, 12)), 0.78)
+    img = Image.blend(bg.copy(), Image.new("RGB", (W, H), (0, 0, 0)), 0.30)
+    # solid-ish dark panel behind the text block for readability
+    shade = Image.new("L", (W, H), 0); sd = ImageDraw.Draw(shade)
+    top = int(H * 0.30)
+    for y in range(top, H):
+        t = min(1.0, (y - top) / (H * 0.22))
+        sd.line((0, y, W, y), fill=int(238 * t))
+    img = Image.composite(Image.new("RGB", (W, H), (8, 8, 10)), img, shade)
     d = ImageDraw.Draw(img)
     d.text((M, 54), "MORE SEOUL", font=font("black", "en", 34), fill="white")
     d.text((W - M, 60), f"{lang.upper()}  {idx}/{total}", font=font("bold", "en", 24), fill="white", anchor="ra")
@@ -178,7 +184,7 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
         return y
     y0 = 0
     h = layout(False)
-    y0 = max(150, 150 + ((H - 150 - 120) - h) // 2)
+    y0 = max(150, H - 130 - h)  # anchor text block to the bottom, photo shows on top
     layout(True)
 
     ff = font("reg", "en", 22)
@@ -189,7 +195,14 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
 
 def build_v2(spec, out_dir, photo=None):
     os.makedirs(out_dir, exist_ok=True)
-    bg = cover_fit(Image.open(photo)) if photo else mood_background(spec.get("seed", 7))
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    def load(name, fallback):
+        if name:
+            fp = name if os.path.isabs(name) else os.path.join(root, "photos", name)
+            if os.path.exists(fp):
+                return cover_fit(Image.open(fp))
+        return fallback
+    bg = cover_fit(Image.open(photo)) if photo else load(spec["cover"]["ko"].get("photo"), mood_background(spec.get("seed", 7)))
     cat, credit = spec["category"], spec.get("credit", "")
     plan = [("cover", "ko", dict(spec["cover"]["ko"], category=cat, credit=credit))]
     plan += [("detail", "ko", x) for x in spec.get("details", [])]
@@ -198,7 +211,8 @@ def build_v2(spec, out_dir, photo=None):
             plan.append(("detail", lang, spec["global"][lang]))
     total, paths = len(plan), []
     for i, (kind, lang, s) in enumerate(plan, 1):
-        im = slide(bg, s, lang, i, total) if kind == "cover" else detail_slide(bg, s, lang, i, total, cat, credit)
+        sbg = load(s.get("photo"), bg) if kind == "detail" else bg
+        im = slide(bg, s, lang, i, total) if kind == "cover" else detail_slide(sbg, s, lang, i, total, cat, credit)
         p = os.path.join(out_dir, f"{spec['slug']}-{i:02d}-{lang}.jpg")
         im.save(p, "JPEG", quality=92); paths.append(p)
     return paths

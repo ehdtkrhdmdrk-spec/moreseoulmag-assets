@@ -1,12 +1,13 @@
 {
   "slug": "20261207-kpop-awards",
   "category": "K-POP",
-  "credit": "Source: CJ ENM, StarNews, KBS",
+  "credit": "Source: CJ ENM·StarNews·KBS / Photo: Unsplash",
   "seed": 21,
   "cover": {
     "ko": {
       "headline": "BTS 5관왕부터\n도쿄 국립경기장까지",
-      "summary": "2026 연말 K-POP 시상식, 지금까지의 결과와 남은 일정을 한 번에 정리했어요"
+      "summary": "2026 연말 K-POP 시상식, 지금까지의 결과와 남은 일정을 한 번에 정리했어요",
+      "photo": "kpop-cover--photo-1540039155733-5bb30b53aa14.jpg"
     }
   },
   "details": [
@@ -30,7 +31,8 @@
           "그룹상",
           "남자 BTS · 여자 IVE"
         ]
-      ]
+      ],
+      "photo": "kpop-trophy--photo-1578269174936-2709b6aeb913.jpg"
     },
     {
       "no": "02",
@@ -52,7 +54,8 @@
           "11.14–15 · 고척스카이돔",
           "멜론뮤직어워드(MMA)는 사상 처음 이틀에 걸쳐 열렸어요"
         ]
-      ]
+      ],
+      "photo": "kpop-rookie--photo-1459749411175-04bf5292ceea.jpg"
     },
     {
       "no": "03",
@@ -70,7 +73,8 @@
           "스타 킹",
           "임영웅"
         ]
-      ]
+      ],
+      "photo": "kpop-stage--photo-1470229722913-7c0e2dbbafd3.jpg"
     },
     {
       "no": "04",
@@ -88,7 +92,8 @@
           "COMMENT",
           "올해 대상, 누가 받아야 한다고 생각해요? 댓글로 알려주세요"
         ]
-      ]
+      ],
+      "photo": "kpop-tokyo--photo-1513407030348-c983a97b98d8.jpg"
     }
   ],
   "global": {
@@ -107,7 +112,8 @@
           "Next up",
           "KBS Music Bank Global Festival at Tokyo National Stadium, Dec 12–13 · Golden Disc Awards in Hanoi, Jan 9"
         ]
-      ]
+      ],
+      "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg"
     },
     "ja": {
       "title": "K-POP授賞式まとめ",
@@ -124,7 +130,8 @@
           "次は",
           "12/12–13 国立競技場でKBS「ミュージックバンク グローバルフェスティバル」、1/9 ハノイでゴールデンディスク"
         ]
-      ]
+      ],
+      "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg"
     },
     "zh": {
       "title": "K-POP颁奖季一次看",
@@ -141,7 +148,8 @@
           "接下来",
           "12/12–13 东京国立竞技场KBS音乐银行全球音乐节，1/9 河内金唱片奖"
         ]
-      ]
+      ],
+      "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg"
     }
   }
 }
