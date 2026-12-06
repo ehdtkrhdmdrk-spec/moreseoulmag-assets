@@ -153,7 +153,7 @@ def beat_track(seconds, path, sr=44100):
         w.writeframes((out * 32767).astype(np.int16).tobytes())
 
 
-def build(spec_path, out):
+def build(spec_path, out, music=True):
     spec = json.load(open(spec_path, encoding="utf-8"))
     r = spec["reel"]
     scenes = [dict(kind="hook", dur=BEAT * 6, photo=r["hook_photo"], fy=r.get("hook_focus_y"),
@@ -166,7 +166,12 @@ def build(spec_path, out):
                        credit=r.get("outro_credit", r.get("hook_credit")), lines=r["outro"]))
     total = sum(s["dur"] for s in scenes)
     audio = os.path.join(tempfile.mkdtemp(), "beat.wav")
-    beat_track(total, audio)
+    if music:
+        beat_track(total, audio)
+    else:  # silent track: operator adds a trending Instagram sound in-app
+        with wave.open(audio, 'wb') as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(44100)
+            w.writeframes(b'\x00\x00' * int(total * 44100))
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", audio,
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
@@ -195,4 +200,4 @@ def build(spec_path, out):
 
 
 if __name__ == "__main__":
-    print(build(sys.argv[1], sys.argv[2]))
+    print(build(sys.argv[1], sys.argv[2], music='--no-music' not in sys.argv))
