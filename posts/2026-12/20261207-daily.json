@@ -1,0 +1,83 @@
+{
+  "slug": "20261207-daily",
+  "category": "DAILY NEWS",
+  "credit": "Source: StarNews, Money Today, Korea Herald",
+  "seed": 33,
+  "cover": {
+    "ko": {
+      "headline": "12월 7일\n오늘의 K-뉴스 5",
+      "summary": "AAA 대상 3팀부터 지민의 신기록, 세븐·이다해 득녀 소식까지 넘겨서 확인하세요"
+    }
+  },
+  "details": [
+    {
+      "no": "01",
+      "title": "AAA 가수 대상, 에이티즈·라이즈·있지",
+      "body": [
+        ["에이티즈 · 올해의 앨범", "지난해에 이어 2년 연속 대상"],
+        ["라이즈 · 올해의 스테이지", "2년 연속 대상에 리스너스 초이스까지 2관왕"],
+        ["있지 · 올해의 뮤직 아이콘", "\"사랑하는 팬들 덕분에 선물 같은 한 해\""]
+      ]
+    },
+    {
+      "no": "02",
+      "title": "김선호·고윤정, 나란히 남녀주연상",
+      "body": [
+        ["'이 사랑 통역 되나요?'", "두 사람이 베스트 커플상에 이어 남녀주연상까지"],
+        ["고윤정", "아시아 셀러브리티상 포함 3관왕"],
+        ["임영웅", "인기투표로 정한 'AAA 2026 스타 킹'"]
+      ]
+    },
+    {
+      "no": "03",
+      "title": "AAA 둘째 날 주인공들",
+      "body": [
+        ["아시아 셀러브리티", "장원영 · 변우석"],
+        ["베스트 뮤지션 그룹", "QWER · 미야오"],
+        ["무대", "이틀간 10만 석 매진, 디즈니+로 전 세계 생중계"]
+      ]
+    },
+    {
+      "no": "04",
+      "title": "지민 'Who' 스트리밍 26억",
+      "body": [
+        ["아시아 아티스트 최초", "컬래버를 제외한 아시아 가수의 곡 중 처음 도달한 기록"],
+        ["CORTIS", "2nd EP 'Greengreen'이 빌보드 200에 재진입하며 통산 20주째 차트인"]
+      ]
+    },
+    {
+      "no": "05",
+      "title": "세븐♥이다해, 첫딸 출산",
+      "body": [
+        ["결혼 3년 만", "지난 5월 딸 임신 소식을 전한 지 약 반년 만의 출산 소식"],
+        ["COMMENT", "축하 메시지를 댓글로 남겨주세요"]
+      ]
+    }
+  ],
+  "global": {
+    "en": {
+      "title": "Today in K-culture · Dec 7",
+      "body": [
+        ["AAA 2026 Grand Prizes", "ATEEZ (Album), RIIZE (Stage), ITZY (Music Icon). Kim Seon-ho & Go Youn-jung took the top acting awards"],
+        ["Jimin", "\"Who\" hits 2.6B Spotify streams, a first for a solo song by an Asian artist"],
+        ["Se7en & Lee Da-hae", "Welcomed their first daughter"]
+      ]
+    },
+    "ja": {
+      "title": "今日のK-ニュース 12/7",
+      "body": [
+        ["AAA 2026 大賞", "ATEEZ・RIIZE・ITZY。キム・ソンホとコ・ユンジョンが主演賞をダブル受賞"],
+        ["ジミン", "「Who」がSpotify26億回再生、アジア歌手のソロ曲で初"],
+        ["SE7EN＆イ・ダヘ", "第一子となる女の子が誕生"]
+      ]
+    },
+    "zh": {
+      "title": "今日韩娱快讯 12/7",
+      "body": [
+        ["AAA 2026 大赏", "ATEEZ、RIIZE、ITZY获歌手大赏；金宣虎、高允贞同获男女主角奖"],
+        ["朴智旻", "《Who》Spotify播放破26亿，亚洲歌手个人歌曲首例"],
+        ["Se7en与李多海", "喜迎第一个女儿"]
+      ]
+    }
+  }
+}
