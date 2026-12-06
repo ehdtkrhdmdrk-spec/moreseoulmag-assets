@@ -45,8 +45,10 @@
 - 사진은 `photos/`에 저장, 각 장 `photo`, `photo_credit`(필요 시 `focus_y`, `zoom`) 지정
 
 ## 5-1. 릴스
-- 렌더: `python3 tools/make_reel.py <spec.json> <카드 폴더> <out.mp4>` (1080x1920, 약 15초, 무음 트랙)
-- 스펙에 `reel.hook`(상단 후킹 문구, 2줄)과 `reel.cta`를 넣는다.
+- 렌더: `python3 tools/make_reel.py <spec.json> <out.mp4>` (1080x1920, 약 15초, 120BPM 자체 제작 비트)
+- 매거진 릴스 스타일: 풀화면 사진 + 컷마다 줌 펀치 + 큰 자막(숫자는 노랑) + 상단 진행바 + 비트 맞춘 컷 전환
+- 구성: 후킹 3초(kicker + 2줄) → 항목별 2초(번호·제목·한 줄 부제) → 아웃트로 2.5초(저장·팔로우)
+- 스펙 `reel` 블록 형식은 tools/make_reel.py 상단 주석 참고. 자막은 카드 문장을 그대로 쓰지 말고 10~15자로 더 짧게.
 - 출력: `posts/YYYY-MM/YYYYMMDD-<slot>-reel/…mp4`, Buffer에 Instagram `reel`, `shouldShareToFeed: true`로 예약
 - 트렌딩 음원은 API로 넣을 수 없으므로, 필요하면 운영자가 게시 후 앱에서 추가한다.
 

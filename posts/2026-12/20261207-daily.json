@@ -200,7 +200,56 @@
     }
   },
   "reel": {
-    "hook": "950만 뷰 카리나 산타복,\n가격 보면 놀람",
-    "cta": "저장하고 @moreseoulmag 팔로우"
+    "kicker": "이번 주 품절템 TOP 5",
+    "hook": [
+      "950만 뷰 카리나 산타복,",
+      "가격 보면 놀람"
+    ],
+    "hook_photo": "daily-karina-santa--aespa-official.jpg",
+    "hook_credit": "aespa 공식 인스타그램",
+    "hook_focus_y": 0.3,
+    "items": [
+      {
+        "title": "950만 뷰 카리나 산타복",
+        "sub": "비매품이었는데 17만 원대 예약 판매",
+        "photo": "daily-karina-santa--aespa-official.jpg",
+        "credit": "aespa 공식 인스타그램",
+        "focus_y": 0.55
+      },
+      {
+        "title": "다이소 5000원 크리스마스",
+        "sub": "트리 대신 책 쌓기가 유행",
+        "photo": "daily-daiso--commons.jpg",
+        "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+        "focus_y": 0.45
+      },
+      {
+        "title": "액막이 명태 키링",
+        "sub": "29CM에서 29배 팔렸다",
+        "photo": "daily-charm29cm--29cm.jpg",
+        "credit": "29CM · 시텔리에 '액막이 명태 키링'",
+        "focus_y": 0.45
+      },
+      {
+        "title": "200만 원 패딩 대신",
+        "sub": "30만 원 듀프 패딩",
+        "photo": "daily-puffer--photo-1706765779494-2705542ebe74.jpg",
+        "credit": "Unsplash",
+        "focus_y": 0.45
+      },
+      {
+        "title": "편의점 화장품",
+        "sub": "다이소 다음은 GS25, 매출 2배",
+        "photo": "daily-gs25--commons.jpg",
+        "credit": "Ninanoday / Wikimedia Commons (CC0)",
+        "focus_y": 0.45
+      }
+    ],
+    "outro": [
+      "놓치기 전에 저장",
+      "@moreseoulmag 팔로우하고 매일 받아보기"
+    ],
+    "outro_photo": "daily-cover--photo-1763256340515-9a5603d4bc03.jpg",
+    "outro_credit": "Unsplash"
   }
 }
