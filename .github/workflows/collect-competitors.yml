@@ -14,8 +14,11 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - run: python3 tools/collect_youtube.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
       - run: |
           git config user.name moreseoulmag-bot
           git config user.email noreply@moreseoul.local
-          git add data/competitors || true
+          git add data || true
           git diff --cached --quiet || (git commit -m "competitor data $(date -u +%F)" && git push)
