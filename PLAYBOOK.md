@@ -54,6 +54,7 @@
 - 카드 스펙: `posts/YYYY-MM/YYYYMMDD-<slot>.json` (예시: `posts/2026-12/20261207-daily.json`)
 - 렌더: `python3 tools/make_carousel.py <spec.json> <out_dir>`
 - 구성: 한국어 표지 → 한국어 상세 3~5장 → OUTRO → 영어·일본어·중국어 요약 각 1장 (총 10장 이하)
+- 중국어는 대만·홍콩 독자 기준 **번체(대만식 표현)**로 쓴다. 예: 便利店→超商, 平替→平價替代
 - 사진은 `photos/`에 저장, 각 장 `photo`, `photo_credit`(필요 시 `focus_y`, `zoom`) 지정
 
 ## 5-1. 릴스

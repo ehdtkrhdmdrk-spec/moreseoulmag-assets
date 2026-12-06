@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, M = 1080, 1350, 72
 FONT_DIR = "/usr/share/fonts/opentype/noto"
-FACE = {"ja": 0, "ko": 1, "zh": 2, "en": 1}  # index inside Noto CJK .ttc
+FACE = {"ja": 0, "ko": 1, "zh": 3, "en": 1}  # zh = Traditional (TC) for Taiwan/HK readers  # index inside Noto CJK .ttc
 ACCENT = (255, 214, 0)
 
 
@@ -28,7 +28,15 @@ def wrap(draw, text, fnt, width, lang):
     out = []
     for para in text.split("\n"):
         # CJK without spaces (ja/zh) wraps per character; ko/en per word
-        units = re.findall(r"[A-Za-z0-9'\".,!?&-]+\s?|\s|.", para) if lang in ("ja", "zh") else para.split(" ")
+        units = re.findall(r"[A-Za-z0-9'\".,!?&%+-]+\s?|\s|.", para) if lang in ("ja", "zh") else para.split(" ")
+        if lang in ("ja", "zh"):  # kinsoku: never start a line with closing punctuation
+            merged = []
+            for u in units:
+                if merged and u[:1] in "，。、；：！？）」』%・ー…":
+                    merged[-1] += u
+                else:
+                    merged.append(u)
+            units = merged
         sep = "" if lang in ("ja", "zh") else " "
         cur = ""
         for u in units:
