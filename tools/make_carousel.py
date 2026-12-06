@@ -110,7 +110,7 @@ def slide(bg, s, lang, idx, total):
     d.text((M + 16, y + 7), cat, font=cf, fill="black")
     if s.get("translations"):  # tell readers EN/JP/CN summaries are at the end
         tf_ = font("bold", "ko", 24)
-        label = "EN · 日本語 · 中文 번역은 마지막 장에 →"
+        label = "Translations at the end · 翻訳は最後に · 翻译在最后 →"
         x0 = M + cw + 32 + 14
         tw = d.textlength(label, font=tf_)
         d.rounded_rectangle((x0, y, x0 + tw + 32, y + 46), radius=23, fill=(20, 20, 20), outline="white", width=2)
