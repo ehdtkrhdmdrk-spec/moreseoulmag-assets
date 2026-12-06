@@ -134,6 +134,78 @@ def build(spec, out_dir, photo=None):
     return paths
 
 
+
+
+# ---------- v2: cover + detail slides (richer carousel) ----------
+
+def detail_slide(bg, d_spec, lang, idx, total, category, credit):
+    base = bg.copy().filter(ImageFilter.GaussianBlur(28))
+    img = Image.blend(base, Image.new("RGB", (W, H), (10, 10, 12)), 0.78)
+    d = ImageDraw.Draw(img)
+    d.text((M, 54), "MORE SEOUL", font=font("black", "en", 34), fill="white")
+    d.text((W - M, 60), f"{lang.upper()}  {idx}/{total}", font=font("bold", "en", 24), fill="white", anchor="ra")
+
+    tf = font("black", lang, 72)
+    bf = font("reg", lang, 40)
+    kf = font("bold", lang, 38)
+    # measure, then centre the block vertically between header and footer
+    def layout(draw_it):
+        y = 0
+        if d_spec.get("no"):
+            if draw_it: d.text((M, y0 + y), d_spec["no"], font=font("black", "en", 130), fill=ACCENT)
+            y += 170
+        else:
+            cf = font("black", "en", 28); cw = d.textlength(category, font=cf)
+            if draw_it:
+                d.rectangle((M, y0 + y, M + cw + 34, y0 + y + 50), fill=ACCENT)
+                d.text((M + 17, y0 + y + 8), category, font=cf, fill="black")
+            y += 86
+        for ln in wrap(d, d_spec["title"], tf, W - 2 * M, lang):
+            if draw_it: d.text((M, y0 + y), ln, font=tf, fill="white")
+            y += int(tf.size * 1.25)
+        y += 26
+        if draw_it: d.line((M, y0 + y, M + 100, y0 + y), fill=ACCENT, width=6)
+        y += 54
+        for item in d_spec["body"]:
+            label, text = (item[0], item[1]) if isinstance(item, list) else (None, item)
+            if label:
+                if draw_it: d.text((M, y0 + y), label, font=kf, fill=ACCENT)
+                y += 58
+            for ln in wrap(d, text, bf, W - 2 * M - 10, lang):
+                if draw_it: d.text((M, y0 + y), ln, font=bf, fill=(235, 235, 235))
+                y += 60
+            y += 34
+        return y
+    y0 = 0
+    h = layout(False)
+    y0 = max(150, 150 + ((H - 150 - 120) - h) // 2)
+    layout(True)
+
+    ff = font("reg", "en", 22)
+    d.text((M, H - 70), credit, font=ff, fill=(150, 150, 150))
+    d.text((W - M, H - 70), "@moreseoulmag", font=font("bold", "en", 22), fill="white", anchor="ra")
+    return img
+
+
+def build_v2(spec, out_dir, photo=None):
+    os.makedirs(out_dir, exist_ok=True)
+    bg = cover_fit(Image.open(photo)) if photo else mood_background(spec.get("seed", 7))
+    cat, credit = spec["category"], spec.get("credit", "")
+    plan = [("cover", "ko", dict(spec["cover"]["ko"], category=cat, credit=credit))]
+    plan += [("detail", "ko", x) for x in spec.get("details", [])]
+    for lang in ("en", "ja", "zh"):
+        if lang in spec.get("global", {}):
+            plan.append(("detail", lang, spec["global"][lang]))
+    total, paths = len(plan), []
+    for i, (kind, lang, s) in enumerate(plan, 1):
+        im = slide(bg, s, lang, i, total) if kind == "cover" else detail_slide(bg, s, lang, i, total, cat, credit)
+        p = os.path.join(out_dir, f"{spec['slug']}-{i:02d}-{lang}.jpg")
+        im.save(p, "JPEG", quality=92); paths.append(p)
+    return paths
+
+
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1], encoding="utf-8"))
-    print("\n".join(build(spec, sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)))
+    photo = sys.argv[3] if len(sys.argv) > 3 else None
+    fn = build_v2 if "cover" in spec else build
+    print("\n".join(fn(spec, sys.argv[2], photo)))

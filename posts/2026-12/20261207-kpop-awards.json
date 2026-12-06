@@ -1,0 +1,143 @@
+{
+  "slug": "20261207-kpop-awards",
+  "category": "K-POP",
+  "credit": "Source: CJ ENM, Melon, AAA, KBS",
+  "seed": 21,
+  "cover": {
+    "ko": {
+      "headline": "BTS 5관왕부터\n도쿄 국립경기장까지",
+      "summary": "2026 연말 K-POP 시상식, 지금까지의 결과와 남은 일정을 한 번에 정리했어요"
+    }
+  },
+  "details": [
+    {
+      "no": "01",
+      "title": "MAMA, 주인공은 BTS",
+      "body": [
+        [
+          "11.20–21 · 교세라 돔 오사카",
+          "BTS가 올해의 가수·올해의 앨범을 포함해 5관왕"
+        ],
+        [
+          "올해의 노래",
+          "CORTIS"
+        ],
+        [
+          "팬스 초이스 오브 더 이어",
+          "ENHYPEN, 2년 연속 수상"
+        ],
+        [
+          "그룹상",
+          "남자 BTS · 여자 IVE"
+        ]
+      ]
+    },
+    {
+      "no": "02",
+      "title": "신인·솔로 부문 주인공은?",
+      "body": [
+        [
+          "MAMA 신인상",
+          "ALPHA DRIVE ONE · TUIDE"
+        ],
+        [
+          "MAMA 남자 가수상",
+          "연준"
+        ],
+        [
+          "MAMA 여자 가수상",
+          "소연"
+        ],
+        [
+          "11.14–15 · 고척스카이돔",
+          "멜론뮤직어워드(MMA)는 사상 처음 이틀에 걸쳐 열렸어요"
+        ]
+      ]
+    },
+    {
+      "no": "03",
+      "title": "AAA, 이틀 10만 석 매진",
+      "body": [
+        [
+          "12.5–6 · 대만 가오슝 국가체육장",
+          "장원영이 6년 연속 MC, 지창욱·성한빈·쯔위와 4인 체제"
+        ],
+        [
+          "결과는?",
+          "수상 결과는 내일 데일리 포스트에서 공개합니다"
+        ]
+      ]
+    },
+    {
+      "no": "04",
+      "title": "아직 남았다, 다음 무대",
+      "body": [
+        [
+          "12.12–13 · 도쿄 국립경기장",
+          "KBS 가요대축제 '뮤직뱅크 글로벌 페스티벌 인 재팬', 이틀간 25팀 출연"
+        ],
+        [
+          "2027.1.9 · 베트남 하노이",
+          "골든디스크 어워즈"
+        ],
+        [
+          "COMMENT",
+          "올해 대상, 누가 받아야 한다고 생각해요? 댓글로 알려주세요"
+        ]
+      ]
+    }
+  ],
+  "global": {
+    "en": {
+      "title": "K-pop awards so far",
+      "body": [
+        [
+          "MAMA · Nov 20–21, Osaka",
+          "BTS took 5 trophies incl. Artist & Album of the Year. CORTIS won Song of the Year, ENHYPEN Fans' Choice for the 2nd year"
+        ],
+        [
+          "AAA · Dec 5–6, Kaohsiung",
+          "100K seats sold out over two days"
+        ],
+        [
+          "Next up",
+          "KBS Music Bank Global Festival at Tokyo National Stadium, Dec 12–13 · Golden Disc Awards in Hanoi, Jan 9"
+        ]
+      ]
+    },
+    "ja": {
+      "title": "K-POP授賞式まとめ",
+      "body": [
+        [
+          "MAMA · 11/20–21 京セラドーム大阪",
+          "BTSが年間最優秀アーティスト・アルバムを含む5冠。年間最優秀楽曲はCORTIS、ENHYPENはファンズチョイス2年連続"
+        ],
+        [
+          "AAA · 12/5–6 台湾・高雄",
+          "2日間10万席が完売"
+        ],
+        [
+          "次は",
+          "12/12–13 国立競技場でKBS「ミュージックバンク グローバルフェスティバル」、1/9 ハノイでゴールデンディスク"
+        ]
+      ]
+    },
+    "zh": {
+      "title": "K-POP颁奖季一次看",
+      "body": [
+        [
+          "MAMA · 11/20–21 大阪京瓷巨蛋",
+          "BTS拿下年度歌手、年度专辑等5项大奖；年度歌曲CORTIS；ENHYPEN连续两年获粉丝选择奖"
+        ],
+        [
+          "AAA · 12/5–6 台湾高雄",
+          "两天10万席门票售罄"
+        ],
+        [
+          "接下来",
+          "12/12–13 东京国立竞技场KBS音乐银行全球音乐节，1/9 河内金唱片奖"
+        ]
+      ]
+    }
+  }
+}
