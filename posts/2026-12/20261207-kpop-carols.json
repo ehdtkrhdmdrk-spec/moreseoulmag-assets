@@ -1,12 +1,23 @@
 {
+  "slug": "20261207-kpop-carols",
   "category": "K-POP",
-  "date": "2026.12.07",
-  "kicker": "WINTER SPECIAL",
-  "headline": "올겨울 K-POP\n캐럴 시즌 개막",
-  "points": [
-    "TXT, 5년 만에 'Sweet Dreams' 정식 발매",
-    "효린 'My Santa' 공개",
-    "AKMU·에이핑크·NiziU·츄, 12월 8일까지 겨울 시즌송 릴레이"
-  ],
-  "source": "The Korea Times"
+  "credit": "Source: The Korea Times",
+  "slides": {
+    "ko": {
+      "headline": "올겨울 K-POP\n캐럴 시즌이 왔다",
+      "summary": "TXT 'Sweet Dreams' 5년 만의 정식 발매, 효린 'My Santa' 공개. AKMU·에이핑크·NiziU·츄도 12월 8일까지 시즌송 릴레이"
+    },
+    "en": {
+      "headline": "K-pop's carol\nseason is here",
+      "summary": "TXT officially releases \"Sweet Dreams\" 5 years later, Hyolyn drops \"My Santa\" — with AKMU, Apink, NiziU and Chuu following through Dec 8"
+    },
+    "ja": {
+      "headline": "K-POP\nクリスマスソング解禁",
+      "summary": "TXT「Sweet Dreams」が5年越しに正式リリース、ヒョリン「My Santa」も公開。AKMU、Apink、NiziU、チュウも12月8日まで続々"
+    },
+    "zh": {
+      "headline": "K-POP\n圣诞歌季来袭",
+      "summary": "TXT《Sweet Dreams》时隔五年正式发行，孝琳推出《My Santa》，AKMU、Apink、NiziU、Chuu也将在12月8日前陆续发布"
+    }
+  }
 }
