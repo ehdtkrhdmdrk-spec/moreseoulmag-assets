@@ -60,11 +60,13 @@ def mood_background(seed=7):
     return Image.blend(base, glow, 0.55)
 
 
-def cover_fit(img):
+def cover_fit(img, focus_y=None, zoom=1.0):
     img = img.convert("RGB")
-    s = max(W / img.width, H / img.height)
+    s = max(W / img.width, H / img.height) * zoom
     img = img.resize((int(img.width * s) + 1, int(img.height * s) + 1), Image.LANCZOS)
     l, t = (img.width - W) // 2, (img.height - H) // 3
+    if focus_y is not None:  # put the point of interest ~22% from the top
+        t = max(0, min(img.height - H, int(focus_y * img.height - 0.12 * H)))
     return img.crop((l, t, l + W, t + H))
 
 
@@ -115,8 +117,11 @@ def slide(bg, s, lang, idx, total):
         d.text((M, y), ln, font=sf, fill=(225, 225, 225)); y += sub_h
 
     # footer
-    ff = font("reg", "en", 22)
-    d.text((M, H - 70), s.get("credit", ""), font=ff, fill=(170, 170, 170))
+    ff = font("reg", "ko", 21)
+    src, _, ph = s.get("credit", "").partition("  |  ")
+    if ph:
+        d.text((M, H - 98), ph, font=ff, fill=(170, 170, 170))
+    d.text((M, H - 70), src, font=ff, fill=(170, 170, 170))
     d.text((W - M, H - 70), "@moreseoulmag", font=font("bold", "en", 22), fill="white", anchor="ra")
     return img
 
@@ -187,8 +192,11 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
     y0 = max(150, H - 130 - h)  # anchor text block to the bottom, photo shows on top
     layout(True)
 
-    ff = font("reg", "en", 22)
-    d.text((M, H - 70), credit, font=ff, fill=(150, 150, 150))
+    ff = font("reg", "ko", 21)
+    src, _, ph = credit.partition("  |  ")
+    if ph:
+        d.text((M, H - 98), ph, font=ff, fill=(150, 150, 150))
+    d.text((M, H - 70), src, font=ff, fill=(150, 150, 150))
     d.text((W - M, H - 70), "@moreseoulmag", font=font("bold", "en", 22), fill="white", anchor="ra")
     return img
 
@@ -196,11 +204,11 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
 def build_v2(spec, out_dir, photo=None):
     os.makedirs(out_dir, exist_ok=True)
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    def load(name, fallback):
+    def load(name, fallback, fy=None, zoom=1.0):
         if name:
             fp = name if os.path.isabs(name) else os.path.join(root, "photos", name)
             if os.path.exists(fp):
-                return cover_fit(Image.open(fp))
+                return cover_fit(Image.open(fp), fy, zoom)
         return fallback
     bg = cover_fit(Image.open(photo)) if photo else load(spec["cover"]["ko"].get("photo"), mood_background(spec.get("seed", 7)))
     cat, credit = spec["category"], spec.get("credit", "")
@@ -211,8 +219,12 @@ def build_v2(spec, out_dir, photo=None):
             plan.append(("detail", lang, spec["global"][lang]))
     total, paths = len(plan), []
     for i, (kind, lang, s) in enumerate(plan, 1):
-        sbg = load(s.get("photo"), bg) if kind == "detail" else bg
-        im = slide(bg, s, lang, i, total) if kind == "cover" else detail_slide(sbg, s, lang, i, total, cat, credit)
+        sbg = load(s.get("photo"), bg, s.get("focus_y"), s.get("zoom", 1.0)) if kind == "detail" else bg
+        pc = s.get("photo_credit") or (spec["cover"]["ko"].get("photo_credit") if kind == "cover" or not s.get("photo") else None)
+        cr = credit + (f"  |  Photo: {pc}" if pc else "")
+        if kind == "cover":
+            s = dict(s, credit=cr)
+        im = slide(bg, s, lang, i, total) if kind == "cover" else detail_slide(sbg, s, lang, i, total, cat, cr)
         p = os.path.join(out_dir, f"{spec['slug']}-{i:02d}-{lang}.jpg")
         im.save(p, "JPEG", quality=92); paths.append(p)
     return paths
