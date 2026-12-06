@@ -1,0 +1,1 @@
+# moreseoulmag-assets
