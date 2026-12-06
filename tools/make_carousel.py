@@ -210,7 +210,7 @@ def build_v2(spec, out_dir, photo=None):
             if os.path.exists(fp):
                 return cover_fit(Image.open(fp), fy, zoom)
         return fallback
-    bg = cover_fit(Image.open(photo)) if photo else load(spec["cover"]["ko"].get("photo"), mood_background(spec.get("seed", 7)))
+    bg = cover_fit(Image.open(photo)) if photo else load(spec["cover"]["ko"].get("photo"), mood_background(spec.get("seed", 7)), spec["cover"]["ko"].get("focus_y"), spec["cover"]["ko"].get("zoom", 1.0))
     cat, credit = spec["category"], spec.get("credit", "")
     plan = [("cover", "ko", dict(spec["cover"]["ko"], category=cat, credit=credit))]
     plan += [("detail", "ko", x) for x in spec.get("details", [])]
