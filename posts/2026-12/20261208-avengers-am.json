@@ -1,58 +1,72 @@
 {
  "slug": "20261208-avengers-am",
  "reel": {
-  "kicker": "한국 반응 vs 해외 반응 · 결론은 끝에",
+  "kicker": "어벤져스 내한 · 해외 반응은 끝에",
   "hook": [
-   "단청 입은 토르 망치",
-   "한국은 '별로'?"
+   "영화 속 토르 딸",
+   "헴스워스 진짜 딸이래"
   ],
-  "hook_en": "Thor's hammer in Korean dancheong — hit or miss?",
-  "hook_photo": "avg-presscon--marvelkorea.jpg",
+  "hook_en": "Thor's daughter is played by Hemsworth's real daughter",
+  "hook_photo": "avg-trio--marvelkorea.jpg",
   "hook_credit": "Marvel Korea 공식 인스타그램",
-  "hook_focus_y": 0.6,
+  "hook_focus_y": 0.2,
   "items": [
    {
-    "title": "어제 기자간담회 선물",
-    "sub": "단청 묠니르·스톰브레이커·둠 마스크",
-    "en": "Gifts: dancheong Mjolnir, Stormbreaker & Doom mask",
-    "photo": "avg-presscon--marvelkorea.jpg",
-    "credit": "Marvel Korea 공식 인스타그램",
-    "focus_y": 0.75
-   },
-   {
-    "no": "한국 반응",
-    "title": "\"나만 별로였던 거 아니네\"",
-    "sub": "현장 영상 댓글 호불호",
-    "en": "Korean comments: 'So it's not just me…'",
-    "photo": "avg-doom-still--marvelkorea.jpg",
-    "credit": "Marvel Korea 공식 인스타그램",
-    "focus_y": 0.5
-   },
-   {
-    "no": "해외 반응",
-    "title": "대만 TVBS: '반색'",
-    "sub": "두 크리스가 선물 받고 기뻐했다고 보도",
-    "en": "Taiwan TVBS: the Chrises loved the gifts",
+    "title": "\"실제 내 딸이 토르의 딸로\"",
+    "sub": "더 성숙하고 냉정해진 토르 예고",
+    "en": "'My daughter plays Thor's daughter' — Hemsworth",
     "photo": "avg-trio--marvelkorea.jpg",
     "credit": "Marvel Korea 공식 인스타그램",
-    "focus_y": 0.2
+    "focus_y": 0.15
+   },
+   {
+    "title": "\"우리 둘 다 아빠가 됐다\"",
+    "sub": "2012년 첫 어벤져스 이후 달라진 것",
+    "en": "'We both became dads since 2012'",
+    "photo": "avg-presscon--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.55
+   },
+   {
+    "title": "에반스가 오래 망설인 이유",
+    "sub": "\"이전 엔딩이 너무 훌륭했다\"",
+    "en": "Evans: 'The last ending was so good, I hesitated'",
+    "photo": "avg-trio--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.85
+   },
+   {
+    "title": "예매 4일 만에 50만 장",
+    "sub": "12월 16일 한국이 세계 최초 개봉",
+    "en": "500K pre-sales in 4 days, Korea opens first",
+    "photo": "avg-main-poster--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.45
    },
    {
     "no": "해외 반응",
-    "title": "일본: '한국에 강림'",
-    "sub": "시네마투데이 현장 사진 특집",
-    "en": "Japan: 'The Avengers descend on Korea'",
+    "title": "일본: '14년의 감회'",
+    "sub": "오리콘, 헴스워스 딸 출연도 크게 보도",
+    "en": "Japan's Oricon: '14 years since the first Avengers'",
     "photo": "avg-doom-poster--marvelkorea.jpg",
     "credit": "Marvel Korea 공식 인스타그램",
     "focus_y": 0.35
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만: '마블 팬 소리 질러'",
+    "sub": "TVBS·LINE TODAY 내한 특집",
+    "en": "Taiwan: 'Marvel fans, scream!' — LINE TODAY",
+    "photo": "avg-doom-still--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.5
    }
   ],
   "outro": [
-   "너는 갖고 싶어? O/X",
-   "마블 좋아하는 친구한테 보내기"
+   "개봉 첫날 같이 갈 친구한테 보내기",
+   "팔로우하면 매일 K이슈 해외 반응"
   ],
-  "outro_en": "Would you want one? Send to a Marvel friend",
-  "outro_photo": "avg-presscon--marvelkorea.jpg",
-  "outro_focus_y": 0.6
+  "outro_en": "Follow for daily K-buzz & global reactions",
+  "outro_photo": "avg-doom-poster--marvelkorea.jpg"
  }
 }
