@@ -198,7 +198,7 @@
     }
   },
   "reel": {
-    "kicker": "이번 주 품절템 TOP 5",
+    "kicker": "이번 주 품절템 TOP 5 · 해외 반응은 끝에",
     "hook": [
       "950만 뷰 카리나 산타복,",
       "가격 보면 놀람"
@@ -214,15 +214,6 @@
         "credit": "aespa 공식 인스타그램",
         "focus_y": 0.55,
         "en": "Not for sale before — now ₩170K on pre-order"
-      },
-      {
-        "title": "카리나 산타복, 해외에서도",
-        "sub": "직캠, 해외 팬 계정 타고 확산",
-        "en": "Fans abroad: \"watched it on repeat all day\"",
-        "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
-        "credit": "Unsplash",
-        "focus_y": 0.5,
-        "no": "해외 반응"
       },
       {
         "title": "다이소 5000원 크리스마스",
@@ -255,6 +246,24 @@
         "credit": "Ninanoday / Wikimedia Commons (CC0)",
         "focus_y": 0.45,
         "en": "Convenience-store cosmetics sales doubled"
+      },
+      {
+        "no": "해외 반응",
+        "title": "해외 매체도 주목",
+        "sub": "직캠 600만 뷰, 호주·영문 매체 보도",
+        "en": "Fancams hit 6M views, covered by overseas media",
+        "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
+        "credit": "Unsplash",
+        "focus_y": 0.5
+      },
+      {
+        "no": "해외 반응",
+        "title": "드레스 정체는 베트남 브랜드",
+        "sub": "해외서도 선주문 열풍",
+        "en": "The dress? A Vietnamese brand — pre-orders surge",
+        "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
+        "credit": "Unsplash",
+        "focus_y": 0.35
       }
     ],
     "outro": [

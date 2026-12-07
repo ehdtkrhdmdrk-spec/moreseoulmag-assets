@@ -1,12 +1,12 @@
 {
  "slug": "20261207-kpop-awards",
  "category": "K-POP",
- "credit": "Source: CJ ENM·StarNews·KBS·Korea Times·Malay Mail·自由時報·TVBS",
+ "credit": "Source: CJ ENM·StarNews·KBS·스포츠경향·Korea Times·Malay Mail·25ans(Yahoo! JAPAN)·IBTimes·自由時報·TVBS·創新聞",
  "seed": 21,
  "cover": {
   "ko": {
-   "headline": "연말 시상식,\n이것만 보면 끝",
-   "summary": "BTS 5관왕부터 2년 연속 대상까지, MAMA·MMA·AAA 결과와 남은 무대 총정리",
+   "headline": "연말 시상식 결과,\n해외 반응은 끝에",
+   "summary": "BTS 5관왕부터 2년 연속 대상까지 MAMA·MMA·AAA 총정리, 일본·대만·해외 매체 반응은 마지막 장에 →",
    "photo": "kpop-bts-mama--bts-official.jpg",
    "photo_credit": "BTS 공식 인스타그램"
   }
@@ -102,29 +102,55 @@
   },
   {
    "no": "05",
-   "title": "해외 반응: 오사카·가오슝이 들썩",
+   "title": "해외 반응 ① MAMA 편",
    "body": [
     [
-     "오사카 MAMA",
-     "이틀간 약 9만 명 방문, 220개 넘는 지역에 생중계"
+     "일본 매체 25ans",
+     "일본인 멤버는 일본어로, 다른 아티스트도 여러 언어로 감사 인사. '진심이 전해졌다'는 호평"
     ],
     [
-     "말레이시아 매체",
-     "'BTS는 여전히 K팝 최강자' 평가"
+     "말레이시아 매체 Malay Mail",
+     "'BTS는 여전히 K팝 최강자, CORTIS는 커리어 전환점'"
     ],
     [
-     "대만 가오슝 AAA",
-     "10만 석이 일반 예매 10분 만에 매진, 호텔 투숙률 95% 넘어"
+     "해외 팬 의견 분분",
+     "BTS 'SWIM' 대신 CORTIS 'REDRED'가 올해의 노래로 뽑히자 결과를 두고 갑론을박"
     ],
     [
-     "대만 네티즌 웃음 터진 장면",
-     "한국 스타 음료를 원숭이가 채가 '완벽한 현지 체험'"
+     "해외 매체가 짚은 점",
+     "대상 4개가 모두 하이브 계열 아티스트에게"
+    ]
+   ],
+   "photo": "kpop-kyocera--commons.jpg",
+   "photo_credit": "redlegsfan21 / Wikimedia Commons (CC BY-SA 2.0)",
+   "tip_label": "FACT",
+   "tip": "하이브 계열은 최근 9년간 MAMA 대상 36개 중 30개를 가져갔어요"
+  },
+  {
+   "no": "06",
+   "title": "해외 반응 ② AAA 대만 편",
+   "body": [
+    [
+     "매진",
+     "10만 석이 일반 예매 10분 만에 매진"
+    ],
+    [
+     "경제 효과",
+     "관광 산출 4억 대만달러(약 180억 원) 추산, 호텔 투숙률 95% 넘어"
+    ],
+    [
+     "현지 화제",
+     "변우석이 들른 버블티 가게 매출 2배 / 한국 스타 음료 채간 원숭이에 '완벽한 현지 체험'"
+    ],
+    [
+     "홈그라운드 MC",
+     "트와이스 쯔위가 고향 대만에서 첫 대형 시상식 진행, 관객 환호"
     ]
    ],
    "photo": "kpop-stage--photo-1470229722913-7c0e2dbbafd3.jpg",
    "photo_credit": "Unsplash",
    "tip_label": "WHY IT'S HOT",
-   "tip": "변우석이 들른 가오슝 흑당 버블티 가게는 매출이 2배로 뛰었어요"
+   "tip": "대만 밴드 고오인(告五人)은 수상 무대에서 '가오슝의 목소리!'라고 외쳤어요"
   },
   {
    "title": "올해 대상, 누구 줄래?",
@@ -206,7 +232,7 @@
   }
  },
  "reel": {
-  "kicker": "연말 시상식 총정리",
+  "kicker": "연말 시상식 총정리 · 해외 반응은 끝에",
   "hook": [
    "BTS 5관왕부터",
    "AAA까지 한 번에 정리"
@@ -254,9 +280,18 @@
    },
    {
     "no": "해외 반응",
+    "title": "대상 4개 모두 하이브",
+    "sub": "해외 매체·팬 의견 분분",
+    "en": "All 4 grand prizes went to HYBE acts — fans divided",
+    "photo": "kpop-kyocera--commons.jpg",
+    "credit": "redlegsfan21 / Wikimedia Commons (CC BY-SA 2.0)",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
     "title": "가오슝 10만 석 10분 매진",
-    "sub": "호텔 투숙률 95% 넘었다",
-    "en": "Kaohsiung: 100K seats sold out in 10 minutes",
+    "sub": "버블티 가게 매출 2배까지",
+    "en": "Taiwan: 100K seats gone in 10 min, boba sales doubled",
     "photo": "kpop-stage--photo-1470229722913-7c0e2dbbafd3.jpg",
     "credit": "Unsplash",
     "focus_y": 0.5
