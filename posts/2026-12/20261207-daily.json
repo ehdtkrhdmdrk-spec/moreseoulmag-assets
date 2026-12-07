@@ -212,35 +212,40 @@
         "sub": "비매품이었는데 17만 원대 예약 판매",
         "photo": "daily-karina-santa--aespa-official.jpg",
         "credit": "aespa 공식 인스타그램",
-        "focus_y": 0.55
+        "focus_y": 0.55,
+        "en": "Not for sale before — now ₩170K on pre-order"
       },
       {
         "title": "다이소 5000원 크리스마스",
         "sub": "트리 대신 책 쌓기가 유행",
         "photo": "daily-daiso--commons.jpg",
         "credit": "Wikimedia Commons (CC BY-SA 3.0)",
-        "focus_y": 0.45
+        "focus_y": 0.45,
+        "en": "Daiso's ₩5,000 Christmas: book trees are in"
       },
       {
         "title": "액막이 명태 키링",
         "sub": "29CM에서 29배 팔렸다",
         "photo": "daily-charm29cm--29cm.jpg",
         "credit": "29CM · 시텔리에 '액막이 명태 키링'",
-        "focus_y": 0.45
+        "focus_y": 0.45,
+        "en": "Lucky pollock keyrings sold 29x more"
       },
       {
         "title": "200만 원 패딩 대신",
         "sub": "30만 원 듀프 패딩",
         "photo": "daily-puffer--photo-1706765779494-2705542ebe74.jpg",
         "credit": "Unsplash",
-        "focus_y": 0.45
+        "focus_y": 0.45,
+        "en": "Skip the ₩2M puffer: the ₩300K dupe"
       },
       {
         "title": "편의점 화장품",
         "sub": "다이소 다음은 GS25, 매출 2배",
         "photo": "daily-gs25--commons.jpg",
         "credit": "Ninanoday / Wikimedia Commons (CC0)",
-        "focus_y": 0.45
+        "focus_y": 0.45,
+        "en": "Convenience-store cosmetics sales doubled"
       }
     ],
     "outro": [
@@ -248,6 +253,8 @@
       "@moreseoulmag 팔로우하고 매일 받아보기"
     ],
     "outro_photo": "daily-cover--photo-1763256340515-9a5603d4bc03.jpg",
-    "outro_credit": "Unsplash"
+    "outro_credit": "Unsplash",
+    "hook_en": "Karina's 9.5M-view Santa outfit — wait for the price",
+    "outro_en": "Follow for daily K-trends in EN/JP/中文"
   }
 }

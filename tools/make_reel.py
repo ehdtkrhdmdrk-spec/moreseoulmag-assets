@@ -8,7 +8,8 @@ Spec needs a "reel" block:
     "kicker": "이번 주 품절템 TOP 5",
     "hook": ["950만 뷰 카리나 산타복", "가격 보면 놀람"],
     "hook_photo": "file.jpg", "hook_credit": "...", "hook_focus_y": 0.2,
-    "items": [{"title": "...", "sub": "...", "photo": "...", "credit": "...", "focus_y": 0.3}],
+    "hook_en": "optional English line", "outro_en": "...",
+    "items": [{"title": "...", "sub": "...", "en": "optional English line", "photo": "...", "credit": "...", "focus_y": 0.3}],
     "outro": ["놓치기 전에 저장", "@moreseoulmag 팔로우"]
   }
 
@@ -157,13 +158,13 @@ def build(spec_path, out, music=True):
     spec = json.load(open(spec_path, encoding="utf-8"))
     r = spec["reel"]
     scenes = [dict(kind="hook", dur=BEAT * 6, photo=r["hook_photo"], fy=r.get("hook_focus_y"),
-                   credit=r.get("hook_credit"), lines=r["hook"], kicker=r.get("kicker"))]
+                   credit=r.get("hook_credit"), lines=r["hook"], kicker=r.get("kicker"), en=r.get("hook_en"))]
     for i, it in enumerate(r["items"], 1):
         scenes.append(dict(kind="item", dur=BEAT * 4, photo=it["photo"], fy=it.get("focus_y"),
-                           credit=it.get("credit"), title=it["title"], sub=it.get("sub", ""), no=f"{i:02d}"))
+                           credit=it.get("credit"), title=it["title"], sub=it.get("sub", ""), no=f"{i:02d}", en=it.get("en")))
     scenes.append(dict(kind="outro", dur=BEAT * 5, photo=r.get("outro_photo", r["hook_photo"]),
                        fy=r.get("outro_focus_y", r.get("hook_focus_y")),
-                       credit=r.get("outro_credit", r.get("hook_credit")), lines=r["outro"]))
+                       credit=r.get("outro_credit", r.get("hook_credit")), lines=r["outro"], en=r.get("outro_en")))
     total = sum(s["dur"] for s in scenes)
     audio = os.path.join(tempfile.mkdtemp(), "beat.wav")
     if music:
@@ -184,13 +185,16 @@ def build(spec_path, out, music=True):
             t = f / FPS
             fr = shade(bg_frame(img, s.get("fy"), t, s["dur"]), 1.2 if s["kind"] == "outro" else 1.0)
             if s["kind"] == "hook":
-                layer = text_layer([(x, 116, "black") for x in s["lines"]], t, 1060, kicker=s["kicker"])
+                lines = [(x, 116, "black") for x in s["lines"]]
             elif s["kind"] == "item":
                 lines = [(s["title"], 100, "black")] + ([(s["sub"], 62, "bold")] if s["sub"] else [])
-                layer = text_layer(lines, t, 1000, number=s["no"])
             else:
                 lines = [(s["lines"][0], 112, "black")] + [(x, 66, "bold") for x in s["lines"][1:]]
-                layer = text_layer(lines, t, 1120)
+            if s.get("en"):  # English subtitle line for foreign viewers
+                lines = lines + [(s["en"], 46, "reg")]
+            y0 = {"hook": 1060, "item": 1000}.get(s["kind"], 1120) - (40 if s.get("en") else 0)
+            layer = text_layer(lines, t, y0, kicker=s.get("kicker") if s["kind"] == "hook" else None,
+                               number=s.get("no") if s["kind"] == "item" else None)
             fr = fr.convert("RGBA"); fr.alpha_composite(layer)
             fr = chrome(fr.convert("RGB"), (elapsed + t) / total, s.get("credit"), t)
             ff.stdin.write(fr.tobytes())
