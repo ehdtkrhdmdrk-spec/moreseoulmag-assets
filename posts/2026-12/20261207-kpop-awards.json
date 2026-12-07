@@ -34,7 +34,9 @@
         ]
       ],
       "photo": "kpop-kyocera--commons.jpg",
-      "photo_credit": "redlegsfan21 / Wikimedia Commons (CC BY-SA 2.0)"
+      "photo_credit": "redlegsfan21 / Wikimedia Commons (CC BY-SA 2.0)",
+      "tip_label": "TIP",
+      "tip": "전체 수상자 명단은 MAMA 공식 홈페이지에서 확인할 수 있어요"
     },
     {
       "no": "02",
@@ -51,14 +53,12 @@
         [
           "MAMA 여자 가수상",
           "소연"
-        ],
-        [
-          "11.14–15 · 고척스카이돔",
-          "멜론뮤직어워드(MMA)는 사상 처음 이틀에 걸쳐 열렸어요"
         ]
       ],
       "photo": "kpop-gocheok--commons.jpg",
-      "photo_credit": "Trainholic / Wikimedia Commons (CC BY-SA 4.0)"
+      "photo_credit": "Trainholic / Wikimedia Commons (CC BY-SA 4.0)",
+      "tip_label": "FUN FACT",
+      "tip": "멜론뮤직어워드(MMA)는 올해 사상 처음 이틀(11.14–15 고척스카이돔)에 걸쳐 열렸어요"
     },
     {
       "no": "03",
@@ -70,7 +70,7 @@
         ],
         [
           "배우 부문",
-          "김선호·고윤정 남녀주연상, 고윤정 3관왕"
+          "김선호·고윤정 남녀주연상"
         ],
         [
           "스타 킹",
@@ -78,7 +78,9 @@
         ]
       ],
       "photo": "kpop-kaohsiung--commons.jpg",
-      "photo_credit": "Smartway777 / Wikimedia Commons (CC BY-SA 3.0)"
+      "photo_credit": "Smartway777 / Wikimedia Commons (CC BY-SA 3.0)",
+      "tip_label": "WHY IT'S HOT",
+      "tip": "고윤정은 이번 AAA에서만 3관왕"
     },
     {
       "no": "04",
@@ -86,7 +88,7 @@
       "body": [
         [
           "12.12–13 · 도쿄 국립경기장",
-          "KBS 가요대축제 '뮤직뱅크 글로벌 페스티벌 인 재팬', 이틀간 25팀 출연"
+          "KBS 가요대축제 '뮤직뱅크 글로벌 페스티벌 인 재팬'"
         ],
         [
           "2027.1.9 · 베트남 하노이",
@@ -94,7 +96,9 @@
         ]
       ],
       "photo": "kpop-tokyostadium--commons.jpg",
-      "photo_credit": "Dick Thomas Johnson / Wikimedia Commons (CC BY 2.0)"
+      "photo_credit": "Dick Thomas Johnson / Wikimedia Commons (CC BY 2.0)",
+      "tip_label": "TIP",
+      "tip": "도쿄 무대는 이틀간 25팀 출연. 출연진은 KBS 공식 채널에서 확인"
     },
     {
       "title": "올해 대상, 누구 줄래?",

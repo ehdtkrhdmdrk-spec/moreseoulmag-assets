@@ -26,13 +26,15 @@
           "원래 비매품이었지만 전 세계 문의가 쏟아지자 브랜드가 예약 판매를 결정"
         ],
         [
-          "품절 대란 예고",
-          "17만 원대 가격에 벌써부터 관심 집중"
+          "가격",
+          "17만 원대 예약 판매"
         ]
       ],
       "photo": "daily-karina-santa--aespa-official.jpg",
       "photo_credit": "aespa 공식 인스타그램",
-      "focus_y": 0.2
+      "focus_y": 0.2,
+      "tip_label": "WHY IT'S HOT",
+      "tip": "아이돌 무대 의상이 팬 문의만으로 실제 판매까지 이어진 경우"
     },
     {
       "no": "02",
@@ -48,7 +50,9 @@
         ]
       ],
       "photo": "daily-daiso--commons.jpg",
-      "photo_credit": "Wikimedia Commons (CC BY-SA 3.0)"
+      "photo_credit": "Wikimedia Commons (CC BY-SA 3.0)",
+      "tip_label": "TIP",
+      "tip": "따라 하기: 다이소 털실 + 오르골, 집에 있는 책을 쌓고 전구만 두르면 끝"
     },
     {
       "no": "03",
@@ -60,15 +64,13 @@
         ],
         [
           "29CM",
-          "1~10월 액막이 상품 판매량 전년 대비 29배, 소금단지 거래액 18배"
-        ],
-        [
-          "연말 완판",
-          "'돈달력'도 품절"
+          "1~10월 액막이 상품 판매량 전년 대비 29배"
         ]
       ],
       "photo": "daily-charm29cm--29cm.jpg",
-      "photo_credit": "29CM · 시텔리에 '액막이 명태 키링'"
+      "photo_credit": "29CM · 시텔리에 '액막이 명태 키링'",
+      "tip_label": "WHY IT'S HOT",
+      "tip": "소금단지 거래액 18배, '돈달력'까지 품절. 키링 하나로 끝나지 않는 연말 트렌드"
     },
     {
       "no": "04",
@@ -77,14 +79,12 @@
         [
           "마시모두띠 패딩",
           "200만 원대 막스마라와 비슷하다는 입소문에 온·오프라인 품절"
-        ],
-        [
-          "듀프란?",
-          "유명 브랜드와 디자인은 비슷하고 가격은 저렴한 대체 상품"
         ]
       ],
       "photo": "daily-puffer--photo-1706765779494-2705542ebe74.jpg",
-      "photo_credit": "Unsplash"
+      "photo_credit": "Unsplash",
+      "tip_label": "WHAT'S DUPE",
+      "tip": "듀프: 유명 브랜드와 디자인은 비슷하고 가격은 저렴한 대체 상품"
     },
     {
       "no": "05",
@@ -95,10 +95,6 @@
           "1~11월 소용량 뷰티 매출이 전년보다 93.1% 증가"
         ],
         [
-          "세븐일레븐",
-          "뷰티 매출의 62%가 10~30대"
-        ],
-        [
           "COMMENT",
           "편의점에서 산 최애 화장품은? 댓글로 알려주세요"
         ]
@@ -106,7 +102,9 @@
       "photo": "daily-gs25--commons.jpg",
       "photo_credit": "Ninanoday / Wikimedia Commons (CC0)",
       "focus_y": 0.45,
-      "zoom": 1.8
+      "zoom": 1.8,
+      "tip_label": "WHY IT'S HOT",
+      "tip": "세븐일레븐 뷰티 매출의 62%가 10~30대. 편의점이 새 뷰티 매장이 되는 중"
     },
     {
       "title": "놓치기 전에 저장해두세요",
