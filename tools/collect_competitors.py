@@ -6,7 +6,7 @@ Shares/saves are owner-only, so they are not available for other accounts.
 """
 import datetime, json, os, sys, urllib.parse, urllib.request
 
-ACCOUNTS = ["eyesmag", "dailyfashion_news", "fastpapermag", "dailybeauty.drop"]
+ACCOUNTS = ["eyesmag", "dailyfashion_news", "fastpapermag", "dailybeauty.drop", "moreseoulmag"]
 API = "https://graph.facebook.com/v25.0"
 FIELDS = "id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count,view_count,reposts_count"
 
