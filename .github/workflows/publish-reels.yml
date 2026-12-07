@@ -1,0 +1,35 @@
+name: publish-reels
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # every 10 min; publishes approved reels whose time has come
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "publish | search | trending"
+        default: publish
+      query:
+        description: "search keyword (search mode)"
+        default: ""
+permissions:
+  contents: write
+concurrency: publish-reels
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: skip if nothing queued
+        id: q
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && ! ls queue/reels/*.json >/dev/null 2>&1; then echo "skip=1" >> $GITHUB_OUTPUT; fi
+      - if: steps.q.outputs.skip != '1'
+        run: python3 tools/publish_reels.py "${{ github.event.inputs.mode || 'publish' }}" "${{ github.event.inputs.query }}"
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - if: steps.q.outputs.skip != '1'
+        run: |
+          git config user.name moreseoulmag-bot
+          git config user.email noreply@moreseoul.local
+          git add queue data/audio || true
+          git diff --cached --quiet || (git commit -m "reels publish $(date -u +%FT%H%M)" && git pull --rebase && git push)

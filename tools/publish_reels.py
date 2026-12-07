@@ -1,0 +1,116 @@
+"""Publish approved Reels with Instagram audio via the Graph API (Content Publishing + Audio API).
+
+Modes:
+  python3 tools/publish_reels.py publish            # publish every approved queue/reels/*.json whose publish_at has passed
+  python3 tools/publish_reels.py search "<query>"   # search audio (music + original_sound), save data/audio/search-*.json
+  python3 tools/publish_reels.py trending           # trending audio (no query)
+
+Queue file (queue/reels/<name>.json), written by Claude only after the operator says OK:
+  {"publish_at": "2026-12-08T08:00:00+09:00", "video_url": "<raw.githubusercontent commit-SHA url>",
+   "caption": "...", "approved": true,
+   "audio_id": "<id from search>"            # or "audio_search": "aespa Kiss N Tell" (first music hit is used)
+   "audio_volume": 100, "video_volume": 1}   # our videos are silent, so the music carries the reel
+Needs IG_TOKEN with instagram_basic + instagram_content_publish (Facebook Login). IG_USER_ID optional.
+"""
+import datetime, glob, json, os, shutil, sys, time, urllib.parse, urllib.request, urllib.error
+
+API = "https://graph.facebook.com/v25.0"
+KST = datetime.timezone(datetime.timedelta(hours=9))
+
+
+def call(method, path, params):
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{path}"
+    req = urllib.request.Request(url + ("" if method == "POST" else "?" + data.decode()),
+                                 data=data if method == "POST" else None, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{method} {path}: {e.code} {e.read().decode()[:500]}")
+
+
+def user_id(token):
+    if os.environ.get("IG_USER_ID"):
+        return os.environ["IG_USER_ID"]
+    for page in call("GET", "me/accounts", {"fields": "instagram_business_account{id,username}", "access_token": token}).get("data", []):
+        ig = page.get("instagram_business_account") or {}
+        if ig.get("id"):
+            return ig["id"]
+    raise SystemExit("Instagram account not found for this token")
+
+
+def search(token, uid, query=None):
+    out = {}
+    for t in ("music", "original_sound"):
+        p = {"audio_type": t, "user_id": uid, "access_token": token}
+        if query:
+            p["search_query"] = query
+        try:
+            out[t] = call("GET", "ig_audio", p).get("audio", [])
+        except RuntimeError as e:
+            out[t] = {"error": str(e)}
+    return out
+
+
+def publish_one(token, uid, job):
+    audio_id = job.get("audio_id")
+    if not audio_id and job.get("audio_search"):
+        hits = search(token, uid, job["audio_search"]).get("music") or []
+        if isinstance(hits, list) and hits:
+            audio_id = hits[0]["audio_id"]
+            job["audio_used"] = {k: hits[0].get(k) for k in ("audio_id", "title", "display_artist")}
+    params = {"media_type": "REELS", "video_url": job["video_url"], "caption": job.get("caption", ""),
+              "share_to_feed": "true", "access_token": token}
+    if audio_id:
+        params["audio_configuration"] = json.dumps({"audio_id": audio_id,
+                                                    "audio_volume": job.get("audio_volume", 100),
+                                                    "video_volume": job.get("video_volume", 1)})
+    cid = call("POST", f"{uid}/media", params)["id"]
+    for _ in range(60):  # wait for Instagram to process the video (up to ~10 min)
+        st = call("GET", cid, {"fields": "status_code,status", "access_token": token})
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"container {cid}: {st}")
+        time.sleep(10)
+    mid = call("POST", f"{uid}/media_publish", {"creation_id": cid, "access_token": token})["id"]
+    info = call("GET", mid, {"fields": "permalink,media_audio_type", "access_token": token})
+    return {"media_id": mid, "audio_id": audio_id, **info}
+
+
+def main():
+    token = os.environ.get("IG_TOKEN")
+    if not token:
+        print("IG_TOKEN not set - skipping"); return
+    uid = user_id(token)
+    mode = sys.argv[1] if len(sys.argv) > 1 else "publish"
+    now = datetime.datetime.now(KST)
+    if mode in ("search", "trending"):
+        q = sys.argv[2] if mode == "search" and len(sys.argv) > 2 else None
+        res = search(token, uid, q)
+        p = f"data/audio/search-{now:%Y%m%d-%H%M}.json"
+        json.dump({"query": q, "at": now.isoformat(), "results": res}, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(p); return
+    for f in sorted(glob.glob("queue/reels/*.json")):
+        job = json.load(open(f, encoding="utf-8"))
+        if not job.get("approved") or job.get("result"):
+            continue
+        if datetime.datetime.fromisoformat(job["publish_at"]) > now:
+            continue
+        try:
+            job["result"] = publish_one(token, uid, job)
+            job["published_at"] = datetime.datetime.now(KST).isoformat()
+        except Exception as e:  # keep the job for retry, record the error
+            job["last_error"] = f"{datetime.datetime.now(KST).isoformat()} {e}"
+            job["attempts"] = job.get("attempts", 0) + 1
+            if job["attempts"] >= 3:
+                job["approved"] = False  # stop retrying; Claude reports it
+        json.dump(job, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        if job.get("result"):
+            shutil.move(f, os.path.join("queue/reels/done", os.path.basename(f)))
+        print(f, job.get("result") or job.get("last_error"))
+
+
+if __name__ == "__main__":
+    main()
