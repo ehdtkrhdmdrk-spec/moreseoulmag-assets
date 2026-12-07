@@ -5,7 +5,13 @@
   "ja": "クリス・エヴァンス ヘムズワース 韓国 アベンジャーズ",
   "zh": "克里斯伊凡 克里斯漢斯沃 韓國 復仇者聯盟",
   "published_after_days": 5,
-  "ko": "어벤져스 둠스데이 내한 해외반응"
+  "ko": "어벤져스 둠스데이 내한 해외반응",
+  "ja_social": "アベンジャーズ ヘムズワース 来韓",
+  "ptt_q": "復仇者聯盟",
+  "ptt_boards": [
+   "KoreaStar",
+   "movie"
+  ]
  },
  {
   "slug": "blue-road",
@@ -13,6 +19,14 @@
   "ja": "ブルーロード 永山瑛太 ソン・ソック Netflix",
   "zh": "罪藍之路 孫錫久 永山瑛太",
   "published_after_days": 14,
-  "ko": "푸른길 일본반응 해외반응"
+  "ko": "푸른길 일본반응 해외반응",
+  "ja_social": "ブルーロード 永山瑛太",
+  "ptt_q": "罪藍之路",
+  "ptt_boards": [
+   "KoreaDrama",
+   "KoreaStar"
+  ],
+  "filmarks_q": "ブルーロード 永山瑛太",
+  "tudum_title": "The Blue Road"
  }
 ]

@@ -17,8 +17,8 @@ YT = "https://www.googleapis.com/youtube/v3/"
 LOCALES = {"ko": ("ko", "KR", "KR:ko"), "en": ("en-US", "US", "US:en"), "ja": ("ja", "JP", "JP:ja"), "zh": ("zh-TW", "TW", "TW:zh-Hant")}
 
 
-def get(url, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+def get(url, timeout=30, headers=None):
+    req = urllib.request.Request(url, headers=dict({"User-Agent": UA}, **(headers or {})))
     for wait in (0, 8, 20):  # 429(요청 과다)면 잠시 쉬고 재시도
         time.sleep(wait)
         try:
@@ -89,6 +89,72 @@ def reddit(query):
             for c in d["data"]["children"]]
 
 
+def find_key(o, key, out):
+    if isinstance(o, dict):
+        if key in o:
+            out.append(o)
+        for v in o.values():
+            find_key(v, key, out)
+    elif isinstance(o, list):
+        for v in o:
+            find_key(v, key, out)
+    return out
+
+
+def yahoo_realtime(query):
+    """Yahoo! JAPAN リアルタイム検索: 일본 X(트위터) 공개 글 모음. 좋아요·RT 순으로 정렬."""
+    html = get("https://search.yahoo.co.jp/realtime/search?" + urllib.parse.urlencode({"p": query, "ei": "UTF-8"})).decode("utf-8", "ignore")
+    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html, re.S)
+    if not m:
+        return {"error": "no __NEXT_DATA__"}
+    posts = find_key(json.loads(m.group(1)), "displayText", [])
+    out = [{"text": re.sub(r"<[^>]+>", "", p.get("displayText", ""))[:200], "likes": p.get("likesCount", 0),
+            "rt": p.get("rtCount", 0), "at": p.get("createdAt")} for p in posts]
+    seen, res = set(), []
+    for x in sorted(out, key=lambda x: -((x["likes"] or 0) + (x["rt"] or 0))):
+        if x["text"] not in seen:
+            seen.add(x["text"]); res.append(x)
+    return res[:12]
+
+
+def ptt(query, boards):
+    """PTT(대만) 게시판 검색: 제목·추천수(推)·날짜. 본문 댓글은 가져오지 않는다."""
+    out = {}
+    for b in boards:
+        html = get("https://www.ptt.cc/bbs/%s/search?q=%s" % (b, urllib.parse.quote(query)), headers={"Cookie": "over18=1"}).decode("utf-8", "ignore")
+        rows = []
+        for blk in re.findall(r'<div class="r-ent">(.*?)</div>\s*</div>', html, re.S):
+            ti = re.search(r'<a href="(/bbs/[^"]+)">([^<]+)</a>', blk)
+            nr = re.search(r'<div class="nrec">(?:<span[^>]*>([^<]*)</span>)?', blk)
+            dt = re.search(r'<div class="date">\s*([^<]+)</div>', blk)
+            if ti:
+                rows.append({"title": ti.group(2).strip(), "push": (nr.group(1) if nr and nr.group(1) else "0"),
+                             "date": dt.group(1).strip() if dt else None, "url": "https://www.ptt.cc" + ti.group(1)})
+        out[b] = rows[:10]
+    return out
+
+
+def filmarks(query):
+    """Filmarks(일본) 검색 첫 결과의 평점·리뷰 수(best effort)."""
+    html = get("https://filmarks.com/search/dramas?q=" + urllib.parse.quote(query)).decode("utf-8", "ignore")
+    m = re.search(r'href="(/dramas/\d+/\d+)"', html)
+    if not m:
+        return {"error": "no result"}
+    page = get("https://filmarks.com" + m.group(1)).decode("utf-8", "ignore")
+    title = re.search(r"<title>([^<]+)</title>", page)
+    score = re.search(r'c2-rating-l__text">\s*([\d.]+)', page) or re.search(r'"ratingValue":\s*"?([\d.]+)', page)
+    cnt = re.search(r'"ratingCount":\s*"?(\d+)', page) or re.search(r'"reviewCount":\s*"?(\d+)', page)
+    return {"url": "https://filmarks.com" + m.group(1), "title": title.group(1)[:80] if title else None,
+            "score": score.group(1) if score else None, "count": cnt.group(1) if cnt else None}
+
+
+def tudum(title):
+    """Netflix Tudum 한국 TOP10 페이지에서 해당 작품 주변 텍스트(순위·주간 시청)."""
+    html = get("https://www.netflix.com/tudum/top10/south-korea").decode("utf-8", "ignore")
+    i = html.find(title)
+    return {"found": i >= 0, "snippet": re.sub(r"<[^>]+>", " ", html[max(0, i - 200): i + 600])[:500] if i >= 0 else None}
+
+
 def main():
     key = os.environ.get("YT_API_KEY")
     topics = json.load(open("data/reactions/topics.json", encoding="utf-8"))
@@ -113,6 +179,14 @@ def main():
             res["reddit"] = reddit(t.get("en", ""))
         except Exception as e:
             res["reddit"] = {"error": str(e)[:200]}
+        for name, fn in (("yahoo_realtime_jp", lambda: yahoo_realtime(t["ja_social"] if t.get("ja_social") else t.get("ja", ""))),
+                         ("ptt_tw", lambda: ptt(t.get("ptt_q") or t.get("zh", ""), t.get("ptt_boards", ["KoreaDrama", "KoreaStar"]))),
+                         ("filmarks_jp", lambda: filmarks(t["filmarks_q"]) if t.get("filmarks_q") else {"skipped": True}),
+                         ("tudum_kr", lambda: tudum(t["tudum_title"]) if t.get("tudum_title") else {"skipped": True})):
+            try:
+                res[name] = fn()
+            except Exception as e:
+                res[name] = {"error": str(e)[:200]}
         os.makedirs("data/reactions", exist_ok=True)
         p = f"data/reactions/{today}-{re.sub(r'[^a-z0-9-]', '', t['slug'])}.json"
         json.dump(res, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
