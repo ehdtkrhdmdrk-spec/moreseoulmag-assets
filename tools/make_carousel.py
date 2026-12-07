@@ -131,13 +131,7 @@ def slide(bg, s, lang, idx, total):
     for ln in sub:
         d.text((M, y), ln, font=sf, fill=(225, 225, 225)); y += sub_h
 
-    # footer
-    ff = font("reg", "ko", 21)
-    src, _, ph = s.get("credit", "").partition("  |  ")
-    if ph:
-        d.text((M, H - 98), ph, font=ff, fill=(170, 170, 170))
-    d.text((M, H - 70), src, font=ff, fill=(170, 170, 170))
-    d.text((W - M, H - 70), "@moreseoulmag", font=font("bold", "en", 22), fill="white", anchor="ra")
+    footer(d, s.get("credit", ""))
     return img
 
 
@@ -177,7 +171,15 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
     # measure, then centre the block vertically between header and footer
     def layout(draw_it):
         y = 0
-        if d_spec.get("no"):
+        if d_spec.get("stat"):  # one clear focal point: the key number
+            sf_ = font("black", "en" if d_spec["stat"].isascii() else lang, 150)
+            if draw_it:
+                d.text((M, y0 + y), d_spec["stat"], font=sf_, fill=ACCENT)
+                sw = d.textlength(d_spec["stat"], font=sf_)
+                if d_spec.get("stat_label"):
+                    d.text((M + sw + 24, y0 + y + 95), d_spec["stat_label"], font=font("bold", lang, 34), fill="white")
+            y += 185
+        elif d_spec.get("no"):
             if draw_it: d.text((M, y0 + y), d_spec["no"], font=font("black", "en", 130), fill=ACCENT)
             y += 170
         else:
@@ -201,19 +203,37 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
                 if draw_it: d.text((M, y0 + y), ln, font=bf, fill=(235, 235, 235))
                 y += 60
             y += 34
+        if d_spec.get("tip"):  # "why it matters / tip" box adds substance
+            tl = font("black", "en", 24); tb = font("bold", lang, 34)
+            lines = wrap(d, d_spec["tip"], tb, W - 2 * M - 60, lang)
+            bh = 64 + len(lines) * 50
+            if draw_it:
+                d.rounded_rectangle((M, y0 + y, W - M, y0 + y + bh), radius=18, fill=(34, 32, 20), outline=ACCENT, width=2)
+                d.text((M + 28, y0 + y + 18), d_spec.get("tip_label", "WHY IT'S HOT"), font=tl, fill=ACCENT)
+                for i, ln in enumerate(lines):
+                    d.text((M + 28, y0 + y + 56 + i * 50), ln, font=tb, fill="white")
+            y += bh + 20
         return y
     y0 = 0
     h = layout(False)
     y0 = max(150, H - 130 - h)  # anchor text block to the bottom, photo shows on top
     layout(True)
 
-    ff = font("reg", "ko", 21)
-    src, _, ph = credit.partition("  |  ")
-    if ph:
-        d.text((M, H - 98), ph, font=ff, fill=(150, 150, 150))
-    d.text((M, H - 70), src, font=ff, fill=(150, 150, 150))
-    d.text((W - M, H - 70), "@moreseoulmag", font=font("bold", "en", 22), fill="white", anchor="ra")
+    footer(d, credit)
     return img
+
+
+def footer(d, credit):
+    """Quiet footer: tiny photo credit only. Full sources are collected on the last slide."""
+    ff = font("reg", "ko", 17)
+    if isinstance(credit, dict):  # last slide: all sources together
+        lines = [w for ln in credit["lines"] for w in wrap(d, ln, ff, W - 2 * M - 230, "en")]
+        y = H - 58 - 26 * (len(lines) - 1)
+        for ln in lines:
+            d.text((M, y), ln, font=ff, fill=(140, 140, 140)); y += 26
+    elif credit:
+        d.text((M, H - 58), credit, font=ff, fill=(125, 125, 125))
+    d.text((W - M, H - 62), "@moreseoulmag", font=font("bold", "en", 22), fill="white", anchor="ra")
 
 
 def build_v2(spec, out_dir, photo=None):
@@ -234,10 +254,15 @@ def build_v2(spec, out_dir, photo=None):
         if lang in spec.get("global", {}):
             plan.append(("detail", lang, spec["global"][lang]))
     total, paths = len(plan), []
+    photo_credits = []
+    for kind, lang, s in plan:
+        pc = s.get("photo_credit") or (spec["cover"]["ko"].get("photo_credit") if kind == "cover" else None)
+        if pc and pc not in photo_credits: photo_credits.append(pc)
+    all_sources = {"lines": ([f"Source: {credit.replace('Source: ', '')}"] if credit else []) + ([f"Photo: {', '.join(photo_credits)}"] if photo_credits else [])}
     for i, (kind, lang, s) in enumerate(plan, 1):
         sbg = load(s.get("photo"), bg, s.get("focus_y"), s.get("zoom", 1.0)) if kind == "detail" else bg
         pc = s.get("photo_credit") or (spec["cover"]["ko"].get("photo_credit") if kind == "cover" or not s.get("photo") else None)
-        cr = credit + (f"  |  Photo: {pc}" if pc else "")
+        cr = all_sources if i == total else (f"Photo: {pc}" if pc else "")
         if kind == "cover":
             s = dict(s, credit=cr)
         im = slide(bg, s, lang, i, total) if kind == "cover" else detail_slide(sbg, s, lang, i, total, cat, cr)
