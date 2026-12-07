@@ -165,57 +165,52 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
     d.text((M, 54), "MORE SEOUL", font=font("black", "en", 34), fill="white")
     d.text((W - M, 60), f"{lang.upper()}  {idx}/{total}", font=font("bold", "en", 24), fill="white", anchor="ra")
 
-    tf = font("black", lang, 72)
-    bf = font("reg", lang, 40)
-    kf = font("bold", lang, 38)
+    scale = d_spec.get("_scale", 1.0)
+    tf = font("black", lang, int(72 * scale))
+    bf = font("reg", lang, int(40 * scale))
+    kf = font("bold", lang, int(38 * scale))
     # measure, then centre the block vertically between header and footer
     def layout(draw_it):
         y = 0
-        if d_spec.get("stat"):  # one clear focal point: the key number
-            sf_ = font("black", "en" if d_spec["stat"].isascii() else lang, 150)
-            if draw_it:
-                d.text((M, y0 + y), d_spec["stat"], font=sf_, fill=ACCENT)
-                sw = d.textlength(d_spec["stat"], font=sf_)
-                if d_spec.get("stat_label"):
-                    d.text((M + sw + 24, y0 + y + 95), d_spec["stat_label"], font=font("bold", lang, 34), fill="white")
-            y += 185
-        elif d_spec.get("no"):
+        if d_spec.get("no"):
             if draw_it: d.text((M, y0 + y), d_spec["no"], font=font("black", "en", 130), fill=ACCENT)
-            y += 170
+            y += int(170 * scale)
         else:
             cf = font("black", "en", 28); cw = d.textlength(category, font=cf)
             if draw_it:
                 d.rectangle((M, y0 + y, M + cw + 34, y0 + y + 50), fill=ACCENT)
                 d.text((M + 17, y0 + y + 8), category, font=cf, fill="black")
-            y += 86
+            y += int(86 * scale)
         for ln in wrap(d, d_spec["title"], tf, W - 2 * M, lang):
             if draw_it: d.text((M, y0 + y), ln, font=tf, fill="white")
             y += int(tf.size * 1.25)
-        y += 26
+        y += int(26 * scale)
         if draw_it: d.line((M, y0 + y, M + 100, y0 + y), fill=ACCENT, width=6)
-        y += 54
+        y += int(54 * scale)
         for item in d_spec["body"]:
             label, text = (item[0], item[1]) if isinstance(item, list) else (None, item)
             if label:
                 if draw_it: d.text((M, y0 + y), label, font=kf, fill=ACCENT)
-                y += 58
+                y += int(58 * scale)
             for ln in wrap(d, text, bf, W - 2 * M - 10, lang):
                 if draw_it: d.text((M, y0 + y), ln, font=bf, fill=(235, 235, 235))
-                y += 60
-            y += 34
+                y += int(60 * scale)
+            y += int(34 * scale)
         if d_spec.get("tip"):  # "why it matters / tip" box adds substance
-            tl = font("black", "en", 24); tb = font("bold", lang, 34)
+            tl = font("black", "en", 24); tb = font("bold", lang, int(34 * scale))
             lines = wrap(d, d_spec["tip"], tb, W - 2 * M - 60, lang)
-            bh = 64 + len(lines) * 50
+            bh = int((64 + len(lines) * 50) * scale)
             if draw_it:
                 d.rounded_rectangle((M, y0 + y, W - M, y0 + y + bh), radius=18, fill=(34, 32, 20), outline=ACCENT, width=2)
                 d.text((M + 28, y0 + y + 18), d_spec.get("tip_label", "WHY IT'S HOT"), font=tl, fill=ACCENT)
                 for i, ln in enumerate(lines):
-                    d.text((M + 28, y0 + y + 56 + i * 50), ln, font=tb, fill="white")
+                    d.text((M + 28, y0 + y + int((56 + i * 50) * scale)), ln, font=tb, fill="white")
             y += bh + 20
         return y
     y0 = 0
     h = layout(False)
+    if h > H - 130 - 150 and scale > 0.75:  # too much text: shrink fonts slightly and re-render
+        return detail_slide(bg, dict(d_spec, _scale=round(scale - 0.06, 2)), lang, idx, total, category, credit)
     y0 = max(150, H - 130 - h)  # anchor text block to the bottom, photo shows on top
     layout(True)
 
