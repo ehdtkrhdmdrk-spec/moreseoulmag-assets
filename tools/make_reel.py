@@ -159,9 +159,12 @@ def build(spec_path, out, music=True):
     r = spec["reel"]
     scenes = [dict(kind="hook", dur=BEAT * 6, photo=r["hook_photo"], fy=r.get("hook_focus_y"),
                    credit=r.get("hook_credit"), lines=r["hook"], kicker=r.get("kicker"), en=r.get("hook_en"))]
-    for i, it in enumerate(r["items"], 1):
+    i = 0
+    for it in r["items"]:
+        if "no" not in it:  # items with their own label (e.g. "해외 반응") don't take a number
+            i += 1
         scenes.append(dict(kind="item", dur=BEAT * 4, photo=it["photo"], fy=it.get("focus_y"),
-                           credit=it.get("credit"), title=it["title"], sub=it.get("sub", ""), no=f"{i:02d}", en=it.get("en")))
+                           credit=it.get("credit"), title=it["title"], sub=it.get("sub", ""), no=it.get("no", f"{i:02d}"), en=it.get("en")))
     scenes.append(dict(kind="outro", dur=BEAT * 5, photo=r.get("outro_photo", r["hook_photo"]),
                        fy=r.get("outro_focus_y", r.get("hook_focus_y")),
                        credit=r.get("outro_credit", r.get("hook_credit")), lines=r["outro"], en=r.get("outro_en")))
