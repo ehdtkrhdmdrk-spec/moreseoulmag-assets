@@ -1,0 +1,298 @@
+{
+ "slug": "20261208-avengers",
+ "category": "MOVIE",
+ "seed": 31,
+ "credit": "Source: 월트디즈니 컴퍼니 코리아·톱스타뉴스·팬마음·오리콘뉴스·산요신문·시네마투데이·TVBS·LINE TODAY·Korea Herald·Korea JoongAng Daily·시사위크 유튜브",
+ "cover": {
+  "ko": {
+   "headline": "어벤져스 보러 갈 거면\n저장: 체크 7",
+   "summary": "세계 최초 개봉일부터 오늘 그린카펫 생중계까지, 일본·대만 반응은 마지막 장에 →",
+   "photo": "avg-presscon--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램",
+   "focus_y": 0.55,
+   "reaction": true
+  }
+ },
+ "details": [
+  {
+   "no": "01",
+   "title": "12월 16일, 한국이 세계 최초",
+   "body": [
+    [
+     "개봉",
+     "12월 16일(수), 전 세계에서 한국이 가장 먼저"
+    ],
+    [
+     "연출",
+     "'엔드게임' 루소 형제"
+    ],
+    [
+     "빌런",
+     "로버트 다우니 주니어가 닥터 둠으로"
+    ]
+   ],
+   "photo": "avg-doom-poster--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램",
+   "focus_y": 0.3,
+   "tip_label": "TIP",
+   "tip": "같은 날 tvN '유 퀴즈'에 두 크리스 출연분이 방송돼요"
+  },
+  {
+   "no": "02",
+   "title": "오늘 밤 7시 30분, 그린카펫",
+   "body": [
+    [
+     "장소",
+     "서울 장충체육관 (3호선 동대입구역)"
+    ],
+    [
+     "시간",
+     "7시 사전 행사 · 7시 30분 본행사"
+    ],
+    [
+     "못 갔다면",
+     "현장은 당첨자만, 대신 온라인 생중계"
+    ]
+   ],
+   "photo": "avg-doom-still--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램",
+   "tip_label": "TIP",
+   "tip": "생중계 알림은 마블 코리아 공식 SNS에서 확인하세요"
+  },
+  {
+   "no": "03",
+   "title": "누가 왔나",
+   "body": [
+    [
+     "크리스 에반스",
+     "11년 만의 한국 방문"
+    ],
+    [
+     "크리스 헴스워스",
+     "마블 영화 홍보로는 첫 공식 내한"
+    ],
+    [
+     "케빈 파이기",
+     "마블 스튜디오 사장도 동행"
+    ]
+   ],
+   "photo": "avg-trio--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램",
+   "focus_y": 0.3,
+   "tip_label": "WHY IT'S HOT",
+   "tip": "기자간담회에서 단청 무늬 묠니르·스톰브레이커·닥터 둠 마스크를 선물받았어요"
+  },
+  {
+   "no": "04",
+   "title": "보러 가기 전 체크",
+   "body": [
+    [
+     "아이맥스",
+     "이번엔 국내 아이맥스 상영 없음"
+    ],
+    [
+     "예매",
+     "오픈일 미정 · 역대 시리즈는 개봉 6~12일 전에 열림"
+    ],
+    [
+     "관람가",
+     "12세 이상"
+    ]
+   ],
+   "photo": "avg-doom-poster--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램",
+   "focus_y": 0.35,
+   "tip_label": "TIP",
+   "tip": "예매 오픈 공지가 뜨면 알려드릴게요 — 팔로우해두세요"
+  },
+  {
+   "no": "해외 반응",
+   "title": "① 일본·대만 매체는?",
+   "body": [
+    [
+     "일본 오리콘·산요신문",
+     "'어벤져스' 이후 14년, 두 크리스의 감회를 크게 보도"
+    ],
+    [
+     "일본 시네마투데이",
+     "'한국에 강림'이라는 제목으로 현장 사진 특집"
+    ],
+    [
+     "대만 TVBS",
+     "단청 망치·둠 마스크를 받고 반색했다고 보도"
+    ],
+    [
+     "대만 LINE TODAY",
+     "'마블 팬들 소리 질러!' 내한 영상 소개"
+    ]
+   ],
+   "photo": "avg-doom-still--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램",
+   "tip_label": "인사이트",
+   "tip": "영어권 매체는 '왜 한국이 세계 최초인가'를 짚었어요 (Korea Herald)"
+  },
+  {
+   "no": "해외 반응",
+   "title": "② 단청 무기, 한국 반응은 '갈림'",
+   "body": [
+    {
+     "quote": "나만 별로라고 생각한 거 아니었네",
+     "cc": "KR",
+     "who": "유튜브 시사위크 현장 영상 댓글"
+    },
+    [
+     "시사위크 현장 영상",
+     "댓글 대부분이 '흠…' — 디자인 호불호"
+    ],
+    {
+     "quote": "단청 망치·둠 마스크 받고 반색",
+     "cc": "TW",
+     "who": "대만 TVBS 뉴스 헤드라인"
+    }
+   ],
+   "photo": "avg-doom-still--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램",
+   "tip_label": "인사이트",
+   "tip": "해외 매체는 '한국식 선물'로 반겼고, 국내 댓글은 디자인 호불호가 갈렸어요"
+  },
+  {
+   "title": "너는 단청 망치, 갖고 싶어?",
+   "body": [
+    [
+     "COMMENT",
+     "O / X로 답해줘"
+    ],
+    [
+     "SEND",
+     "같이 보러 갈 친구한테 이 체크리스트 보내기"
+    ],
+    [
+     "FOLLOW",
+     "K이슈의 해외 반응까지, 팔로우하면 매일"
+    ]
+   ],
+   "photo": "avg-doom-poster--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램"
+  }
+ ],
+ "global": {
+  "en": {
+   "title": "Avengers: Doomsday hits Korea first",
+   "body": [
+    [
+     "Dec 16",
+     "World's first release is in Korea"
+    ],
+    [
+     "Tonight 7:30 pm KST",
+     "Green carpet at Jangchung Arena, streamed online"
+    ],
+    [
+     "Korean fans say",
+     "The dancheong-painted Mjolnir split opinions — 'not for me' vs 'love the Korean touch'"
+    ]
+   ],
+   "photo": "avg-doom-poster--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램"
+  },
+  "ja": {
+   "title": "『アベンジャーズ』韓国が世界最速",
+   "body": [
+    [
+     "12/16",
+     "世界最速公開は韓国"
+    ],
+    [
+     "今夜19:30",
+     "奨忠体育館でグリーンカーペット、オンライン生中継"
+    ],
+    [
+     "韓国の反応",
+     "丹青（タンチョン）柄のムジョルニアは賛否両論"
+    ]
+   ],
+   "photo": "avg-doom-poster--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램"
+  },
+  "zh": {
+   "title": "《復仇者聯盟5》韓國全球首映",
+   "body": [
+    [
+     "12/16",
+     "全球最早在韓國上映"
+    ],
+    [
+     "今晚19:30",
+     "奬忠體育館綠毯活動，線上直播"
+    ],
+    [
+     "韓國網友反應",
+     "丹青彩繪雷神鎚評價兩極"
+    ]
+   ],
+   "photo": "avg-doom-poster--marvelkorea.jpg",
+   "photo_credit": "Marvel Korea 공식 인스타그램"
+  }
+ },
+ "reel": {
+  "kicker": "어벤져스 내한 · 해외 반응은 끝에",
+  "hook": [
+   "결론: 어벤져스",
+   "세계 최초는 한국"
+  ],
+  "hook_en": "Avengers: Doomsday opens in Korea first",
+  "hook_photo": "avg-trio--marvelkorea.jpg",
+  "hook_credit": "Marvel Korea 공식 인스타그램",
+  "hook_focus_y": 0.2,
+  "items": [
+   {
+    "title": "12월 16일 개봉",
+    "sub": "미국보다 먼저 한국",
+    "en": "Dec 16 — Korea before the US",
+    "photo": "avg-main-poster--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.45
+   },
+   {
+    "title": "오늘 밤 7시 30분",
+    "sub": "장충체육관 그린카펫 · 온라인 생중계",
+    "en": "Tonight 7:30 pm: green carpet, streamed live",
+    "photo": "avg-doom-still--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.5
+   },
+   {
+    "title": "에반스 11년 만",
+    "sub": "헴스워스는 마블 홍보 첫 내한",
+    "en": "Evans back after 11 years, Hemsworth's first Marvel visit",
+    "photo": "avg-presscon--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.6
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본: '14년의 감회'",
+    "sub": "오리콘·산요신문 크게 보도",
+    "en": "Japan: '14 years since Avengers' — Oricon",
+    "photo": "avg-doom-poster--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.35
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만: '마블 팬 소리 질러'",
+    "sub": "TVBS·LINE TODAY 내한 특집",
+    "en": "Taiwan: 'Marvel fans, scream!' — LINE TODAY",
+    "photo": "avg-trio--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.75
+   }
+  ],
+  "outro": [
+   "오늘 밤 같이 볼 친구 소환",
+   "팔로우하면 매일 K이슈 해외 반응"
+  ],
+  "outro_en": "Follow for daily K-buzz & global reactions",
+  "outro_photo": "avg-doom-poster--marvelkorea.jpg"
+ }
+}

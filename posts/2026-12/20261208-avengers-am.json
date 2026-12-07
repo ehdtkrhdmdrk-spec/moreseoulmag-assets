@@ -1,0 +1,58 @@
+{
+ "slug": "20261208-avengers-am",
+ "reel": {
+  "kicker": "한국 반응 vs 해외 반응 · 결론은 끝에",
+  "hook": [
+   "단청 입은 토르 망치",
+   "한국은 '별로'?"
+  ],
+  "hook_en": "Thor's hammer in Korean dancheong — hit or miss?",
+  "hook_photo": "avg-presscon--marvelkorea.jpg",
+  "hook_credit": "Marvel Korea 공식 인스타그램",
+  "hook_focus_y": 0.6,
+  "items": [
+   {
+    "title": "어제 기자간담회 선물",
+    "sub": "단청 묠니르·스톰브레이커·둠 마스크",
+    "en": "Gifts: dancheong Mjolnir, Stormbreaker & Doom mask",
+    "photo": "avg-presscon--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.75
+   },
+   {
+    "no": "한국 반응",
+    "title": "\"나만 별로였던 거 아니네\"",
+    "sub": "현장 영상 댓글 호불호",
+    "en": "Korean comments: 'So it's not just me…'",
+    "photo": "avg-doom-still--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 TVBS: '반색'",
+    "sub": "두 크리스가 선물 받고 기뻐했다고 보도",
+    "en": "Taiwan TVBS: the Chrises loved the gifts",
+    "photo": "avg-trio--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.2
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본: '한국에 강림'",
+    "sub": "시네마투데이 현장 사진 특집",
+    "en": "Japan: 'The Avengers descend on Korea'",
+    "photo": "avg-doom-poster--marvelkorea.jpg",
+    "credit": "Marvel Korea 공식 인스타그램",
+    "focus_y": 0.35
+   }
+  ],
+  "outro": [
+   "너는 갖고 싶어? O/X",
+   "마블 좋아하는 친구한테 보내기"
+  ],
+  "outro_en": "Would you want one? Send to a Marvel friend",
+  "outro_photo": "avg-presscon--marvelkorea.jpg",
+  "outro_focus_y": 0.6
+ }
+}
