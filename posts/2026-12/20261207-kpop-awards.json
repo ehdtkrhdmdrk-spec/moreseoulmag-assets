@@ -204,5 +204,70 @@
    "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
    "photo_credit": "Unsplash"
   }
+ },
+ "reel": {
+  "kicker": "연말 시상식 총정리",
+  "hook": [
+   "BTS 5관왕부터",
+   "AAA까지 3분 정리"
+  ],
+  "hook_photo": "kpop-bts-mama--bts-official.jpg",
+  "hook_credit": "BTS 공식 인스타그램",
+  "hook_focus_y": 0.3,
+  "hook_en": "K-pop award season: who won what",
+  "items": [
+   {
+    "no": "01",
+    "title": "MAMA, BTS 5관왕",
+    "sub": "올해의 가수·앨범 석권",
+    "en": "MAMA: BTS wins 5 incl. Artist & Album of the Year",
+    "photo": "kpop-bts-mama--bts-official.jpg",
+    "credit": "BTS 공식 인스타그램",
+    "focus_y": 0.3
+   },
+   {
+    "no": "02",
+    "title": "신인·솔로 주인공",
+    "sub": "신인상 ALPHA DRIVE ONE·TUIDE",
+    "en": "Rookies: ALPHA DRIVE ONE & TUIDE",
+    "photo": "kpop-gocheok--commons.jpg",
+    "credit": "Trainholic / Wikimedia Commons (CC BY-SA 4.0)",
+    "focus_y": 0.45
+   },
+   {
+    "no": "03",
+    "title": "AAA 대상 3팀",
+    "sub": "에이티즈·라이즈·있지",
+    "en": "AAA Grand Prizes: ATEEZ, RIIZE, ITZY",
+    "photo": "kpop-kaohsiung--commons.jpg",
+    "credit": "Smartway777 / Wikimedia Commons (CC BY-SA 3.0)",
+    "focus_y": 0.45
+   },
+   {
+    "no": "04",
+    "title": "다음 무대는 도쿄",
+    "sub": "12.12–13 국립경기장 KBS",
+    "en": "Next: KBS festival at Tokyo National Stadium",
+    "photo": "kpop-tokyostadium--commons.jpg",
+    "credit": "Dick Thomas Johnson / Wikimedia Commons (CC BY 2.0)",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "가오슝 10만 석 10분 매진",
+    "sub": "호텔 투숙률 95% 넘었다",
+    "en": "Kaohsiung: 100K seats sold out in 10 minutes",
+    "photo": "kpop-stage--photo-1470229722913-7c0e2dbbafd3.jpg",
+    "credit": "Unsplash",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "올해 대상 누구 줄래?",
+   "댓글로 알려주세요 · @moreseoulmag"
+  ],
+  "outro_photo": "kpop-cover--photo-1540039155733-5bb30b53aa14.jpg",
+  "outro_credit": "Unsplash",
+  "outro_en": "Who deserves Artist of the Year? Follow for K-pop news"
  }
 }
