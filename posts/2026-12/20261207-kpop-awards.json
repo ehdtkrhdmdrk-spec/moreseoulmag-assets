@@ -1,182 +1,208 @@
 {
-  "slug": "20261207-kpop-awards",
-  "category": "K-POP",
-  "credit": "Source: CJ ENM·StarNews·KBS",
-  "seed": 21,
-  "cover": {
-    "ko": {
-      "headline": "연말 시상식,\n이것만 보면 끝",
-      "summary": "BTS 5관왕부터 2년 연속 대상까지, MAMA·MMA·AAA 결과와 남은 무대 총정리",
-      "photo": "kpop-bts-mama--bts-official.jpg",
-      "photo_credit": "BTS 공식 인스타그램"
-    }
-  },
-  "details": [
-    {
-      "no": "01",
-      "title": "MAMA, 주인공은 BTS",
-      "body": [
-        [
-          "11.20–21 · 교세라 돔 오사카",
-          "BTS가 올해의 가수·올해의 앨범을 포함해 5관왕"
-        ],
-        [
-          "올해의 노래",
-          "CORTIS"
-        ],
-        [
-          "팬스 초이스 오브 더 이어",
-          "ENHYPEN, 2년 연속 수상"
-        ],
-        [
-          "그룹상",
-          "남자 BTS · 여자 IVE"
-        ]
-      ],
-      "photo": "kpop-kyocera--commons.jpg",
-      "photo_credit": "redlegsfan21 / Wikimedia Commons (CC BY-SA 2.0)",
-      "tip_label": "TIP",
-      "tip": "전체 수상자 명단은 MAMA 공식 홈페이지에서 확인할 수 있어요"
-    },
-    {
-      "no": "02",
-      "title": "신인·솔로 부문 주인공은?",
-      "body": [
-        [
-          "MAMA 신인상",
-          "ALPHA DRIVE ONE · TUIDE"
-        ],
-        [
-          "MAMA 남자 가수상",
-          "연준"
-        ],
-        [
-          "MAMA 여자 가수상",
-          "소연"
-        ]
-      ],
-      "photo": "kpop-gocheok--commons.jpg",
-      "photo_credit": "Trainholic / Wikimedia Commons (CC BY-SA 4.0)",
-      "tip_label": "FUN FACT",
-      "tip": "멜론뮤직어워드(MMA)는 올해 사상 처음 이틀(11.14–15 고척스카이돔)에 걸쳐 열렸어요"
-    },
-    {
-      "no": "03",
-      "title": "AAA 대상은 에이티즈·라이즈·있지",
-      "body": [
-        [
-          "12.5–6 · 대만 가오슝",
-          "에이티즈 올해의 앨범, 라이즈 올해의 스테이지로 나란히 2년 연속 대상. 있지는 올해의 뮤직 아이콘"
-        ],
-        [
-          "배우 부문",
-          "김선호·고윤정 남녀주연상"
-        ],
-        [
-          "스타 킹",
-          "임영웅"
-        ]
-      ],
-      "photo": "kpop-kaohsiung--commons.jpg",
-      "photo_credit": "Smartway777 / Wikimedia Commons (CC BY-SA 3.0)",
-      "tip_label": "WHY IT'S HOT",
-      "tip": "고윤정은 이번 AAA에서만 3관왕"
-    },
-    {
-      "no": "04",
-      "title": "아직 남았다, 다음 무대",
-      "body": [
-        [
-          "12.12–13 · 도쿄 국립경기장",
-          "KBS 가요대축제 '뮤직뱅크 글로벌 페스티벌 인 재팬'"
-        ],
-        [
-          "2027.1.9 · 베트남 하노이",
-          "골든디스크 어워즈"
-        ]
-      ],
-      "photo": "kpop-tokyostadium--commons.jpg",
-      "photo_credit": "Dick Thomas Johnson / Wikimedia Commons (CC BY 2.0)",
-      "tip_label": "TIP",
-      "tip": "도쿄 무대는 이틀간 25팀 출연. 출연진은 KBS 공식 채널에서 확인"
-    },
-    {
-      "title": "올해 대상, 누구 줄래?",
-      "body": [
-        [
-          "COMMENT",
-          "올해 대상 받아야 할 아티스트를 댓글로 적어주세요"
-        ],
-        [
-          "SAVE",
-          "남은 시상식 일정 저장해두기"
-        ],
-        [
-          "FOLLOW",
-          "월·목 저녁 8시, K-POP 정리는 @moreseoulmag"
-        ]
-      ],
-      "photo": "kpop-cover--photo-1540039155733-5bb30b53aa14.jpg",
-      "photo_credit": "Unsplash"
-    }
-  ],
-  "global": {
-    "en": {
-      "title": "K-pop awards so far",
-      "body": [
-        [
-          "MAMA · Nov 20–21, Osaka",
-          "BTS took 5 trophies incl. Artist & Album of the Year. CORTIS won Song of the Year, ENHYPEN Fans' Choice for the 2nd year"
-        ],
-        [
-          "AAA · Dec 5–6, Kaohsiung",
-          "Grand Prizes to ATEEZ, RIIZE and ITZY"
-        ],
-        [
-          "Next up",
-          "KBS Music Bank Global Festival at Tokyo National Stadium, Dec 12–13 · Golden Disc Awards in Hanoi, Jan 9"
-        ]
-      ],
-      "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
-      "photo_credit": "Unsplash"
-    },
-    "ja": {
-      "title": "K-POP授賞式まとめ",
-      "body": [
-        [
-          "MAMA · 11/20–21 京セラドーム大阪",
-          "BTSが年間最優秀アーティスト・アルバムを含む5冠。年間最優秀楽曲はCORTIS、ENHYPENはファンズチョイス2年連続"
-        ],
-        [
-          "AAA · 12/5–6 台湾・高雄",
-          "大賞はATEEZ・RIIZE・ITZY"
-        ],
-        [
-          "次は",
-          "12/12–13 国立競技場でKBS「ミュージックバンク グローバルフェスティバル」、1/9 ハノイでゴールデンディスク"
-        ]
-      ],
-      "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
-      "photo_credit": "Unsplash"
-    },
-    "zh": {
-      "title": "K-POP頒獎季一次看",
-      "body": [
-        [
-          "MAMA · 11/20–21 大阪京瓷巨蛋",
-          "BTS拿下年度歌手、年度專輯等5項大獎；年度歌曲CORTIS；ENHYPEN連續兩年獲粉絲選擇獎"
-        ],
-        [
-          "AAA · 12/5–6 臺灣高雄",
-          "大賞由ATEEZ、RIIZE、ITZY獲得"
-        ],
-        [
-          "接下來",
-          "12/12–13 東京國立競技場KBS音樂銀行全球音樂節，1/9 河內金唱片獎"
-        ]
-      ],
-      "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
-      "photo_credit": "Unsplash"
-    }
+ "slug": "20261207-kpop-awards",
+ "category": "K-POP",
+ "credit": "Source: CJ ENM·StarNews·KBS·Korea Times·Malay Mail·自由時報·TVBS",
+ "seed": 21,
+ "cover": {
+  "ko": {
+   "headline": "연말 시상식,\n이것만 보면 끝",
+   "summary": "BTS 5관왕부터 2년 연속 대상까지, MAMA·MMA·AAA 결과와 남은 무대 총정리",
+   "photo": "kpop-bts-mama--bts-official.jpg",
+   "photo_credit": "BTS 공식 인스타그램"
   }
+ },
+ "details": [
+  {
+   "no": "01",
+   "title": "MAMA, 주인공은 BTS",
+   "body": [
+    [
+     "11.20–21 · 교세라 돔 오사카",
+     "BTS가 올해의 가수·올해의 앨범을 포함해 5관왕"
+    ],
+    [
+     "올해의 노래",
+     "CORTIS"
+    ],
+    [
+     "팬스 초이스 오브 더 이어",
+     "ENHYPEN, 2년 연속 수상"
+    ],
+    [
+     "그룹상",
+     "남자 BTS · 여자 IVE"
+    ]
+   ],
+   "photo": "kpop-kyocera--commons.jpg",
+   "photo_credit": "redlegsfan21 / Wikimedia Commons (CC BY-SA 2.0)",
+   "tip_label": "TIP",
+   "tip": "전체 수상자 명단은 MAMA 공식 홈페이지에서 확인할 수 있어요"
+  },
+  {
+   "no": "02",
+   "title": "신인·솔로 부문 주인공은?",
+   "body": [
+    [
+     "MAMA 신인상",
+     "ALPHA DRIVE ONE · TUIDE"
+    ],
+    [
+     "MAMA 남자 가수상",
+     "연준"
+    ],
+    [
+     "MAMA 여자 가수상",
+     "소연"
+    ]
+   ],
+   "photo": "kpop-gocheok--commons.jpg",
+   "photo_credit": "Trainholic / Wikimedia Commons (CC BY-SA 4.0)",
+   "tip_label": "FUN FACT",
+   "tip": "멜론뮤직어워드(MMA)는 올해 사상 처음 이틀(11.14–15 고척스카이돔)에 걸쳐 열렸어요"
+  },
+  {
+   "no": "03",
+   "title": "AAA 대상은 에이티즈·라이즈·있지",
+   "body": [
+    [
+     "12.5–6 · 대만 가오슝",
+     "에이티즈 올해의 앨범, 라이즈 올해의 스테이지로 나란히 2년 연속 대상. 있지는 올해의 뮤직 아이콘"
+    ],
+    [
+     "배우 부문",
+     "김선호·고윤정 남녀주연상"
+    ],
+    [
+     "스타 킹",
+     "임영웅"
+    ]
+   ],
+   "photo": "kpop-kaohsiung--commons.jpg",
+   "photo_credit": "Smartway777 / Wikimedia Commons (CC BY-SA 3.0)",
+   "tip_label": "WHY IT'S HOT",
+   "tip": "고윤정은 이번 AAA에서만 3관왕"
+  },
+  {
+   "no": "04",
+   "title": "아직 남았다, 다음 무대",
+   "body": [
+    [
+     "12.12–13 · 도쿄 국립경기장",
+     "KBS 가요대축제 '뮤직뱅크 글로벌 페스티벌 인 재팬'"
+    ],
+    [
+     "2027.1.9 · 베트남 하노이",
+     "골든디스크 어워즈"
+    ]
+   ],
+   "photo": "kpop-tokyostadium--commons.jpg",
+   "photo_credit": "Dick Thomas Johnson / Wikimedia Commons (CC BY 2.0)",
+   "tip_label": "TIP",
+   "tip": "도쿄 무대는 이틀간 25팀 출연. 출연진은 KBS 공식 채널에서 확인"
+  },
+  {
+   "no": "05",
+   "title": "해외 반응: 오사카·가오슝이 들썩",
+   "body": [
+    [
+     "오사카 MAMA",
+     "이틀간 약 9만 명 방문, 220개 넘는 지역에 생중계"
+    ],
+    [
+     "말레이시아 매체",
+     "'BTS는 여전히 K팝 최강자' 평가"
+    ],
+    [
+     "대만 가오슝 AAA",
+     "10만 석이 일반 예매 10분 만에 매진, 호텔 투숙률 95% 넘어"
+    ],
+    [
+     "대만 네티즌 웃음 터진 장면",
+     "한국 스타 음료를 원숭이가 채가 '완벽한 현지 체험'"
+    ]
+   ],
+   "photo": "kpop-stage--photo-1470229722913-7c0e2dbbafd3.jpg",
+   "photo_credit": "Unsplash",
+   "tip_label": "WHY IT'S HOT",
+   "tip": "변우석이 들른 가오슝 흑당 버블티 가게는 매출이 2배로 뛰었어요"
+  },
+  {
+   "title": "올해 대상, 누구 줄래?",
+   "body": [
+    [
+     "COMMENT",
+     "올해 대상 받아야 할 아티스트를 댓글로 적어주세요"
+    ],
+    [
+     "SAVE",
+     "남은 시상식 일정 저장해두기"
+    ],
+    [
+     "FOLLOW",
+     "월·목 저녁 8시, K-POP 정리는 @moreseoulmag"
+    ]
+   ],
+   "photo": "kpop-cover--photo-1540039155733-5bb30b53aa14.jpg",
+   "photo_credit": "Unsplash"
+  }
+ ],
+ "global": {
+  "en": {
+   "title": "K-pop awards so far",
+   "body": [
+    [
+     "MAMA · Nov 20–21, Osaka",
+     "BTS took 5 trophies incl. Artist & Album of the Year. CORTIS won Song of the Year, ENHYPEN Fans' Choice for the 2nd year"
+    ],
+    [
+     "AAA · Dec 5–6, Kaohsiung",
+     "Grand Prizes to ATEEZ, RIIZE and ITZY"
+    ],
+    [
+     "Next up",
+     "KBS Music Bank Global Festival at Tokyo National Stadium, Dec 12–13 · Golden Disc Awards in Hanoi, Jan 9"
+    ]
+   ],
+   "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
+   "photo_credit": "Unsplash"
+  },
+  "ja": {
+   "title": "K-POP授賞式まとめ",
+   "body": [
+    [
+     "MAMA · 11/20–21 京セラドーム大阪",
+     "BTSが年間最優秀アーティスト・アルバムを含む5冠。年間最優秀楽曲はCORTIS、ENHYPENはファンズチョイス2年連続"
+    ],
+    [
+     "AAA · 12/5–6 台湾・高雄",
+     "大賞はATEEZ・RIIZE・ITZY"
+    ],
+    [
+     "次は",
+     "12/12–13 国立競技場でKBS「ミュージックバンク グローバルフェスティバル」、1/9 ハノイでゴールデンディスク"
+    ]
+   ],
+   "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
+   "photo_credit": "Unsplash"
+  },
+  "zh": {
+   "title": "K-POP頒獎季一次看",
+   "body": [
+    [
+     "MAMA · 11/20–21 大阪京瓷巨蛋",
+     "BTS拿下年度歌手、年度專輯等5項大獎；年度歌曲CORTIS；ENHYPEN連續兩年獲粉絲選擇獎"
+    ],
+    [
+     "AAA · 12/5–6 臺灣高雄",
+     "大賞由ATEEZ、RIIZE、ITZY獲得"
+    ],
+    [
+     "接下來",
+     "12/12–13 東京國立競技場KBS音樂銀行全球音樂節，1/9 河內金唱片獎"
+    ]
+   ],
+   "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
+   "photo_credit": "Unsplash"
+  }
+ }
 }
