@@ -86,6 +86,14 @@ def main():
     uid = user_id(token)
     mode = sys.argv[1] if len(sys.argv) > 1 else "publish"
     now = datetime.datetime.now(KST)
+    if mode == "check":  # permission test: create a container only (never published, expires in 24h)
+        v = "https://raw.githubusercontent.com/ehdtkrhdmdrk-spec/moreseoulmag-assets/9954b587179e8a38655282bfa546b9efca78d5c5/posts/2026-12/20261207-daily-reel/20261207-daily-reel.mp4"
+        try:
+            r = call("POST", f"{uid}/media", {"media_type": "REELS", "video_url": v, "access_token": token})
+            msg = f"OK container {r.get('id')} (not published)"
+        except Exception as e:
+            msg = f"FAIL {e}"
+        open("data/audio/check.txt", "w").write(f"{now.isoformat()} {msg}\n"); print(msg); return
     if mode in ("search", "trending"):
         q = sys.argv[2] if mode == "search" and len(sys.argv) > 2 else None
         res = search(token, uid, q)

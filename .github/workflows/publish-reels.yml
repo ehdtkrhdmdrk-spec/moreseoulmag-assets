@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "publish | search | trending"
+        description: "publish | search | trending | check"
         default: publish
       query:
         description: "search keyword (search mode)"
