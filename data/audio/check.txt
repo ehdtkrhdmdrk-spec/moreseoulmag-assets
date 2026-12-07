@@ -1,1 +1,1 @@
-2026-12-07T22:25:21.027656+09:00 FAIL POST 17841477241682119/media: 400 {"error":{"message":"(#10) Requires instagram_content_publish permission to manage the object","code":10,"type":"OAuthException","fbtrace_id":"ACEnkvFOz1a3Dz2sTdWFToR"}}
+2026-12-07T22:27:24.221035+09:00 OK container 17916492588574723 (not published)
