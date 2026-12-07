@@ -1,0 +1,18 @@
+name: collect-reactions
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/collect_reactions.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      - run: |
+          git config user.name moreseoulmag-bot
+          git config user.email noreply@moreseoul.local
+          git add data/reactions || true
+          git diff --cached --quiet || (git commit -m "reactions $(date -u +%F-%H%M)" && git pull --rebase -q && git push)
