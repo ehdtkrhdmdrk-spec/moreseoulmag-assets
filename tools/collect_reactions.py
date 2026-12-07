@@ -9,18 +9,24 @@
   - reddit: 검색 상위 글(제목·추천 수·댓글 수·서브레딧). 차단되면 error만 기록
 Env: YT_API_KEY. 실패한 소스는 error 필드에 이유를 남기고 계속 진행한다(없는 반응을 만들어내지 않는다).
 """
-import datetime, json, os, re, sys, urllib.parse, urllib.request
+import datetime, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 UA = "Mozilla/5.0 (compatible; moreseoulmag-reactions/1.0)"
 YT = "https://www.googleapis.com/youtube/v3/"
-LOCALES = {"en": ("en-US", "US", "US:en"), "ja": ("ja", "JP", "JP:ja"), "zh": ("zh-TW", "TW", "TW:zh-Hant")}
+LOCALES = {"ko": ("ko", "KR", "KR:ko"), "en": ("en-US", "US", "US:en"), "ja": ("ja", "JP", "JP:ja"), "zh": ("zh-TW", "TW", "TW:zh-Hant")}
 
 
 def get(url, timeout=30):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for wait in (0, 8, 20):  # 429(요청 과다)면 잠시 쉬고 재시도
+        time.sleep(wait)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or wait == 20:
+                raise
 
 
 def yt_videos(key, query, lang, days):
@@ -68,9 +74,16 @@ def news(query, loc):
 
 
 def reddit(query):
-    url = "https://www.reddit.com/search.json?" + urllib.parse.urlencode(
-        {"q": query, "sort": "top", "t": "week", "limit": 10})
-    d = json.loads(get(url))
+    q = urllib.parse.urlencode({"q": query, "sort": "top", "t": "week", "limit": 10})
+    last = None
+    for host in ("https://old.reddit.com", "https://www.reddit.com"):
+        try:
+            d = json.loads(get(host + "/search.json?" + q))
+            break
+        except Exception as e:
+            last = e
+    else:
+        raise last
     return [{"subreddit": c["data"]["subreddit"], "title": c["data"]["title"], "score": c["data"]["score"],
              "comments": c["data"]["num_comments"], "url": "https://www.reddit.com" + c["data"]["permalink"]}
             for c in d["data"]["children"]]
@@ -83,7 +96,7 @@ def main():
     today = datetime.datetime.now(kst).date().isoformat()
     for t in topics:
         res = {"collected_at": datetime.datetime.now(kst).isoformat(), "topic": t, "youtube": {}, "news": {}, "reddit": None}
-        for lang in ("en", "ja", "zh"):
+        for lang in ("en", "ja", "zh", "ko"):
             q = t.get(lang)
             if not q:
                 continue
@@ -91,8 +104,9 @@ def main():
                 res["youtube"][lang] = yt_videos(key, q, {"zh": "zh-Hant"}.get(lang, lang), t.get("published_after_days", 5)) if key else {"error": "no YT_API_KEY"}
             except Exception as e:
                 res["youtube"][lang] = {"error": str(e)[:200]}
+            time.sleep(3)
             try:
-                res["news"][lang] = news(q, lang)
+                res["news"][lang] = news(q, lang) if lang != "ko" else []
             except Exception as e:
                 res["news"][lang] = {"error": str(e)[:200]}
         try:

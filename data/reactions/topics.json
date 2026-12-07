@@ -1,4 +1,18 @@
 [
- {"slug":"avengers-korea","en":"Chris Evans Chris Hemsworth Korea Avengers Doomsday","ja":"クリス・エヴァンス ヘムズワース 韓国 アベンジャーズ","zh":"克里斯伊凡 克里斯漢斯沃 韓國 復仇者聯盟","published_after_days":5},
- {"slug":"blue-road","en":"The Blue Road Netflix Son Sukku Eita Nagayama","ja":"ブルーロード 永山瑛太 ソン・ソック Netflix","zh":"罪藍之路 孫錫久 永山瑛太","published_after_days":14}
+ {
+  "slug": "avengers-korea",
+  "en": "Chris Evans Chris Hemsworth Korea Avengers Doomsday",
+  "ja": "クリス・エヴァンス ヘムズワース 韓国 アベンジャーズ",
+  "zh": "克里斯伊凡 克里斯漢斯沃 韓國 復仇者聯盟",
+  "published_after_days": 5,
+  "ko": "어벤져스 둠스데이 내한 해외반응"
+ },
+ {
+  "slug": "blue-road",
+  "en": "The Blue Road Netflix Son Sukku Eita Nagayama",
+  "ja": "ブルーロード 永山瑛太 ソン・ソック Netflix",
+  "zh": "罪藍之路 孫錫久 永山瑛太",
+  "published_after_days": 14,
+  "ko": "푸른길 일본반응 해외반응"
+ }
 ]
