@@ -101,6 +101,8 @@ def slide(bg, s, lang, idx, total):
     d.text((M, 54), "MORE SEOUL", font=font("black", "en", 34), fill="white")
     tag = f"{lang.upper()}  {idx}/{total}"
     d.text((W - M, 60), tag, font=font("bold", "en", 24), fill=(255, 255, 255), anchor="ra")
+    if lang == "ko":  # brand promise on every cover: follow us = overseas reactions to every topic
+        d.text((M, 100), "K이슈의 해외 반응까지, 팔로우하면 매일", font=font("bold", "ko", 24), fill=ACCENT)
 
     # headline block anchored to bottom
     hf = font("black", lang, 84 if lang != "en" else 78)
@@ -123,6 +125,12 @@ def slide(bg, s, lang, idx, total):
         tw = d.textlength(label, font=tf_)
         d.rounded_rectangle((x0, y, x0 + tw + 32, y + 46), radius=23, fill=(20, 20, 20), outline="white", width=2)
         d.text((x0 + 16, y + 9), label, font=tf_, fill="white")
+    if s.get("reaction"):  # teaser pill above the category row
+        rf = font("black", "ko", 30)
+        rl = s.get("reaction_label", "해외 반응은 마지막 장에 →")
+        rw = d.textlength(rl, font=rf)
+        d.rounded_rectangle((M, y - 66, M + rw + 40, y - 12), radius=27, fill=(20, 20, 20), outline=ACCENT, width=3)
+        d.text((M + 20, y - 59), rl, font=rf, fill=ACCENT)
     y += 70
 
     for ln in head:
@@ -188,6 +196,25 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
         if draw_it: d.line((M, y0 + y, M + 100, y0 + y), fill=ACCENT, width=6)
         y += int(54 * scale)
         for item in d_spec["body"]:
+            if isinstance(item, dict) and "quote" in item:  # translated overseas comment card
+                qf = font("bold", lang, int(36 * scale)); mf = font("reg", lang, int(24 * scale))
+                bf_ = font("black", "en", int(24 * scale))
+                ql = wrap(d, item["quote"], qf, W - 2 * M - 70, lang)
+                bh = int((70 + len(ql) * 52) * scale) + 10
+                if draw_it:
+                    d.rounded_rectangle((M, y0 + y, W - M, y0 + y + bh), radius=16, fill=(30, 30, 34))
+                    d.rectangle((M, y0 + y + 10, M + 6, y0 + y + bh - 10), fill=ACCENT)
+                    cc = item.get("cc", "")
+                    x = M + 28
+                    if cc:
+                        cw_ = d.textlength(cc, font=bf_)
+                        d.rectangle((x, y0 + y + 16, x + cw_ + 16, y0 + y + 16 + int(34 * scale)), fill=ACCENT)
+                        d.text((x + 8, y0 + y + 20), cc, font=bf_, fill="black"); x += cw_ + 30
+                    d.text((x, y0 + y + 20), item.get("who", ""), font=mf, fill=(170, 170, 170))
+                    for i, ln in enumerate(ql):
+                        d.text((M + 28, y0 + y + int((62 + i * 52) * scale)), ln, font=qf, fill="white")
+                y += bh + int(18 * scale)
+                continue
             label, text = (item[0], item[1]) if isinstance(item, list) else (None, item)
             if label:
                 if draw_it: d.text((M, y0 + y), label, font=kf, fill=ACCENT)

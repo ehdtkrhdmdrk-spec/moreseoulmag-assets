@@ -112,6 +112,7 @@ def chrome(frame, progress, credit, t):
     d.rectangle((SAFE_L, 84, W - SAFE_L, 90), fill=(110, 110, 110))
     d.rectangle((SAFE_L, 84, SAFE_L + int((W - 2 * SAFE_L) * progress), 90), fill=YELLOW)
     d.text((SAFE_L, 118), "MORE SEOUL", font=font("black", 36), fill=WHITE)
+    d.text((SAFE_L, 166), "K이슈의 해외 반응까지, 팔로우하면 매일", font=font("bold", 26), fill=YELLOW)
     if credit:
         d.text((SAFE_L, 1560), f"Photo: {credit}", font=font("reg", 24), fill=(190, 190, 190))
     if t < 2 / FPS:  # short flash on every cut
