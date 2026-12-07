@@ -1,0 +1,85 @@
+[
+ {
+  "name": "bluesky_public",
+  "ok": false,
+  "err": "HTTP Error 403: Forbidden"
+ },
+ {
+  "name": "ptt_search",
+  "ok": true,
+  "status": 200,
+  "bytes": 9689,
+  "head": "<!DOCTYPE html>\n<html>\n\t<head>\n\t\t<meta charset=\"utf-8\">\n\t\t\n\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\n<title>罪藍之路 - KoreaDrama - 批踢踢實業坊</title>\n\n<link rel=\"stylesheet\" type=\"text/css\" href=\"//images.ptt.cc/bbs/v2.27/bbs-common.css\">\n<link rel=\"styleshe"
+ },
+ {
+  "name": "dcard",
+  "ok": false,
+  "err": "HTTP Error 403: Forbidden"
+ },
+ {
+  "name": "reddit_rss",
+  "ok": false,
+  "err": "HTTP Error 404: Not Found"
+ },
+ {
+  "name": "yahoo_jp_realtime",
+  "ok": true,
+  "status": 200,
+  "bytes": 143097,
+  "head": "<!DOCTYPE html><html lang=\"ja\" class=\"web\"><head><link rel=\"preload\" href=\"https://s.yimg.jp/images/templa/mhd/v3/css/mhd-v3-patch-pc.css\" as=\"style\"/><meta charSet=\"utf-8\" data-next-head=\"\"/><title data-next-head=\"\">「ブルーロード 永山瑛太」のX（旧Twitter）検索結果 - Yahoo!リ"
+ },
+ {
+  "name": "yahoo_chiebukuro",
+  "ok": true,
+  "status": 200,
+  "bytes": 199001,
+  "head": "<!DOCTYPE html>\n<html lang=\"ja\">\n\n<head>\n  <meta charset=\"utf-8\">\n\n  <meta name=\"keywords\" content=\"韓国ドラマ ブルーロード\">\n\n<meta name=\"description\" content=\"Yahoo!知恵袋のすべての質問を「韓国ドラマ ブルーロード」で検索した結果です。\">\n<title>「韓国"
+ },
+ {
+  "name": "filmarks",
+  "ok": true,
+  "status": 200,
+  "bytes": 274977,
+  "head": "<!DOCTYPE html><html lang=\"ja\"><head><meta charset=\"utf-8\"><meta content=\"noindex,follow\" name=\"robots\"><title>ブルーロードに関するドラマ | Filmarksドラマ</title><meta content=\"株式会社つみき\" name=\"author\"><meta content=\"ブルーロードに関するドラマ。Filmarks(フ"
+ },
+ {
+  "name": "mydramalist",
+  "ok": true,
+  "status": 200,
+  "bytes": 74638,
+  "head": "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n<title>Search results for The Blue Road - MyDramaList</title>\n<link rel=\"dns-prefetch\" href=\"//fonts.gstatic.com\">\n<link rel=\"dns-prefetch\" href=\"//fonts.googleapis.com\">\n<link rel=\"dns-prefetch\" href=\"//apis.google.com\">\n<link rel=\"dns-prefetch\" href=\"//tp"
+ },
+ {
+  "name": "imdb_find",
+  "ok": true,
+  "status": 202,
+  "bytes": 0,
+  "head": ""
+ },
+ {
+  "name": "letterboxd",
+  "ok": true,
+  "status": 200,
+  "bytes": 88854,
+  "head": "\n<!DOCTYPE html>\n\n<html id=\"html\" lang=\"en\" class=\"context-client-unknown no-mobile no-js\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t\n\t\n<script>\n(() => {\n\ttry {\n\t\tconst stored = sessionStorage.getItem('letterboxd.trailer-request');\n\t\tif (!stored) return;\n\t\tsessionStorage.removeItem('letterboxd.trailer-reques"
+ },
+ {
+  "name": "mastodon_search",
+  "ok": true,
+  "status": 200,
+  "bytes": 60,
+  "head": "{\"accounts\":[],\"statuses\":[],\"hashtags\":[],\"collections\":[]}"
+ },
+ {
+  "name": "tudum_top10",
+  "ok": true,
+  "status": 200,
+  "bytes": 1628648,
+  "head": "<!doctype html><html lang=\"en\" class=\"animations-enabled\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><title data-rh=\"true\"></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"/><meta name=\"apple-mobile-web-app-title\" conten"
+ },
+ {
+  "name": "flixpatrol",
+  "ok": false,
+  "err": "HTTP Error 403: Forbidden"
+ }
+]
