@@ -108,7 +108,7 @@ def yahoo_realtime(query):
     if not m:
         return {"error": "no __NEXT_DATA__"}
     posts = find_key(json.loads(m.group(1)), "displayText", [])
-    out = [{"text": re.sub(r"<[^>]+>", "", p.get("displayText", ""))[:200], "likes": p.get("likesCount", 0),
+    out = [{"text": re.sub(r"\t?(START|END)\t?", "", re.sub(r"<[^>]+>", "", p.get("displayText", "")))[:200], "likes": p.get("likesCount", 0),
             "rt": p.get("rtCount", 0), "at": p.get("createdAt")} for p in posts]
     seen, res = set(), []
     for x in sorted(out, key=lambda x: -((x["likes"] or 0) + (x["rt"] or 0))):
@@ -130,7 +130,18 @@ def ptt(query, boards):
             if ti:
                 rows.append({"title": ti.group(2).strip(), "push": (nr.group(1) if nr and nr.group(1) else "0"),
                              "date": dt.group(1).strip() if dt else None, "url": "https://www.ptt.cc" + ti.group(1)})
-        out[b] = rows[:10]
+        rows = rows[:10]
+        # 추천 많은 글 2개의 댓글(推/噓)을 가져온다(아이디는 저장하지 않음)
+        def pv(r):
+            return 100 if r["push"] == "爆" else int(r["push"]) if r["push"].isdigit() else 0
+        for r in sorted(rows, key=lambda r: -pv(r))[:2]:
+            try:
+                art = get(r["url"], headers={"Cookie": "over18=1"}).decode("utf-8", "ignore")
+                cm = re.findall(r'<span class="[^"]*push-tag">([^<]*)</span>.*?<span class="[^"]*push-content">:?\s*([^<]*)</span>', art, re.S)
+                r["comments"] = [{"tag": a.strip(), "text": c.strip()[:80]} for a, c in cm if c.strip()][:25]
+            except Exception as e:
+                r["comments_error"] = str(e)[:100]
+        out[b] = rows
     return out
 
 
@@ -142,6 +153,8 @@ def filmarks(query):
         return {"error": "no result"}
     page = get("https://filmarks.com" + m.group(1)).decode("utf-8", "ignore")
     title = re.search(r"<title>([^<]+)</title>", page)
+    if title and query.split()[0][:3] not in title.group(1):
+        return {"error": "첫 결과가 다른 작품: " + title.group(1)[:40]}
     score = re.search(r'c2-rating-l__text">\s*([\d.]+)', page) or re.search(r'"ratingValue":\s*"?([\d.]+)', page)
     cnt = re.search(r'"ratingCount":\s*"?(\d+)', page) or re.search(r'"reviewCount":\s*"?(\d+)', page)
     return {"url": "https://filmarks.com" + m.group(1), "title": title.group(1)[:80] if title else None,
