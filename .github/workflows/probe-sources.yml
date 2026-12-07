@@ -1,0 +1,16 @@
+name: probe-sources
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/probe_sources.py
+      - run: |
+          git config user.name moreseoulmag-bot
+          git config user.email noreply@moreseoul.local
+          git add data/reactions || true
+          git diff --cached --quiet || (git commit -m "probe sources" && git pull --rebase -q && git push)
