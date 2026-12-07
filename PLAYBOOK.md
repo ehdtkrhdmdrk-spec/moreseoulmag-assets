@@ -184,7 +184,7 @@
 - 큰 숫자 리스트(50·100가지)는 저장·보내기가 특히 높다 → 월 1회 '빅 리스트' 기획(예: 해외에서 반응 터진 K○○ 50).
 - 리스트 장 구성 참고: 유형 라벨(TYPE 01) → 큰 제목 → 한 줄 설명 → 번호 항목 → 하단 한 줄 팁. (디자인 변경은 주간 리포트에서 제안)
 
-## 12. 릴스 자동 게시 + 음원 자동 첨부 (2026-12-07 구축, 권한 연결 후 가동)
+## 12. 릴스 자동 게시 + 음원 자동 첨부 (2026-12-07 가동: 게시 권한·IG 콘텐츠 액세스 연결, check OK)
 - 릴스는 Buffer 대신 인스타 공식 API로 올린다: tools/publish_reels.py + .github/workflows/publish-reels.yml(10분마다).
 - 음원: Instagram Audio API로 검색(워크플로 수동 실행 mode=search, query=곡명 → data/audio/search-*.json)하고 audio_id를 고른다. 앱과 선택지가 다를 수 있으니, 원하는 곡이 없으면 그 릴스만 Buffer 알림 게시로 돌린다.
 - 운영자 OK를 받은 릴스만 queue/reels/<날짜-시간-slug>.json(approved true)으로 커밋한다. OK 전에는 큐에 넣지 않는다.
