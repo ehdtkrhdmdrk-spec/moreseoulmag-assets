@@ -14,7 +14,9 @@ import xml.etree.ElementTree as ET
 
 UA = "Mozilla/5.0 (compatible; moreseoulmag-reactions/1.0)"
 YT = "https://www.googleapis.com/youtube/v3/"
-LOCALES = {"ko": ("ko", "KR", "KR:ko"), "en": ("en-US", "US", "US:en"), "ja": ("ja", "JP", "JP:ja"), "zh": ("zh-TW", "TW", "TW:zh-Hant")}
+LOCALES = {"ko": ("ko", "KR", "KR:ko"), "en": ("en-US", "US", "US:en"), "ja": ("ja", "JP", "JP:ja"), "zh": ("zh-TW", "TW", "TW:zh-Hant"),
+           "es": ("es-419", "MX", "MX:es-419"), "pt": ("pt-BR", "BR", "BR:pt-419"), "th": ("th", "TH", "TH:th"),
+           "id": ("id", "ID", "ID:id"), "vi": ("vi", "VN", "VN:vi")}
 
 
 def get(url, timeout=30, headers=None):
@@ -175,7 +177,7 @@ def main():
     today = datetime.datetime.now(kst).date().isoformat()
     for t in topics:
         res = {"collected_at": datetime.datetime.now(kst).isoformat(), "topic": t, "youtube": {}, "news": {}, "reddit": None}
-        for lang in ("en", "ja", "zh", "ko"):
+        for lang in ("en", "ja", "zh", "es", "pt", "th", "id", "vi", "ko"):  # 키가 있는 언어만 수집
             q = t.get(lang)
             if not q:
                 continue
