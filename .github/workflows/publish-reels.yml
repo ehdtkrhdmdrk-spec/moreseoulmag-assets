@@ -1,7 +1,10 @@
 name: publish-reels
 on:
   schedule:
-    - cron: "*/10 * * * *"   # every 10 min; publishes approved reels whose time has come
+    # 게시 슬롯 근처에만 실행 (KST 08:00·18:00·21:30). 12/8 과다 호출로 개발자 계정 확인 요청이 떠서 축소
+    - cron: "3,20 23 * * *"
+    - cron: "3,20 9 * * *"
+    - cron: "33,50 12 * * *"
   workflow_dispatch:
     inputs:
       mode:

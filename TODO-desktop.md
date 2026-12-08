@@ -1,6 +1,6 @@
 # 데스크톱 접속 시 밀린 작업 (운영자가 "밀린 작업 해줘"라고 하면 순서대로 진행)
 
-1. Meta API 차단 해결 (12/8 08:00부터 "API access blocked", code 200 / subcode 5258005)
+1. [완료 12/8 23:53 운영자 본인확인] Meta API 차단 해결 (12/8 08:00부터 "API access blocked", code 200 / subcode 5258005)
    - 휴대폰 인스타 앱 계정 확인 팝업 여부 확인
    - developers.facebook.com → moreseoul-insights(1149005294537917) 알림·제한 확인
    - business.facebook.com → 계정 품질 확인, 제한 있으면 검토 요청
