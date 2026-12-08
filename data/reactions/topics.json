@@ -1,7 +1,4 @@
 [
- {"slug":"newjeans-plan","en":"NewJeans Haerin Hyein album Minji acting Hanni solo","ja":"NewJeans ヘリン ヘイン アルバム ハニ ソロ","zh":"NewJeans 海麟 惠仁 專輯 Hanni 個人","ko":"뉴진스 해린 혜인 앨범 해외반응","published_after_days":3,"ja_social":"NewJeans ハニ ソロ","ptt_q":"NewJeans","ptt_boards":["KoreaStar"]},
- {"slug":"newjeans","en":"NewJeans","ja":"NewJeans","zh":"NewJeans","ko":"뉴진스 해외반응","published_after_days":3},
- {"slug":"babymonster-drip","en":"BABYMONSTER DRIP Spotify billion Coachella","ja":"BABYMONSTER DRIP コーチェラ","zh":"BABYMONSTER DRIP Coachella","ko":"베이비몬스터 코첼라 해외반응","published_after_days":7,"ja_social":"BABYMONSTER コーチェラ","ptt_q":"BABYMONSTER","ptt_boards":["KoreaStar"]},
- {"slug":"oliveyoung-awards","en":"Olive Young Awards 2026","ja":"オリーブヤング アワード 2026","zh":"Olive Young 2026 大賞","ko":"올리브영 어워즈 외국인","published_after_days":14,"ja_social":"オリヤン アワード"},
- {"slug":"daiso-advent","en":"Daiso advent calendar Korea","ja":"ダイソー 韓国 アドベントカレンダー","zh":"大創 韓國 聖誕倒數月曆","ko":"다이소 어드벤트 캘린더","published_after_days":10}
+ {"slug":"newjeans-plan","en":"NewJeans duo Haerin Hyein","ja":"NewJeans ヘリン ヘイン 2人","zh":"NewJeans 海麟 惠仁","ko":"뉴진스 해린 혜인 해외반응","published_after_days":2,"ja_social":"NewJeans 2人","ptt_q":"NewJeans","ptt_boards":["KoreaStar"]},
+ {"slug":"newjeans","en":"NewJeans","ja":"NewJeans","zh":"NewJeans 回歸","ko":"뉴진스 2인 해외반응","published_after_days":2,"ja_social":"NewJeans ハニ ソロ"}
 ]
