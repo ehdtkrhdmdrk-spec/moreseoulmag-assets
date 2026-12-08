@@ -1,32 +1,7 @@
 [
- {
-  "slug": "avengers-korea",
-  "en": "Chris Evans Chris Hemsworth Korea Avengers Doomsday",
-  "ja": "クリス・エヴァンス ヘムズワース 韓国 アベンジャーズ",
-  "zh": "克里斯伊凡 克里斯漢斯沃 韓國 復仇者聯盟",
-  "published_after_days": 5,
-  "ko": "어벤져스 둠스데이 내한 해외반응",
-  "ja_social": "アベンジャーズ ヘムズワース 来韓",
-  "ptt_q": "復仇者聯盟",
-  "ptt_boards": [
-   "KoreaStar",
-   "movie"
-  ]
- },
- {
-  "slug": "blue-road",
-  "en": "The Blue Road Netflix Son Sukku Eita Nagayama",
-  "ja": "ブルーロード 永山瑛太 ソン・ソック Netflix",
-  "zh": "罪藍之路 孫錫久 永山瑛太",
-  "published_after_days": 14,
-  "ko": "푸른길 일본반응 해외반응",
-  "ja_social": "ブルーロード 永山瑛太",
-  "ptt_q": "罪藍之路",
-  "ptt_boards": [
-   "KoreaDrama",
-   "KoreaStar"
-  ],
-  "filmarks_q": "ブルーロード 永山瑛太",
-  "tudum_title": "The Blue Road"
- }
+ {"slug":"newjeans-plan","en":"NewJeans Haerin Hyein album Minji acting Hanni solo","ja":"NewJeans ヘリン ヘイン アルバム ハニ ソロ","zh":"NewJeans 海麟 惠仁 專輯 Hanni 個人","ko":"뉴진스 해린 혜인 앨범 해외반응","published_after_days":3,"ja_social":"NewJeans ハニ ソロ","ptt_q":"NewJeans","ptt_boards":["KoreaStar"]},
+ {"slug":"newjeans","en":"NewJeans","ja":"NewJeans","zh":"NewJeans","ko":"뉴진스 해외반응","published_after_days":3},
+ {"slug":"babymonster-drip","en":"BABYMONSTER DRIP Spotify billion Coachella","ja":"BABYMONSTER DRIP コーチェラ","zh":"BABYMONSTER DRIP Coachella","ko":"베이비몬스터 코첼라 해외반응","published_after_days":7,"ja_social":"BABYMONSTER コーチェラ","ptt_q":"BABYMONSTER","ptt_boards":["KoreaStar"]},
+ {"slug":"oliveyoung-awards","en":"Olive Young Awards 2026","ja":"オリーブヤング アワード 2026","zh":"Olive Young 2026 大賞","ko":"올리브영 어워즈 외국인","published_after_days":14,"ja_social":"オリヤン アワード"},
+ {"slug":"daiso-advent","en":"Daiso advent calendar Korea","ja":"ダイソー 韓国 アドベントカレンダー","zh":"大創 韓國 聖誕倒數月曆","ko":"다이소 어드벤트 캘린더","published_after_days":10}
 ]
