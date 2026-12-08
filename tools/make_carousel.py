@@ -181,8 +181,10 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
     def layout(draw_it):
         y = 0
         if d_spec.get("no"):
-            if draw_it: d.text((M, y0 + y), d_spec["no"], font=font("black", "en", 130), fill=ACCENT)
-            y += int(170 * scale)
+            # number label scales with the slide; Korean labels ("해외 반응") are taller, so give them room
+            nf_ = font("black", "en", int((130 if d_spec["no"].isascii() else 96) * scale))
+            if draw_it: d.text((M, y0 + y), d_spec["no"], font=nf_, fill=ACCENT)
+            y += int(nf_.size * (1.3 if d_spec["no"].isascii() else 1.45))
         else:
             cf = font("black", "en", 28); cw = d.textlength(category, font=cf)
             if draw_it:
