@@ -1,0 +1,41 @@
+{
+ "slug": "20261209-jhope",
+ "sources": [
+  "Meta Graph API Business Discovery 2026-12-09 수집: eyesmag·dailyfashion_news·fastpapermag 12/8 게시물 (행사 일시·장소·출연진, 'Rush Hour'·'Automatic' 장면)",
+  "https://www.audemarspiguet.com/en/stores/ap-house-seoul",
+  "크러쉬 'Rush Hour' 제이홉 피처링(2022.9): https://edaily.co.kr/News/Read?mediaCodeNo=258&newsId=01275926632461760",
+  "data/reactions/2026-12-09-jhope-ap.json (유튜브 팬 영상·야후 실시간 X)"
+ ],
+ "reel": {
+  "kicker": "제이홉 AP 뮤직 세션 30초 정리 · 나라별 반응은 끝에",
+  "hook": ["매거진 3곳이 하룻밤에", "제이홉 게시물 20개"],
+  "hook_en": "3 magazines, 20 j-hope posts, 1 night",
+  "hook_photo": "jh-plate-purple.jpg",
+  "hook_focus_y": 0.5,
+  "items": [
+   {"no": "12.8", "title": "오데마 피게 'AP 뮤직 세션'", "sub": "압구정 AP 하우스 서울 · 저녁 6시 반", "en": "AP Music Sessions, Seoul", "photo": "jh-plate-purple.jpg", "focus_y": 0.5},
+   {"title": "제이홉은 글로벌 앰버서더", "sub": "딘·크러쉬 무대, DJ 수키·던", "en": "j-hope attended as AP's global ambassador", "photo": "jh-plate-blue.jpg", "focus_y": 0.5},
+   {"no": "BEST", "title": "크러쉬와 'Rush Hour' 같이 불러", "sub": "2022년 제이홉이 피처링한 그 곡", "en": "'Rush Hour' live with Crush", "photo": "jh-plate-gold.jpg", "focus_y": 0.5},
+   {"title": "박재범·던과 투샷, 딘 무대 직관", "sub": "우타다 히카루 'Automatic'엔 춤까지", "en": "With Jay Park & DAWN", "photo": "jh-plate-gold.jpg", "focus_y": 0.5},
+   {"no": "53만", "title": "그 20개 좋아요 합계 53만", "sub": "조회 381만 · 댓글 5,900개", "en": "537K likes · 3.8M views", "photo": "jh-plate-purple.jpg", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "일본 \"얇은 테 안경에 버틸 사람 있어?\"", "sub": "X 실시간 글 7개 중 4개가 '멋있다'", "en": "Japan: 'Those thin frames!'", "photo": "jh-plate-red.jpg", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "해외 매체 인스타는 아직 0건", "sub": "팬 유튜브 7개가 조회 14만으로 먼저 퍼뜨려", "en": "Global media: 0 posts. Fan clips: 148K views", "photo": "jh-plate-blue.jpg", "focus_y": 0.5},
+   {"board": {
+     "topic": "제이홉 AP 뮤직 세션",
+     "title": "나라별 반응 한눈에",
+     "labels": ["멋있다·설렘", "소식 공유", "아쉬움"],
+     "rows": [
+      {"cc": "KR", "name": "한국", "heat": 5, "basis": "게시물 20", "line": "좋아요 1·2위는 박재범 투샷(6.4만)·크러쉬 'Rush Hour'(6.2만)", "nobar": "댓글 내용 미수집 · 매거진 게시물 20개"},
+      {"cc": "JP", "name": "일본", "heat": 3, "pos": 4, "neu": 3, "neg": 0, "basis": "X 7", "line": "\"얇은 테 안경\" \"의상 멋있다\", 'Rush Hour' 다시 봐서 좋다"},
+      {"cc": "GL", "name": "글로벌 팬", "heat": 3, "basis": "영상 7", "line": "영어 제목 팬 영상 7개 조회 14만, 크러쉬 합동 무대가 1위", "nobar": "댓글 미수집 · 유튜브 팬 영상 7개"},
+      {"cc": "NEWS", "name": "해외 K팝 매체", "heat": 1, "basis": "인스타 0", "line": "allkpop·soompi·koreaboo 인스타 관련 게시물 0건", "nobar": "아직 보도 없음 · 3개 매체 인스타 확인"}
+     ],
+     "verdict": "한국 매거진이 먼저 터뜨리고 해외는 팬들이 퍼나르는 중. 해외 매체 기사는 아직이에요",
+     "note": "12/9 01시 수집. 감도: 일본 X 실시간 글을 직접 읽고 분류. 관심도: 게시물·영상 수와 조회 기준. 영어권·대만 댓글은 수집 한도 초과로 미확인"
+    }}
+  ],
+  "outro": ["제이홉 x 누구 조합이 최고? 1 크러쉬 2 박재범 3 딘", "아미 친구한테 보내기", "팔로우하면 매일 K이슈 해외 반응"],
+  "outro_en": "Best duo with j-hope? 1 Crush 2 Jay Park 3 DEAN",
+  "outro_photo": "jh-plate-purple.jpg"
+ }
+}

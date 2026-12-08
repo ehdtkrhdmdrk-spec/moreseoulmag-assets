@@ -93,3 +93,4 @@
 - 12/9 Meta API check OK(컨테이너 생성 성공). 음원 검색: 'BABYMONSTER DRIP'·'NewJeans Ditto' 모두 music 결과 없음(남의 original_sound만) → K팝 원곡은 API로 못 붙임, 해당 릴스는 Buffer 알림 게시로.
 - 12/9 예약(Buffer 알림): 08:00 뉴진스 릴스 6b182542 · 12:30 다이소 카드 6b182543 · 18:00 베몬 릴스 6b182544(9ef4) · 20:00 올영 카드 6b182544(f322). 릴스 원곡 API 미제공 → 앱에서 음원 붙이기.
 - Meta 해시태그 검색(ig_hashtag_search)은 'Instagram Public Content Access' 앱 심사 필요 → 불가. Business Discovery(계정 지정)는 가능 → 해외 K팝 매체 계정 추가로 대체.
+- 12/9 제이홉 릴스: 인물 사진 없이 글자 배경(photos/jh-plate-*.jpg)으로 제작. 유튜브 API 한도(429)로 영어·대만 댓글 미수집 → 보드에 '미수집' 표기. 경쟁 계정 수치(Meta API)를 훅 숫자로 사용.

@@ -94,7 +94,7 @@ def render(b, mode="card"):
         pf = F("bold", int(bar * 0.75))
         if not any(r.get(k) for k in ("pos", "neu", "neg")):  # no comments to classify: say so instead of a fake bar
             d.rectangle((M, yy, M + bw, yy + bar), outline=(70, 70, 76), width=2)
-            d.text((M + 12, yy + (bar - pf.size) // 2 - 3), r.get("nobar", "댓글 데이터 부족 · 보도로만 확인"), font=pf, fill=GRAY)
+            d.text((M + 12, yy + bar // 2), r.get("nobar", "댓글 데이터 부족 · 보도로만 확인"), font=F("bold", int(bar * 0.62)), fill=GRAY, anchor="lm")
         for k, col in (("pos", POS), ("neu", NEU), ("neg", NEG)):
             w = int(bw * r.get(k, 0) / tot)
             if w > 0:
