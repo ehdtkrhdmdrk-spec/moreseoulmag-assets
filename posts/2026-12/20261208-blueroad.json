@@ -221,5 +221,76 @@
    "photo": "blue-presscon--netflixkr.jpg",
    "photo_credit": "Netflix Korea 공식 인스타그램"
   }
+ },
+ "reel": {
+  "kicker": "넷플릭스 비영어 1위 · 해외 반응은 끝에",
+  "hook": [
+   "푸른길 결말 보고",
+   "울었다면, 대만도 그랬다"
+  ],
+  "hook_en": "Cried at The Blue Road's ending? So did Taiwan",
+  "hook_photo": "blue-son-closeup--netflixkr.jpg",
+  "hook_credit": "Netflix Korea 공식 인스타그램",
+  "hook_focus_y": 0.45,
+  "items": [
+   {
+    "title": "비영어 TV 글로벌 1위",
+    "sub": "29개국 TOP 10 · 8부작",
+    "en": "No.1 non-English show, Top 10 in 29 countries",
+    "photo": "blue-presscon--netflixkr.jpg",
+    "credit": "Netflix Korea 공식 인스타그램",
+    "focus_y": 0.45
+   },
+   {
+    "title": "돈키호테 액션씬 비하인드",
+    "sub": "에이타가 광고 모델이라 섭외 성공",
+    "en": "Eita models for Don Quijote — so they got the spot",
+    "photo": "blue-son-still--netflixkr.jpg",
+    "credit": "Netflix Korea 공식 인스타그램",
+    "focus_y": 0.6
+   },
+   {
+    "title": "손석구, 말투까지 바꿨다",
+    "sub": "김동건 아나운서 참고 + 체중 감량",
+    "en": "Son Suk-ku copied a veteran anchor's tone",
+    "photo": "blue-son-closeup--netflixkr.jpg",
+    "credit": "Netflix Korea 공식 인스타그램",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만: \"7화에서 울음 터졌다\"",
+    "sub": "PTT 감상 글 · \"8화 결말은 아쉽다\"도",
+    "en": "Taiwan PTT: 'Cried at ep. 7' — some hated the ending",
+    "photo": "blue-son-still--netflixkr.jpg",
+    "credit": "Netflix Korea 공식 인스타그램",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 팬 발견: 노다메 커플 재회",
+    "sub": "에이타와 전처 역 배우",
+    "en": "Taiwan fans spotted a Nodame Cantabile reunion",
+    "photo": "blue-presscon--netflixkr.jpg",
+    "credit": "Netflix Korea 공식 인스타그램",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "미국 Decider: \"초반부터 몰입\"",
+    "sub": "홍콩 명보주간도 추천작으로",
+    "en": "US Decider: 'hooked from the start'",
+    "photo": "blue-son-closeup--netflixkr.jpg",
+    "credit": "Netflix Korea 공식 인스타그램",
+    "focus_y": 0.55
+   }
+  ],
+  "outro": [
+   "이 반응 보여줄 친구한테 보내기",
+   "팔로우하면 매일 K이슈 해외 반응"
+  ],
+  "outro_en": "Send this to a friend who hasn't watched it yet",
+  "outro_photo": "blue-presscon--netflixkr.jpg",
+  "outro_focus_y": 0.45
  }
 }
