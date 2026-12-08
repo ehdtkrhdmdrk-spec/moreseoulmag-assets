@@ -1,0 +1,20 @@
+{
+ "slug": "20261209-babymonster",
+ "reel": {
+  "kicker": "베이비몬스터 기록 · 해외 반응은 끝에",
+  "hook": ["정규 1집 하나로", "스포티파이 10억"],
+  "hook_en": "BABYMONSTER's 1st album hits 1 billion Spotify streams",
+  "hook_photo": "bm-drip-group--yg.jpg", "hook_credit": "YG엔터테인먼트", "hook_focus_y": 0.45,
+  "items": [
+   {"title": "'DRIP' 앨범 10억 스트리밍", "sub": "11월 5일 돌파, YG 12월 8일 발표", "en": "DRIP passed 1B streams on Spotify", "photo": "bm-drip-mv--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.5},
+   {"title": "타이틀곡만 3억 스트리밍", "sub": "뮤비 4억 뷰, 퍼포먼스 영상 2억 뷰", "en": "Title track 300M+, MV 400M+ views", "photo": "bm-drip-perf--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.5},
+   {"title": "THE FIRST TAKE 7,319만 뷰", "sub": "K팝 아티스트 영상 중 최고 기록", "en": "73.19M views on THE FIRST TAKE, K-pop's highest", "photo": "bm-drip-ahyeon--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.4},
+   {"title": "2027년 4월 코첼라 무대", "sub": "월드투어 26개 도시 43회 공연", "en": "Coachella in April 2027, 43-show world tour", "photo": "bm-group-pink--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.45},
+   {"no": "해외 반응", "title": "일본 매체 '10억 돌파' 보도", "sub": "CDJournal·RBB TODAY", "en": "Japan: CDJournal and RBB TODAY reported it", "photo": "bm-drip-pharita--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.4},
+   {"no": "해외 반응", "title": "\"라이브 실력으로 증명\"", "sub": "해외 쇼츠 8.5만 뷰 인기 댓글", "en": "'Their live skills prove it' — top YouTube comment", "photo": "bm-group-party--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.45}
+  ],
+  "outro": ["베몬 입덕한 친구한테 보내기", "팔로우하면 매일 K이슈 해외 반응"],
+  "outro_en": "Follow for daily K-buzz & global reactions",
+  "outro_photo": "bm-drip-group--yg.jpg"
+ }
+}

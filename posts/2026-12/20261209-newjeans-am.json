@@ -1,0 +1,73 @@
+{
+ "slug": "20261209-newjeans-am",
+ "reel": {
+  "kicker": "뉴진스 공식 발표 · 해외 반응은 끝에",
+  "hook": [
+   "2명이어도",
+   "뉴진스일까?"
+  ],
+  "hook_en": "NewJeans returns as a duo. Is it still NewJeans?",
+  "hook_photo": "nj-group-window-full--ador.jpg",
+  "hook_credit": "ADOR",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "title": "해린·혜인, 뉴진스 새 앨범",
+    "sub": "2027년 상반기, 약 3년 만",
+    "en": "Haerin & Hyein: new NewJeans album in 1H 2027",
+    "photo": "nj-group-grass-full--ador.jpg",
+    "credit": "ADOR",
+    "focus_y": 0.5
+   },
+   {
+    "title": "민지는 연기, 하니는 솔로",
+    "sub": "ADOR 12월 8일 위버스 공지",
+    "en": "Minji turns to acting, Hanni goes solo",
+    "photo": "nj-mv-still--ador.jpg",
+    "credit": "ADOR",
+    "focus_y": 0.5
+   },
+   {
+    "title": "\"4명 함께할 문은 열어둬\"",
+    "sub": "단체 활동 시점은 미정",
+    "en": "Door open for all four, no timeline yet",
+    "photo": "nj-group-window-full--ador.jpg",
+    "credit": "ADOR",
+    "focus_y": 0.6
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본: 속보 글 좋아요 8,471",
+    "sub": "X에서 'NewJeans 2인 체제' 화제",
+    "en": "Japan: the breaking post got 8,471 likes on X",
+    "photo": "nj-concept-hat--ador.jpg",
+    "credit": "ADOR",
+    "focus_y": 0.35
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만: \"2Jeans 됐네\"",
+    "sub": "PTT \"신선하다\" vs \"이해 안 돼\"",
+    "en": "Taiwan PTT: '2Jeans now' — fans split",
+    "photo": "nj-concept-pool--ador.jpg",
+    "credit": "ADOR",
+    "focus_y": 0.35
+   },
+   {
+    "no": "해외 반응",
+    "title": "영국 BBC: 법정 다툼 끝 듀오",
+    "sub": "영어 뉴스 영상 11만 뷰, Variety·Forbes도",
+    "en": "BBC, Variety and Forbes all covered it",
+    "photo": "nj-mv-still--ador.jpg",
+    "credit": "ADOR",
+    "focus_y": 0.4
+   }
+  ],
+  "outro": [
+   "뉴진스 좋아했던 친구한테 보내기",
+   "팔로우하면 매일 K이슈 해외 반응"
+  ],
+  "outro_en": "Follow for daily K-buzz & global reactions",
+  "outro_photo": "nj-group-grass-full--ador.jpg"
+ }
+}

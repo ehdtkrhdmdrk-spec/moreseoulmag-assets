@@ -1,0 +1,207 @@
+{
+ "slug": "20261209-daily",
+ "category": "SEOUL TREND",
+ "seed": 12,
+ "credit": "Source: 다이소몰 상품 정보·아시아경제(12/5)·한국경제(12/5)·유튜브 조회수(12/8 수집) / Photo: 다이소몰",
+ "cover": {
+  "ko": {
+   "headline": "다이소 '빨간 집' 품절?\n헛걸음 전에 볼 것",
+   "summary": "5천 원 집 모양 vs 3천 원 24칸, 크기·가격 비교 + 24칸 채우기 아이디어까지 넘겨서 확인 →",
+   "photo": "daiso-house-front--daisomall.jpg",
+   "photo_credit": "다이소몰",
+   "focus_y": 0.45
+  }
+ },
+ "details": [
+  {
+   "no": "01",
+   "title": "5천 원 '빨간 집' 캘린더",
+   "body": [
+    [
+     "가격",
+     "5,000원 · 서랍 24칸 (24일분)"
+    ],
+    [
+     "크기",
+     "약 27×32×5.5cm · 서랍 약 6×4.8×3.8cm"
+    ],
+    [
+     "상황",
+     "작년 품절, 올해도 구하기 어렵다는 보도"
+    ]
+   ],
+   "photo": "daiso-house-open--daisomall.jpg",
+   "photo_credit": "다이소몰",
+   "focus_y": 0.5,
+   "tip_label": "TIP",
+   "tip": "양문을 열면 서랍 24칸, 안쪽엔 산타 'Order List' 그림까지"
+  },
+  {
+   "no": "02",
+   "title": "대안 ① 3천 원 24칸 체크",
+   "body": [
+    [
+     "가격",
+     "3,000원 · 하루 약 125원"
+    ],
+    [
+     "구성",
+     "빨간 체크·아이보리 큐브 상자 24개, 하나씩 빼서 쓰는 방식"
+    ],
+    [
+     "크기",
+     "약 32×22×5.5cm"
+    ]
+   ],
+   "photo": "daiso-plaid-tree--daisomall.jpg",
+   "photo_credit": "다이소몰",
+   "focus_y": 0.5,
+   "tip_label": "TIP",
+   "tip": "큐브를 빼서 그날 선물 상자로 바로 건넬 수 있어요"
+  },
+  {
+   "no": "03",
+   "title": "대안 ② 3천 원 14칸 북 캘린더",
+   "body": [
+    [
+     "모양",
+     "네이비 책 모양 · 금색 테두리 · 산타 그림"
+    ],
+    [
+     "추천",
+     "12월 11일~24일 딱 14일, 지금 시작하기 좋은 칸 수"
+    ]
+   ],
+   "photo": "daiso-plaid-side--daisomall.jpg",
+   "photo_credit": "다이소몰",
+   "focus_y": 0.5,
+   "tip_label": "TIP",
+   "tip": "세 제품 모두 빈 상자라 내용물은 직접 채워야 해요 (사진은 24칸 체크)"
+  },
+  {
+   "no": "04",
+   "title": "24칸, 뭐 넣지?",
+   "body": [
+    [
+     "간식",
+     "초콜릿·사탕·젤리 (서랍 높이 약 3.8cm)"
+    ],
+    [
+     "소품",
+     "헤어핀·스티커·반지·미니 립밤"
+    ],
+    [
+     "0원 버전",
+     "하루 한 줄 손편지 쪽지"
+    ]
+   ],
+   "photo": "daiso-house-drawer--daisomall.jpg",
+   "photo_credit": "다이소몰",
+   "focus_y": 0.5,
+   "tip_label": "TIP",
+   "tip": "서랍이 작아서 큰 과자는 안 들어가요. 개별 포장 간식이 딱"
+  },
+  {
+   "no": "05",
+   "title": "왜 매년 품절될까",
+   "body": [
+    [
+     "시기",
+     "12월 1일부터 24일까지 매일 하나씩 여는 캘린더"
+    ],
+    [
+     "유튜브",
+     "'2만원짜리 어드벤트 캘린더' 리뷰 21.3만 뷰"
+    ],
+    [
+     "해외에선",
+     "독일 등 유럽에서 시작된 크리스마스 전통"
+    ]
+   ],
+   "photo": "daiso-plaid-front--daisomall.jpg",
+   "photo_credit": "다이소몰",
+   "focus_y": 0.5,
+   "tip_label": "WHY IT'S HOT",
+   "tip": "1일 전에 사야 의미가 있어서 11월 말~12월 초에 몰려요"
+  },
+  {
+   "title": "빨간 집 vs 체크, 너는?",
+   "body": [
+    [
+     "COMMENT",
+     "1번 빨간 집 / 2번 3천 원 체크"
+    ],
+    [
+     "SEND",
+     "같이 채울 친구·연인한테 보내기"
+    ],
+    [
+     "FOLLOW",
+     "K이슈의 해외 반응까지, 팔로우하면 매일"
+    ]
+   ],
+   "photo": "daiso-house-price--daisomall.jpg",
+   "photo_credit": "다이소몰",
+   "focus_y": 0.5
+  }
+ ],
+ "global": {
+  "en": {
+   "title": "Daiso's ₩5,000 advent calendar",
+   "body": [
+    [
+     "Red house",
+     "₩5,000, 24 drawers, hard to find again this year"
+    ],
+    [
+     "Alternatives",
+     "₩3,000 24-box plaid / 14-slot book type"
+    ],
+    [
+     "Tip",
+     "All are empty. Fill with snacks or notes"
+    ]
+   ],
+   "photo": "daiso-house-front--daisomall.jpg",
+   "photo_credit": "다이소몰"
+  },
+  "ja": {
+   "title": "ダイソー韓国の5,000ウォン アドベントカレンダー",
+   "body": [
+    [
+     "赤い家",
+     "5,000ウォン・引き出し24個、今年も入手困難"
+    ],
+    [
+     "代わりに",
+     "3,000ウォンの24箱チェック柄 / 14マスの本型"
+    ],
+    [
+     "ポイント",
+     "中身は空。お菓子や手紙を自分で入れる"
+    ]
+   ],
+   "photo": "daiso-house-front--daisomall.jpg",
+   "photo_credit": "다이소몰"
+  },
+  "zh": {
+   "title": "韓國大創5,000韓元聖誕倒數月曆",
+   "body": [
+    [
+     "紅色小屋",
+     "5,000韓元・24格抽屜，今年也難買"
+    ],
+    [
+     "替代款",
+     "3,000韓元24格格紋 / 14格書本款"
+    ],
+    [
+     "小提醒",
+     "都是空盒，零食、小卡要自己放"
+    ]
+   ],
+   "photo": "daiso-house-front--daisomall.jpg",
+   "photo_credit": "다이소몰"
+  }
+ }
+}

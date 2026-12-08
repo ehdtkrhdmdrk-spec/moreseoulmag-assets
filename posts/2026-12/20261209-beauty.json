@@ -1,0 +1,228 @@
+{
+ "slug": "20261209-beauty",
+ "category": "K-BEAUTY",
+ "seed": 31,
+ "credit": "Source: CJ올리브영 뉴스룸·시장경제신문(11/30)·미디어바로(12/7)·note(일본 블로그 2건)·Cosmopolitan TW·U Beauty·DailyView·유튜브 조회·댓글(12/8 수집)·Yahoo! JAPAN 리얼타임 검색",
+ "cover": {
+  "ko": {
+   "headline": "한국 오는 해외 친구가\n'올영 뭐 사?' 물으면",
+   "summary": "1.9억 건 구매 데이터로 뽑은 2026 올영 어워즈 1위만 모았어요 + 일본·대만·영어권 반응은 마지막 장에 →",
+   "photo": "oy-2026-bestof--oy.jpg",
+   "photo_credit": "올리브영",
+   "focus_y": 0.4,
+   "reaction": true
+  }
+ },
+ "details": [
+  {
+   "no": "01",
+   "title": "스킨케어 1위",
+   "body": [
+    [
+     "에센스·세럼",
+     "토리든 다이브인 저분자 히알루론산 세럼"
+    ],
+    [
+     "토너·미스트",
+     "달바 화이트 트러플 퍼스트 스프레이 세럼"
+    ],
+    [
+     "크림",
+     "에스트라 아토베리어365 크림"
+    ]
+   ],
+   "photo": "oy-2026-bestof--oy.jpg",
+   "photo_credit": "올리브영",
+   "focus_y": 0.7,
+   "tip_label": "WHY IT'S HOT",
+   "tip": "광고가 아니라 구매 1.9억 건 순위라 '실패 없는 리스트'로 통해요"
+  },
+  {
+   "no": "02",
+   "title": "마스크·선크림·립 1위",
+   "body": [
+    [
+     "마스크팩",
+     "메디힐 마데카소사이드 에센셜 마스크 흔적 리페어"
+    ],
+    [
+     "선케어",
+     "라운드랩 자작나무 수분 선크림"
+    ],
+    [
+     "립",
+     "롬앤 더 쥬시 래스팅 틴트"
+    ]
+   ],
+   "photo": "oy-2026-global--oy.jpg",
+   "photo_credit": "올리브영",
+   "focus_y": 0.6,
+   "tip_label": "TIP",
+   "tip": "전국 어워즈 팝업 25곳에서 수상 제품을 직접 테스트할 수 있어요 (12/6~30)"
+  },
+  {
+   "no": "03",
+   "title": "'글로벌' 부문 = 외국인이 산 것",
+   "body": [
+    [
+     "기준",
+     "글로벌몰 주문 + 한국 매장 외국인 구매"
+    ],
+    [
+     "수상",
+     "아누아 PDRN 히알루론산 캡슐 100 세럼 · 넘버즈인 5번 글루타치온 세럼 · 토리든 다이브인 마스크 (순위 없음)"
+    ],
+    [
+     "규모",
+     "글로벌몰 회원 520만 명"
+    ]
+   ],
+   "photo": "oy-2026-global--oy.jpg",
+   "photo_credit": "올리브영",
+   "focus_y": 0.4,
+   "tip_label": "WHY IT'S HOT",
+   "tip": "국내 1위와 외국인 픽이 꽤 달라요. 해외 친구 선물은 이 부문부터"
+  },
+  {
+   "no": "해외 반응",
+   "title": "① 해외에선 이렇게 본다",
+   "body": [
+    [
+     "일본",
+     "'연말 한국 가면 사는 리스트'로 저장, 블로그·X에 1~3위 정리 글"
+    ],
+    [
+     "대만",
+     "어워즈 리뷰 영상 21.9만 뷰 · Cosmopolitan·U Beauty '한국 필수 구매' 기사"
+    ],
+    [
+     "영어권",
+     "부문별 리뷰 영상 10.3만·4.1만 뷰, '과대평가' 반론도"
+    ],
+    [
+     "한국과 다른 점",
+     "한국은 '세일 득템', 해외는 '여행 쇼핑 리스트'"
+    ]
+   ],
+   "photo": "oy-2026-global--oy.jpg",
+   "photo_credit": "올리브영",
+   "focus_y": 0.5,
+   "tip_label": "인사이트",
+   "tip": "구매 데이터 순위라는 점이 해외에서 '믿고 사는 근거'가 돼요"
+  },
+  {
+   "no": "해외 반응",
+   "title": "② 해외 팬 댓글",
+   "body": [
+    {
+     "quote": "연말에 한국 가면 어워즈 1~3위만 사면 나도 친구도 선물 실패 없다",
+     "cc": "JP",
+     "who": "일본 X 공개 글 · 좋아요 88"
+    },
+    {
+     "quote": "라운드랩 토너, 토리든 세럼, 일리윤 크림이 내 피부를 바꿨다",
+     "cc": "EN",
+     "who": "영어권 어워즈 리뷰 영상 댓글 · 좋아요 9"
+    },
+    {
+     "quote": "대부분 과대평가됐고 피부 타입마다 다르다",
+     "cc": "EN",
+     "who": "영어권 YES/NO 리뷰 영상 인기 댓글 · 좋아요 20"
+    },
+    {
+     "quote": "헤어 마스크는 부드럽긴 한데 너무 기름져서 몇 번 쓰고 버렸다",
+     "cc": "TW",
+     "who": "대만 어워즈 리뷰 영상(21.9만 뷰) 댓글"
+    }
+   ],
+   "photo": "oy-2026-bestof--oy.jpg",
+   "photo_credit": "올리브영",
+   "focus_y": 0.5,
+   "tip_label": "인사이트",
+   "tip": "지금 사려면: 어워즈 팝업 25곳(12/6~30), 성수 올리브영N"
+  },
+  {
+   "title": "써본 거 있어?",
+   "body": [
+    [
+     "COMMENT",
+     "써본 제품 이름을 댓글로"
+    ],
+    [
+     "SAVE",
+     "저장해두고 올영 갈 때 꺼내보기"
+    ],
+    [
+     "SEND",
+     "한국 여행 오는 친구한테 보내기"
+    ],
+    [
+     "FOLLOW",
+     "K이슈의 해외 반응까지, 팔로우하면 매일"
+    ]
+   ],
+   "photo": "oy-2026-global--oy.jpg",
+   "photo_credit": "올리브영",
+   "focus_y": 0.5
+  }
+ ],
+ "global": {
+  "en": {
+   "title": "Olive Young Awards 2026: the No.1 list",
+   "body": [
+    [
+     "Based on",
+     "190M real purchases, 158 winners"
+    ],
+    [
+     "Skincare",
+     "Torriden Dive-In Serum · d'Alba Mist · AESTURA Cream"
+    ],
+    [
+     "Global pick",
+     "Anua PDRN Capsule Serum · numbuzin No.5 · Torriden Mask"
+    ]
+   ],
+   "photo": "oy-2026-bestof--oy.jpg",
+   "photo_credit": "올리브영"
+  },
+  "ja": {
+   "title": "オリヤンアワード2026 1位まとめ",
+   "body": [
+    [
+     "選定",
+     "1.9億件の購買データ、158商品"
+    ],
+    [
+     "スキンケア",
+     "トリデン ダイブイン セラム・ダルバ ミスト・エストラ クリーム"
+    ],
+    [
+     "グローバル部門",
+     "アヌア PDRN・ナンバーズイン5番・トリデン マスク"
+    ]
+   ],
+   "photo": "oy-2026-bestof--oy.jpg",
+   "photo_credit": "올리브영"
+  },
+  "zh": {
+   "title": "2026 Olive Young大賞 冠軍清單",
+   "body": [
+    [
+     "評選",
+     "1.9億筆購買數據，158項商品"
+    ],
+    [
+     "保養",
+     "Torriden精華・d'Alba噴霧・AESTURA乳霜"
+    ],
+    [
+     "全球部門",
+     "Anua PDRN・numbuzin 5號・Torriden面膜"
+    ]
+   ],
+   "photo": "oy-2026-bestof--oy.jpg",
+   "photo_credit": "올리브영"
+  }
+ }
+}
