@@ -42,6 +42,19 @@ def main():
             out["accounts"][u] = get(uid, token, u)
         except Exception as e:  # keep going if one account fails
             out["accounts"][u] = {"error": str(e)}
+    # optional: top posts for hashtags (reference hunting). HASHTAGS="jhope,제이홉"
+    for tag in [h.strip().lstrip("#") for h in os.environ.get("HASHTAGS", "").split(",") if h.strip()]:
+        try:
+            q = urllib.parse.urlencode({"user_id": uid, "q": tag, "access_token": token})
+            with urllib.request.urlopen(f"{API}/ig_hashtag_search?{q}", timeout=30) as r:
+                hid = json.load(r)["data"][0]["id"]
+            q = urllib.parse.urlencode({"user_id": uid, "limit": 50, "access_token": token,
+                "fields": "id,caption,media_type,timestamp,permalink,like_count,comments_count"})
+            with urllib.request.urlopen(f"{API}/{hid}/top_media?{q}", timeout=30) as r:
+                out.setdefault("hashtags", {})[tag] = json.load(r).get("data", [])
+        except Exception as e:
+            body = getattr(e, "read", lambda: b"")().decode("utf-8", "ignore")[:300]
+            out.setdefault("hashtags", {})[tag] = {"error": f"{e} {body}"}
     os.makedirs("data/competitors", exist_ok=True)
     p = f"data/competitors/{today}.json"
     json.dump(out, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

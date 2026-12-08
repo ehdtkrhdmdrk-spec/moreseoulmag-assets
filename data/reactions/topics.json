@@ -1,6 +1,84 @@
 [
- {"slug":"newjeans-split","en":"NewJeans Haerin Hyein","ja":"NewJeans ヘリン ヘイン","zh":"NewJeans 海麟 惠仁","es":"NewJeans Haerin Hyein","pt":"NewJeans Haerin Hyein","th":"NewJeans แฮริน ฮเยอิน","id":"NewJeans Haerin Hyein","vi":"NewJeans Haerin Hyein","ko":"뉴진스 해린 혜인","published_after_days":3,"ja_social":"NewJeans 2人","ptt_q":"NewJeans","ptt_boards":["KoreaStar"]},
- {"slug":"babymonster-drip","en":"BABYMONSTER DRIP","ja":"BABYMONSTER DRIP","zh":"BABYMONSTER DRIP","es":"BABYMONSTER","pt":"BABYMONSTER","th":"BABYMONSTER","id":"BABYMONSTER","vi":"BABYMONSTER","ko":"베이비몬스터","published_after_days":7,"ja_social":"BABYMONSTER","ptt_q":"BABYMONSTER","ptt_boards":["KoreaStar"]},
- {"slug":"oliveyoung-awards","en":"Olive Young haul","ja":"オリーブヤング 購入品","zh":"Olive Young 必買","es":"Olive Young Corea","pt":"Olive Young Coreia","th":"Olive Young เกาหลี","id":"Olive Young Korea","vi":"Olive Young Hàn Quốc","ko":"올리브영 어워즈 2026","published_after_days":14,"ja_social":"オリヤン 購入品"},
- {"slug":"daiso-korea","en":"Daiso Korea haul","ja":"韓国ダイソー 購入品","zh":"韓國大創","es":"Daiso Corea","pt":"Daiso Coreia","th":"ไดโซะ เกาหลี","id":"Daiso Korea","vi":"Daiso Hàn Quốc","ko":"다이소 어드벤트 캘린더","published_after_days":30,"ja_social":"韓国ダイソー"}
+ {
+  "slug": "newjeans-split",
+  "en": "NewJeans Haerin Hyein",
+  "ja": "NewJeans ヘリン ヘイン",
+  "zh": "NewJeans 海麟 惠仁",
+  "es": "NewJeans Haerin Hyein",
+  "pt": "NewJeans Haerin Hyein",
+  "th": "NewJeans แฮริน ฮเยอิน",
+  "id": "NewJeans Haerin Hyein",
+  "vi": "NewJeans Haerin Hyein",
+  "ko": "뉴진스 해린 혜인",
+  "published_after_days": 3,
+  "ja_social": "NewJeans 2人",
+  "ptt_q": "NewJeans",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "babymonster-drip",
+  "en": "BABYMONSTER DRIP",
+  "ja": "BABYMONSTER DRIP",
+  "zh": "BABYMONSTER DRIP",
+  "es": "BABYMONSTER",
+  "pt": "BABYMONSTER",
+  "th": "BABYMONSTER",
+  "id": "BABYMONSTER",
+  "vi": "BABYMONSTER",
+  "ko": "베이비몬스터",
+  "published_after_days": 7,
+  "ja_social": "BABYMONSTER",
+  "ptt_q": "BABYMONSTER",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "oliveyoung-awards",
+  "en": "Olive Young haul",
+  "ja": "オリーブヤング 購入品",
+  "zh": "Olive Young 必買",
+  "es": "Olive Young Corea",
+  "pt": "Olive Young Coreia",
+  "th": "Olive Young เกาหลี",
+  "id": "Olive Young Korea",
+  "vi": "Olive Young Hàn Quốc",
+  "ko": "올리브영 어워즈 2026",
+  "published_after_days": 14,
+  "ja_social": "オリヤン 購入品"
+ },
+ {
+  "slug": "daiso-korea",
+  "en": "Daiso Korea haul",
+  "ja": "韓国ダイソー 購入品",
+  "zh": "韓國大創",
+  "es": "Daiso Corea",
+  "pt": "Daiso Coreia",
+  "th": "ไดโซะ เกาหลี",
+  "id": "Daiso Korea",
+  "vi": "Daiso Hàn Quốc",
+  "ko": "다이소 어드벤트 캘린더",
+  "published_after_days": 30,
+  "ja_social": "韓国ダイソー"
+ },
+ {
+  "slug": "jhope-ap",
+  "en": "j-hope Audemars Piguet",
+  "ja": "J-HOPE オーデマピゲ",
+  "zh": "J-HOPE 愛彼",
+  "es": "j-hope Audemars Piguet",
+  "pt": "j-hope Audemars Piguet",
+  "th": "j-hope Audemars Piguet",
+  "id": "j-hope Audemars Piguet",
+  "vi": "j-hope Audemars Piguet",
+  "ko": "제이홉 오데마 피게",
+  "published_after_days": 3,
+  "ja_social": "ホソク オーデマピゲ",
+  "ptt_q": "J-HOPE",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ }
 ]

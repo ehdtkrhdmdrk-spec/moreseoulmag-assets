@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "17 11 * * *"   # 20:17 KST, before the 20:43 topic task
   workflow_dispatch:
+    inputs:
+      hashtags:
+        description: comma separated hashtags
+        required: false
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -14,6 +19,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          HASHTAGS: ${{ inputs.hashtags }}
       - run: python3 tools/collect_youtube.py
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
