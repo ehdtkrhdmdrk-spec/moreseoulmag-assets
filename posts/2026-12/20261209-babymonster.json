@@ -1,20 +1,155 @@
 {
  "slug": "20261209-babymonster",
  "reel": {
-  "kicker": "베이비몬스터 기록 · 해외 반응은 끝에",
-  "hook": ["정규 1집 하나로", "스포티파이 10억"],
-  "hook_en": "BABYMONSTER's 1st album hits 1 billion Spotify streams",
-  "hook_photo": "bm-drip-group--yg.jpg", "hook_credit": "YG엔터테인먼트", "hook_focus_y": 0.45,
-  "items": [
-   {"title": "'DRIP' 앨범 10억 스트리밍", "sub": "11월 5일 돌파, YG 12월 8일 발표", "en": "DRIP passed 1B streams on Spotify", "photo": "bm-drip-mv--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.5},
-   {"title": "타이틀곡만 3억 스트리밍", "sub": "뮤비 4억 뷰, 퍼포먼스 영상 2억 뷰", "en": "Title track 300M+, MV 400M+ views", "photo": "bm-drip-perf--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.5},
-   {"title": "THE FIRST TAKE 7,319만 뷰", "sub": "K팝 아티스트 영상 중 최고 기록", "en": "73.19M views on THE FIRST TAKE, K-pop's highest", "photo": "bm-drip-ahyeon--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.4},
-   {"title": "2027년 4월 코첼라 무대", "sub": "월드투어 26개 도시 43회 공연", "en": "Coachella in April 2027, 43-show world tour", "photo": "bm-group-pink--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.45},
-   {"no": "해외 반응", "title": "일본 매체 '10억 돌파' 보도", "sub": "CDJournal·RBB TODAY", "en": "Japan: CDJournal and RBB TODAY reported it", "photo": "bm-drip-pharita--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.4},
-   {"no": "해외 반응", "title": "\"라이브 실력으로 증명\"", "sub": "해외 쇼츠 8.5만 뷰 인기 댓글", "en": "'Their live skills prove it' — top YouTube comment", "photo": "bm-group-party--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.45}
+  "kicker": "베몬 2027 일정 총정리 · 나라별 반응은 끝에",
+  "hook": [
+   "스포티파이 10억 찍고",
+   "코첼라·런던·상파울루"
   ],
-  "outro": ["베몬 입덕한 친구한테 보내기", "팔로우하면 매일 K이슈 해외 반응"],
-  "outro_en": "Follow for daily K-buzz & global reactions",
+  "hook_en": "1B streams, then Coachella, London and São Paulo",
+  "hook_photo": "bm-drip-group--yg.jpg",
+  "hook_credit": "YG엔터테인먼트",
+  "hook_focus_y": 0.45,
+  "items": [
+   {
+    "title": "정규 1집 'DRIP' 10억 스트리밍",
+    "sub": "스포티파이 · YG 12/8 발표",
+    "en": "DRIP passed 1B streams on Spotify",
+    "photo": "bm-drip-mv--yg.jpg",
+    "credit": "YG엔터테인먼트",
+    "focus_y": 0.5
+   },
+   {
+    "title": "THE FIRST TAKE 7,319만 뷰",
+    "sub": "K팝 아티스트 영상 중 최고 기록",
+    "en": "73.19M views on THE FIRST TAKE, K-pop's highest",
+    "photo": "bm-drip-ahyeon--yg.jpg",
+    "credit": "YG엔터테인먼트",
+    "focus_y": 0.4
+   },
+   {
+    "no": "2027.3",
+    "title": "멕시코시티·보고타·산티아고·상파울루",
+    "sub": "3/11 · 3/14 · 3/16 · 3/18",
+    "en": "Latin America: Mexico City, Bogotá, Santiago, São Paulo",
+    "photo": "bm-drip-perf--yg.jpg",
+    "credit": "YG엔터테인먼트",
+    "focus_y": 0.5
+   },
+   {
+    "no": "2027.3~4",
+    "title": "런던·브뤼셀·암스테르담",
+    "sub": "3/31 · 4/2 · 4/4",
+    "en": "Europe: London, Brussels, Amsterdam",
+    "photo": "bm-group-pink--yg.jpg",
+    "credit": "YG엔터테인먼트",
+    "focus_y": 0.45
+   },
+   {
+    "no": "2027.4",
+    "title": "코첼라 4/11 · 4/18 (일요일)",
+    "sub": "지수·NCT와 함께 K팝 라인업",
+    "en": "Coachella, Sundays Apr 11 & 18",
+    "photo": "bm-group-party--yg.jpg",
+    "credit": "YG엔터테인먼트",
+    "focus_y": 0.45
+   },
+   {
+    "no": "FINAL",
+    "title": "사이타마 4/24·25 → 서울 5/7~9",
+    "sub": "26개 도시 43회 공연 마무리",
+    "en": "Encores: Saitama, then Seoul May 7–9 · 26 cities, 43 shows",
+    "photo": "bm-drip-pharita--yg.jpg",
+    "credit": "YG엔터테인먼트",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 '3단 고음' 분석 100만 뷰",
+    "sub": "\"저음→고음 대비가 최고\" 공감 779",
+    "en": "Japan: high-note analysis video hits 1M views",
+    "photo": "bm-drip-ahyeon--yg.jpg",
+    "credit": "YG엔터테인먼트",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "중남미 '티켓 가격' 기사 20건",
+    "sub": "멕시코 Excélsior · Billboard Brasil 등",
+    "en": "Mexico & Brazil media rush to cover ticket prices",
+    "photo": "bm-drip-perf--yg.jpg",
+    "credit": "YG엔터테인먼트",
+    "focus_y": 0.5
+   },
+   {
+    "board": {
+     "topic": "베이비몬스터 DRIP 10억 · 2027 투어",
+     "title": "나라별 반응 한눈에",
+     "labels": [
+      "칭찬·기대",
+      "밈·중립",
+      "걱정·불만"
+     ],
+     "rows": [
+      {
+       "cc": "EN",
+       "name": "영어권",
+       "heat": 5,
+       "pos": 24,
+       "neu": 17,
+       "neg": 3,
+       "basis": "댓글 44",
+       "line": "라이브 실력 칭찬이 최다, \"많이 지쳐 보여, 쉬게 해줘\" 걱정도"
+      },
+      {
+       "cc": "JP",
+       "name": "일본",
+       "heat": 4,
+       "pos": 6,
+       "neu": 3,
+       "neg": 0,
+       "basis": "댓글·X 9",
+       "line": "'3단 고음' 분석 영상 100만 뷰 \"저음→고음 대비 최고\""
+      },
+      {
+       "cc": "TW",
+       "name": "대만",
+       "heat": 3,
+       "pos": 17,
+       "neu": 0,
+       "neg": 5,
+       "basis": "PTT 22",
+       "line": "신곡 'DESERVE' \"好聽(좋다)\" 다수, 파트 분배 불만도"
+      },
+      {
+       "cc": "ES·PT",
+       "name": "중남미·브라질",
+       "heat": 4,
+       "basis": "보도 20",
+       "line": "멕시코·브라질 매체 \"공연 날짜·티켓 가격\" 기사 20건",
+       "nobar": "댓글 데이터 부족 · 스페인어·포르투갈어 보도 20건"
+      },
+      {
+       "cc": "ID",
+       "name": "인도네시아",
+       "heat": 3,
+       "basis": "보도 10",
+       "line": "\"자카르타 비하인드도 올려줘\" 댓글 좋아요 962",
+       "nobar": "댓글 데이터 부족 · 인니어 보도 10건"
+      }
+     ],
+     "verdict": "어딜 가나 '라이브 실력' 칭찬. 투어가 가는 나라일수록 반응이 뜨거워요",
+     "note": "12/9 수집. 감도: 유튜브·PTT·X 인기 댓글을 직접 읽고 분류. 관심도: 상위 영상 조회수·보도 수 기준"
+    },
+    "beats": 8
+   }
+  ],
+  "outro": [
+   "어느 도시 갈래? 댓글로",
+   "같이 갈 친구한테 보내기",
+   "팔로우하면 매일 K이슈 해외 반응"
+  ],
+  "outro_en": "Which city are you going to? Comment below",
   "outro_photo": "bm-drip-group--yg.jpg"
  }
 }

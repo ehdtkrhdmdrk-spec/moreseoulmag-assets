@@ -1,73 +1,168 @@
 {
  "slug": "20261209-newjeans-am",
  "reel": {
-  "kicker": "뉴진스 공식 발표 · 해외 반응은 끝에",
+  "kicker": "30초 정리 · 나라별 반응은 끝에",
   "hook": [
-   "2명이어도",
-   "뉴진스일까?"
+   "5명→2명",
+   "그동안 무슨 일이?"
   ],
-  "hook_en": "NewJeans returns as a duo. Is it still NewJeans?",
+  "hook_en": "NewJeans went from 5 to 2. Here's how.",
   "hook_photo": "nj-group-window-full--ador.jpg",
   "hook_credit": "ADOR",
   "hook_focus_y": 0.5,
   "items": [
    {
-    "title": "해린·혜인, 뉴진스 새 앨범",
-    "sub": "2027년 상반기, 약 3년 만",
-    "en": "Haerin & Hyein: new NewJeans album in 1H 2027",
+    "no": "2024.11",
+    "title": "5명 전원 '계약 해지' 선언",
+    "sub": "'NJZ'로 독자 활동 시도",
+    "en": "Nov 2024: all five announce they're leaving ADOR",
+    "photo": "nj-concept-pool--ador.jpg",
+    "credit": "ADOR",
+    "focus_y": 0.35
+   },
+   {
+    "no": "2025.3",
+    "title": "법원, 독자 활동 금지",
+    "sub": "가처분 인용 → 활동 전면 중단",
+    "en": "Mar 2025: court blocks independent activities",
+    "photo": "nj-concept-hat--ador.jpg",
+    "credit": "ADOR",
+    "focus_y": 0.35
+   },
+   {
+    "no": "2025.10",
+    "title": "법원 \"계약 유효\" 판결",
+    "sub": "11월 해린·혜인 먼저 복귀 의사",
+    "en": "Oct 2025: contracts ruled valid; Nov: Haerin & Hyein return",
     "photo": "nj-group-grass-full--ador.jpg",
     "credit": "ADOR",
     "focus_y": 0.5
    },
    {
-    "title": "민지는 연기, 하니는 솔로",
-    "sub": "ADOR 12월 8일 위버스 공지",
-    "en": "Minji turns to acting, Hanni goes solo",
-    "photo": "nj-mv-still--ador.jpg",
+    "no": "2025.12",
+    "title": "하니 복귀, 다니엘 계약 해지",
+    "sub": "민지는 그때 협의 중",
+    "en": "Dec 2025: Hanni returns, Danielle's contract terminated",
+    "photo": "nj-group-window-full--ador.jpg",
     "credit": "ADOR",
     "focus_y": 0.5
    },
    {
+    "no": "2026.12.8",
+    "title": "해린·혜인 둘이 새 앨범",
+    "sub": "2027 상반기 · 민지 연기 · 하니 솔로",
+    "en": "Haerin & Hyein album in 1H 2027; Minji acting, Hanni solo",
+    "photo": "nj-group-grass-full--ador.jpg",
+    "credit": "ADOR",
+    "focus_y": 0.5
+   },
+   {
+    "no": "NEXT",
     "title": "\"4명 함께할 문은 열어둬\"",
-    "sub": "단체 활동 시점은 미정",
-    "en": "Door open for all four, no timeline yet",
-    "photo": "nj-group-window-full--ador.jpg",
+    "sub": "ADOR 공지 · 시점은 미정",
+    "en": "ADOR: door open for all four, no date yet",
+    "photo": "nj-group-grass-full--ador.jpg",
     "credit": "ADOR",
     "focus_y": 0.6
    },
    {
     "no": "해외 반응",
-    "title": "일본: 속보 글 좋아요 8,471",
-    "sub": "X에서 'NewJeans 2인 체제' 화제",
-    "en": "Japan: the breaking post got 8,471 likes on X",
+    "title": "일본 \"시간을 되돌리고 싶다\"",
+    "sub": "유튜브 댓글 공감 452 · 일본 반응 1위",
+    "en": "Japan: 'I don't want them back, I want time back'",
     "photo": "nj-concept-hat--ador.jpg",
     "credit": "ADOR",
     "focus_y": 0.35
    },
    {
     "no": "해외 반응",
-    "title": "대만: \"2Jeans 됐네\"",
-    "sub": "PTT \"신선하다\" vs \"이해 안 돼\"",
-    "en": "Taiwan PTT: '2Jeans now' — fans split",
+    "title": "영어권 \"K팝 저주는 화요일\"",
+    "sub": "큰 소식은 늘 화요일? 공감 1,857",
+    "en": "'New kpop curse: Tuesdays' — 1,857 likes",
     "photo": "nj-concept-pool--ador.jpg",
     "credit": "ADOR",
     "focus_y": 0.35
    },
    {
-    "no": "해외 반응",
-    "title": "영국 BBC: 법정 다툼 끝 듀오",
-    "sub": "영어 뉴스 영상 11만 뷰, Variety·Forbes도",
-    "en": "BBC, Variety and Forbes all covered it",
-    "photo": "nj-mv-still--ador.jpg",
-    "credit": "ADOR",
-    "focus_y": 0.4
+    "board": {
+     "topic": "뉴진스 해린·혜인 2인 컴백",
+     "title": "나라별 반응 한눈에",
+     "labels": [
+      "기대·응원",
+      "지켜보자",
+      "아쉬움·비판"
+     ],
+     "rows": [
+      {
+       "cc": "KR",
+       "name": "한국 (비교)",
+       "heat": 5,
+       "pos": 2,
+       "neu": 9,
+       "neg": 37,
+       "basis": "댓글 48",
+       "line": "소속사 향한 분노가 대부분 \"5명이 뉴진스\""
+      },
+      {
+       "cc": "JP",
+       "name": "일본",
+       "heat": 4,
+       "pos": 9,
+       "neu": 13,
+       "neg": 15,
+       "basis": "댓글 37",
+       "line": "\"시간을 되돌리고 싶다\" 슬픔 속 해린·혜인 응원도 많음"
+      },
+      {
+       "cc": "EN",
+       "name": "영어권",
+       "heat": 4,
+       "pos": 0,
+       "neu": 10,
+       "neg": 6,
+       "basis": "댓글 16",
+       "line": "\"K팝 저주는 화요일\" 밈으로 충격을 농담 처리"
+      },
+      {
+       "cc": "TW",
+       "name": "대만",
+       "heat": 3,
+       "pos": 4,
+       "neu": 14,
+       "neg": 6,
+       "basis": "PTT 24",
+       "line": "\"2Jeans 됐네\" 밈, 왜 이렇게 됐는지 궁금증이 대부분"
+      },
+      {
+       "cc": "ES·PT",
+       "name": "중남미·브라질",
+       "heat": 3,
+       "basis": "보도 18",
+       "line": "Infobae·Billboard Brasil 등 \"소송 끝 2명 복귀\" 사실 전달 위주",
+       "nobar": "댓글 데이터 부족 · 스페인어·포르투갈어 보도 18건"
+      },
+      {
+       "cc": "VI·ID",
+       "name": "베트남·인니",
+       "heat": 2,
+       "basis": "보도 16",
+       "line": "베트남 Kenh14 \"뉴진스엔 미래가 없다\" 제목까지",
+       "nobar": "댓글 데이터 부족 · 베트남어·인니어 보도 16건"
+      }
+     ],
+     "verdict": "한국은 분노, 일본은 슬프지만 응원, 영어권은 밈. 해린·혜인 응원은 일본에서 가장 많아요",
+     "note": "12/9 수집. 감도: 유튜브·PTT·X 인기 댓글을 직접 읽고 분류. 관심도: 상위 영상 조회수·현지 보도 수 기준"
+    },
+    "beats": 8
    }
   ],
   "outro": [
-   "뉴진스 좋아했던 친구한테 보내기",
-   "팔로우하면 매일 K이슈 해외 반응"
+   "너라면? 댓글로 골라줘",
+   "1 둘이라도 듣는다",
+   "2 완전체 기다린다",
+   "버니즈 친구한테 보내기"
   ],
-  "outro_en": "Follow for daily K-buzz & global reactions",
+  "outro_en": "Would you listen to the duo? Comment 1 or 2",
   "outro_photo": "nj-group-grass-full--ador.jpg"
  }
 }

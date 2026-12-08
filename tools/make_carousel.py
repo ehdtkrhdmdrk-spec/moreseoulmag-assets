@@ -287,7 +287,14 @@ def build_v2(spec, out_dir, photo=None):
         cr = all_sources if i == total else (f"Photo: {pc}" if pc else "")
         if kind == "cover":
             s = dict(s, credit=cr)
-        im = slide(bg, s, lang, i, total) if kind == "cover" else detail_slide(sbg, s, lang, i, total, cat, cr)
+        if kind == "detail" and s.get("board"):  # 나라별 반응·감도 한눈에 (tools/make_board.py)
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import make_board
+            im = make_board.render(dict(s["board"], page=f"{lang.upper()}  {i}/{total}"), "card")
+            if cr and not isinstance(cr, dict):
+                ImageDraw.Draw(im).text((M, H - 58), cr, font=font("reg", "ko", 17), fill=(125, 125, 125))
+        else:
+            im = slide(bg, s, lang, i, total) if kind == "cover" else detail_slide(sbg, s, lang, i, total, cat, cr)
         p = os.path.join(out_dir, f"{spec['slug']}-{i:02d}-{lang}.jpg")
         im.save(p, "JPEG", quality=92); paths.append(p)
     return paths

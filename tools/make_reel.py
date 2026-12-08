@@ -43,7 +43,7 @@ def ease_out(t):
 
 
 def load_photo(name):
-    return Image.open(os.path.join(ROOT, "photos", name)).convert("RGB")
+    return Image.open(name if os.path.isabs(name) else os.path.join(ROOT, "photos", name)).convert("RGB")
 
 
 def bg_frame(img, fy, t, dur):
@@ -162,6 +162,13 @@ def build(spec_path, out, music=True):
                    credit=r.get("hook_credit"), lines=r["hook"], kicker=r.get("kicker"), en=r.get("hook_en"))]
     i = 0
     for it in r["items"]:
+        if it.get("board"):  # 나라별 반응 보드: 읽을 시간을 주려고 길게(기본 8박 = 4초)
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import make_board
+            bp = os.path.join(tempfile.mkdtemp(), "board.png")
+            make_board.render(it["board"], "reel").save(bp)
+            scenes.append(dict(kind="board", dur=BEAT * it.get("beats", 8), photo=bp, fy=0.5, credit=None))
+            continue
         if "no" not in it:  # items with their own label (e.g. "해외 반응") don't take a number
             i += 1
         scenes.append(dict(kind="item", dur=BEAT * 4, photo=it["photo"], fy=it.get("focus_y"),
@@ -187,6 +194,9 @@ def build(spec_path, out, music=True):
         img = load_photo(s["photo"])
         for f in range(int(round(s["dur"] * FPS))):
             t = f / FPS
+            if s["kind"] == "board":  # static, no zoom/shade/text overlay so the table stays readable
+                fr = chrome(img.copy(), (elapsed + t) / total, None, t)
+                ff.stdin.write(fr.tobytes()); continue
             fr = shade(bg_frame(img, s.get("fy"), t, s["dur"]), 1.2 if s["kind"] == "outro" else 1.0)
             if s["kind"] == "hook":
                 lines = [(x, 116, "black") for x in s["lines"]]
