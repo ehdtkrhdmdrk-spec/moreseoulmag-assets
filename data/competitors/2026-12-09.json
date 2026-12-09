@@ -1,351 +1,433 @@
 {
- "collected_at": "2026-12-09T00:49:07.719833+09:00",
+ "collected_at": "2026-12-09T12:04:01.047418+09:00",
  "accounts": {
   "eyesmag": {
    "id": "17841400690880481",
-   "followers_count": 1448462,
-   "media_count": 72568,
+   "followers_count": 1448922,
+   "media_count": 72579,
    "username": "eyesmag",
    "media": {
     "data": [
      {
+      "id": "18112575248246880",
+      "caption": "채령님 이렇게 예쁘신데 밖에 나오셔도 되나요.🥹 채령(chaerrry0)의 짧은 춤 공유합니다. 영상이 안 끝나는데 어떡하죠? 🎥 아이즈매거진",
+      "comments_count": 1,
+      "like_count": 31,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgtj-NNC8bM/",
+      "timestamp": "2026-12-09T03:00:16+0000",
+      "reposts_count": 2,
+      "view_count": 2053
+     },
+     {
+      "id": "18080638829749281",
+      "caption": "#광고 스탠드오일이 2027 공개채용을 통해 함께 성장할 주니어 디자이너를 모집합니다.💗 기획부터 샘플링, 양산 전 QC까지 제품의 A to Z를 직접 경험할 수 있는 것은 물론 최종 합격 시 입사축하금 300만 원과 우수 디자이너 인스파이어링 트립 기회까지 지원하는데요.✈️ 모집 마감은 12월 21일 월요일 23시 59분까지. 자유 양식의 이력서와 나만의 감각이 담긴 포트폴리오로 간편하게 접수 가능하죠.👀 스탠드오일(standoil)과 함께 일상의 흐름을 새로운 디자인으로 풀어내고 싶다면 지금 바로 코자 채용 홈페이지에서 지원해 보세요. 📸 스탠드오일",
+      "comments_count": 0,
+      "like_count": 2,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtkHgYkoE9/",
+      "timestamp": "2026-12-09T03:00:02+0000",
+      "reposts_count": 0
+     },
+     {
+      "id": "18239756338321790",
+      "caption": "채령이라 쓰고 겨쿨이라고 읽음.💙 딥(deepp_kr) 팝업 스토어에서 만난 채령(chaerrry0), 아침잠 다 깨게 만드는 미모 보고 가세요.🥹 🎥 아이즈매거진\n\n📍서울 성동구 성수이로 62",
+      "comments_count": 1,
+      "like_count": 46,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgtj77FhDdZ/",
+      "timestamp": "2026-12-09T02:59:44+0000",
+      "reposts_count": 2,
+      "view_count": 2259
+     },
+     {
+      "id": "17957631492299775",
+      "caption": "총상금 15억 원의 세계 정상급 테니스 선수 6인의 빅매치가 곧 한국에서 열립니다.🎾 현대카드(hyundaicard) 컬처프로젝트 32 ‘네이버 × 현대카드 THE SIX’가 12월 25일부터 27일까지 네이버 아레나 앳 인스파이어에서 펼쳐집니다. 아리나 사발렌카, 엘레나 리바키나, 이가 시비옹테크, 나오미 오사카, 미라 안드레예바, 자스민 파올리니가 한자리에 모이는데요.👀 \n\n우승 상금만 무려 7억 5천만 원이 걸린 코트 위 승부부터, 선수들의 연습을 가까이에서 지켜보는 ‘Practice Viewing’, 홍예리와 심시연의 ‘Pre-match’까지. 여기에 다양한 현장 이벤트와 경품, 결승전 종료 후 참가 선수 6인 전원이 함께하는 시상식까지 볼 수 있는데요. 연말을 뜨겁게 달굴 이번 빅매치의 관전 포인트를 슬라이드에서 확인하고, 네이버(naver_official)에서 예매해 보세요. 🏆 📸 네이버",
+      "comments_count": 1,
+      "like_count": 33,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgtd8X7IA8f/",
+      "timestamp": "2026-12-09T02:06:47+0000",
+      "reposts_count": 0
+     },
+     {
+      "id": "17942801328403321",
+      "caption": "커피빈이 ‘커피서울’로 이름을 바꿉니다.☕️ 커피빈코리아가 ‘The Coffee Bean & Tea Leaf’ 로고 사용 계약 종료에 따라 새로운 상호 ‘커피서울’을 선보입니다. 12월 8일 삼성로점을 시작으로 전국 매장에 새 이름과 로고를 순차적으로 적용하는데요.☑️ 새 로고는 광화문을 모티프로 디자인했습니다. 기존 본사 직영 운영 체제와 멤버십 혜택은 유지되며, 커피빈 카드 충전 잔액과 보유 쿠폰도 별도 절차 없이 계속 사용할 수 있습니다. 📸 커피빈",
+      "comments_count": 13,
+      "like_count": 544,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgtZ0Z5hAYg/",
+      "timestamp": "2026-12-09T01:30:47+0000",
+      "reposts_count": 3
+     },
+     {
+      "id": "18146894773524968",
+      "caption": "#광고 토스가 이젠 밥까지 챙겨주네요.🍩🚚 앱 속에서만 만나던 ‘토스 안정식당’이 실제 푸드트럭이 되어 전국에 등장했습니다.✊🏻 어제는 상암에 나타난 안정식당을 직접 다녀왔는데요.☀️ 방송국이 밀집한 상암에서 바쁜 하루를 보내는 직장인들에게 도넛과 따뜻한 감자수프, 음료는 물론 오늘의 안정감 운세를 뽑아보는 띠부띠부씰과 다양한 굿즈까지 선물하며 출퇴근길에 잠깐의 여유를 더했습니다.💙 이번 캠페인은 12월 12일까지 전국 곳곳, 안정감이 필요한 곳으로 찾아간다고 하니, 가까운 곳에 토스(toss.im)푸드트럭이 찾아오는지 확인해 보세요! 🎥 아이즈매거진",
+      "comments_count": 3,
+      "like_count": 167,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgtWY2Sh2A1/",
+      "timestamp": "2026-12-09T01:00:05+0000",
+      "reposts_count": 2,
+      "view_count": 55268
+     },
+     {
+      "id": "17915599155595791",
+      "caption": "피카츄를 복복복 해야만 해…💜 포터(porter_yoshida_co.official)가 포켓몬 30주년을 기념한 협업 컬렉션을 선보입니다. 아웃도어 베스트에서 영감받은 가방 5종에 몬스터볼을 닮은 포켓과 피카츄를 떠올리는 노란 디테일을 더했는데요. ⚡️ 안감에는 다양한 표정의 피카츄와 피카츄로 변신하려는 메타몽이 숨어 있습니다. 복슬복슬한 피카츄 꼬리 참부터 러버 키링, 티셔츠까지 함께 선보입니다. 오는 12월 23일 출시 예정이며, 제품과 디테일은 슬라이드에서 확인해 보세요. 📸 요시다 포터",
+      "comments_count": 5,
+      "like_count": 277,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtTcSlIEIg/",
+      "timestamp": "2026-12-09T00:35:49+0000",
+      "reposts_count": 4
+     },
+     {
+      "id": "18162840682507780",
+      "caption": "#광고 QWER이 이번엔 라스베이거스에 출격합니다!✨ 현지 기준 12월 11일 개막하는 ‘광장 축제’는 TFT(playtftkr) 베이거스 오픈과 리프트바운드(riftboundkr) 북미 지역 챔피언십이 한데 열리는 커뮤니티 이벤트인데요.🎮 QWER(qwerband_official) 멤버 전원과 비트펠라 하우스(beatpellahouse)의 허클(huckleslife), 정혁(artistboy_)도 선수로 참가합니다. 13일에는 축제의 피날레를 장식할 ‘광장 축제: 앙코르’가 기다리고 있죠. QWER과 비트펠라 하우스는 물론, 다양한 해외 일렉트로닉 뮤직 아티스트들이 무대에 오를 예정! 대회부터 공연까지 이어지는 축제 소식은 TFT 한국 공식 계정 그리고 <아이즈매거진>에서 확인해 보세요. 🎥 라이엇게임즈",
+      "comments_count": 4,
+      "like_count": 124,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtP3e1EvcY/",
+      "timestamp": "2026-12-09T00:03:47+0000",
+      "reposts_count": 10
+     },
+     {
+      "id": "17973456536964535",
+      "caption": "샌드웜 보러 잠실 갑니다.🏜️ 오는 12월 16일 <듄: 파트 3> 개봉을 앞두고 서울스카이(seoulsky_official)에 아라키스가 펼쳐졌습니다. 황금빛 ‘무앗딥의 신전’과 영화 속 실제 코스튬을 전시한 ‘아라키스 황궁’부터 121층에 등장한 거대한 샌드웜까지. 특히 ‘샤이훌루드 존’에서는 창밖으로 펼쳐지는 서울의 스카이라인과 샌드웜을 한 프레임에 담을 수 있는데요.⏳ 같은 층 스카이샵에는 모래볼과 메탈 키링은 물론, 서울스카이 콜라보 한정 무앗딥 인형 키링과 아크릴 스탠드도 준비돼 있죠. 전시를 둘러본 뒤에는 스카이데크와 스카이테라스에서 서울 전망까지 즐겨보세요. 이번 협업은 2027년 3월 1일까지 이어집니다. 현장의 모습은 슬라이드에서 확인하세요. 🎥 아이즈매거진\n\n📍서울 송파구 올림픽로 300 117~123층",
+      "comments_count": 3,
+      "like_count": 389,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtM2qrIP6h/",
+      "timestamp": "2026-12-08T23:37:27+0000",
+      "reposts_count": 8
+     },
+     {
+      "id": "18111267265976331",
+      "caption": "#광고 여자들아, 우리 이제 가볍게 좀 살자.💗 립스틱에 블러셔, 거울, 카드 지갑까지 챙기느라 가방이 무거웠다면 주목해 보세요. 바렐리(vareli_kr)가 휴대폰에 부착해 사용하는 신개념 뷰티템 ‘하트포켓 무드 듀’를 선보입니다. 슬라이드형 맥세이프 디자인으로 립부터 치크, 아이 메이크업까지 하나로 해결할 수 있는데요.💄 여기에 두 개의 하트 거울과 카드 슬롯까지 갖춰 수정 화장은 물론 교통카드까지 간편하게 챙길 수 있죠.🪞 로지 듀 터치, 밀크티 듀 터치, 라떼 듀 터치까지 총 3가지 컬러로 구성된 이번 제품. 이제 파우치 대신 휴대폰 하나만 들고 외출해도 되겠네요.💕 자세한 모습은 슬라이드에서 확인해 보세요. 📸 바렐리",
+      "comments_count": 16,
+      "like_count": 252,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtInI3IMiD/",
+      "timestamp": "2026-12-08T23:00:02+0000",
+      "reposts_count": 8
+     },
+     {
+      "id": "17907224475366705",
+      "caption": "뉴진스 민지가 91학번 연극과 신입생으로 변신합니다.🎬 <마이데일리> 단독 보도에 따르면, 민지는 첫 드라마 <서울예전(가제)>에 출연하는데요. 1991년 서울예전을 배경으로 청춘들의 꿈과 사랑을 그리는 작품입니다. 민지가 맡는 역할은 아역 배우 출신의 연극과 신입생 ‘김부경’. 청순한 외모에 감정을 숨기지 못하는 솔직한 성격으로, 대학 입학 후 첫사랑에 눈뜨는 인물이죠. <응답하라 1994>와 <응답하라 1997>을 공동 집필한 김란주 작가가 대본을 쓰고, 하이지음스튜디오가 제작합니다. 류승룡·신동엽·전도연·유재석 등 실제 서울예전 89~91학번의 학창 시절을 소환할 예정이라고. 첫 촬영은 2027년 봄으로 예정돼 있습니다. 📸 newjeans_official",
+      "comments_count": 227,
+      "like_count": 9118,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgtFn1mhRh5/",
+      "timestamp": "2026-12-08T22:34:59+0000",
+      "reposts_count": 85
+     },
+     {
       "id": "18655269055028747",
       "caption": "2027 팬톤 컬러 착붙인 김나영의 주방 정보 공유합니다.🩵 최근 김나영(nayoungkeem)의 유튜브를 보다가 주방 인테리어가 너무 예뻐 바로 찾아봤습니다.👀 이 공간은 바로 키친 인테리어 전문 MMK(museumofmodernkitchen)가 디자인한 것인데요. 모던한 스테인리스 아일랜드부터 따뜻한 메이플 우드 컬러, 최근 선정된 2027 팬톤 컬러까지. 서로 다른 색과 소재가 어우러져 세련되면서도 아늑한 주방을 완성했죠.✨ 에디터가 눈여겨본 김나영의 주방 디테일을 위에서 하나씩 만나보세요. 그나저나 저희 집도 좀 부탁드립니다. 📸 MMK / 김나영의 노필터 TV 유튜브",
-      "comments_count": 2,
-      "like_count": 487,
+      "comments_count": 11,
+      "like_count": 1466,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgsMKm2oF1L/",
       "timestamp": "2026-12-08T14:12:12+0000",
-      "reposts_count": 3
+      "reposts_count": 28
      },
      {
       "id": "18184550008437314",
       "caption": "이번 연말 홈 파티에 초대합니다.💌 연말을 맞이해 홈 파티를 기획하고 있다면 주목해야 할 계정 재지 테이블(zaezy.table).🍽️ 곰손도 쉽게 분위기를 낼 수 있는 플레이팅 방법을 소개하고 있는데요. <아이즈매거진>이 레시피를 전수받아 손님들을 위한 식사부터, 음료, 디저트까지 코스로 구성해 보았습니다.🍷 이번 연말, 집을 레스토랑보다 더 분위기 있는 곳으로 바꿔줄 방법을 위 슬라이드에서 확인해 보세요.🥳 🎥 zaezy.table",
-      "comments_count": 16,
-      "like_count": 249,
+      "comments_count": 18,
+      "like_count": 514,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgsIOP9oDp6/",
       "timestamp": "2026-12-08T13:37:44+0000",
-      "reposts_count": 24
+      "reposts_count": 34
      },
      {
       "id": "18039256613668753",
       "caption": "내 연말 행복 = 크리스마스 케이크.🎂 한 해의 끝을 맞아 국내 호텔들이 개성을 담은 크리스마스 케이크를 선보이고 있습니다. 화이트 생트러플을 활용한 케이크부터 초콜릿으로 구현한 회전목마, 빈티지 턴테이블을 닮은 디자인, 순금 명함을 품은 케이크까지 눈과 입이 즐거운 라인업인데요.🎄 특별한 연말을 완성해 줄 호텔 크리스마스 케이크 14종을 모았습니다. 호텔별 예약 기간도 함께 정리했으니 취향에 맞는 케이크를 골라보세요. 📸 각 호텔 인스타그램",
-      "comments_count": 2,
-      "like_count": 240,
+      "comments_count": 4,
+      "like_count": 385,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgsA6KRIKxc/",
       "timestamp": "2026-12-08T12:33:50+0000",
-      "reposts_count": 1
+      "reposts_count": 5
      },
      {
       "id": "18121796132007336",
       "caption": "크러쉬 공연 보다가, 제이홉 라이브 직관할 확률은? 🎥 아이즈매거진",
-      "comments_count": 212,
-      "like_count": 15456,
+      "comments_count": 278,
+      "like_count": 23139,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr9P0uivw0/",
       "timestamp": "2026-12-08T12:05:34+0000",
-      "reposts_count": 2488,
-      "view_count": 118779
+      "reposts_count": 3603,
+      "view_count": 183640
      },
      {
       "id": "18099298100154657",
       "caption": "#광고 보자마자 반해버린 로로피아나 신상 백.👜 로로피아나가 27 봄, 여름 여성 컬렉션 ‘Solutions For’를 만나고 왔습니다. 이번 컬렉션에서는 메종의 시그니처 룸 백이 새로운 사이즈로 등장하고, 한층 유연한 실루엣의 베일 소프티와 엑스트라 소프티 백팩도 만나볼 수 있는데요.🤍 부드러운 레더부터 시즌의 분위기를 담은 패브릭, 위커 소재까지 다양하게 활용해 각기 다른 매력을 보여줍니다.☀️ 이 밖에도 캐시미어에서 리넨과 실크로 이어지는 소재의 변화, 여유로운 실루엣과 자연스러운 레이어링 등 로로피아나 특유의 우아함이 컬렉션 전반에 녹아 있는데요. 👀새로운 백을 비롯한 27 봄, 여름 컬렉션의 면면을 영상에서 확인해 보세요. 🎥 아이즈매거진",
-      "comments_count": 2,
-      "like_count": 114,
+      "comments_count": 3,
+      "like_count": 160,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr8qR3BXOW/",
       "timestamp": "2026-12-08T11:57:40+0000",
       "reposts_count": 0,
-      "view_count": 23208
+      "view_count": 33790
      },
      {
       "id": "17867774415693567",
       "caption": "누가 자꾸 ‘삐그덕’ 소리를 내는가…🐾 AP 하우스에 크러쉬 도착. 크러쉬(crush9244)를 맞이하느라 바닥도 신이 나. 🎥 아이즈매거진",
-      "comments_count": 23,
-      "like_count": 2071,
+      "comments_count": 26,
+      "like_count": 2534,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr7WAYB5Md/",
       "timestamp": "2026-12-08T11:51:07+0000",
-      "reposts_count": 60,
-      "view_count": 69209
+      "reposts_count": 74,
+      "view_count": 85348
      },
      {
       "id": "17995371212863178",
       "caption": "#제작지원 𝐒𝐚𝐲 𝐘𝐞𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐨𝐥𝐢𝐝𝐚𝐲𝐬\n사랑을 약속하기 더없이 좋은 타이밍. 설렘으로 물드는 홀리데이의 순간을 루이 비통(louisvuitton)의 ‘르 다미에 드 루이 비통’ 파인 주얼리에 담아냈습니다. 첫 공개 이후 2년 만에 여덟 개의 새로운 크리에이션을 더한 이번 컬렉션은 그 순간을 더욱 특별하게 빛내는데요. 이번 이야기의 주인공은 효인(uiolny)과 유키(yuu_ki_1111). 그리고 그들의 귀여운 조력자 사월이. <아이즈매거진>과 함께한 어느 겨울날의 프러포즈 작전을 확인해 보세요.\n\n두 사람의 프러포즈를 빛낸 ‘르 다미에 드 루이 비통’과 ‘LV 다이아몬드’ 파인 주얼리를 비롯해 ‘몬테레이 세라믹’과 ‘땅부르 컨버전스 미러 스틸’ 워치, ‘LV 스키’ 컬렉션은 지금 루이 비통 공식 온라인 스토어에서 만나볼 수 있습니다.💍 🎥 아이즈매거진",
-      "comments_count": 7,
-      "like_count": 155,
+      "comments_count": 8,
+      "like_count": 254,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr7-eTBpbP/",
       "timestamp": "2026-12-08T11:50:06+0000",
       "reposts_count": 2,
-      "view_count": 28778
+      "view_count": 47559
      },
      {
       "id": "17994510780078014",
       "caption": "#제작지원 𝐒𝐚𝐲 𝐘𝐞𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐨𝐥𝐢𝐝𝐚𝐲𝐬\n사랑을 약속하기 더없이 좋은 타이밍. 설렘으로 물드는 홀리데이의 순간을 루이 비통(louisvuitton)의 ‘르 다미에 드 루이 비통’ 파인 주얼리에 담아냈습니다. 첫 공개 이후 2년 만에 여덟 개의 새로운 크리에이션을 더한 이번 컬렉션은 그 순간을 더욱 특별하게 빛내는데요. 이번 이야기의 주인공은 효인(uiolny)과 유키(yuu_ki_1111)의 든든한 조력자 사월이입니다. 두 사람의 비밀을 모두 알고 있는 사월이의 시선을 따라 펼쳐지는 프러포즈 작전.🐾 <아이즈매거진>과 함께 확인해 보세요. 🎥 아이즈매거진",
-      "comments_count": 9,
-      "like_count": 257,
+      "comments_count": 12,
+      "like_count": 307,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr6xVRBX0V/",
       "timestamp": "2026-12-08T11:40:05+0000",
-      "reposts_count": 5,
-      "view_count": 25638
+      "reposts_count": 6,
+      "view_count": 38524
      },
      {
       "id": "18109122824638413",
       "caption": "제이홉과 던이 왜 이리 무해해...🥹 AP 하우스에서 딘의 무대를 함께 감상하는 제이홉(uarmyhope)과 던(hyojong_1994). 🎥 아이즈매거진",
-      "comments_count": 243,
-      "like_count": 43474,
+      "comments_count": 335,
+      "like_count": 71204,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr5cenCR3o/",
       "timestamp": "2026-12-08T11:30:40+0000",
-      "reposts_count": 4036,
-      "view_count": 458516
+      "reposts_count": 6174,
+      "view_count": 772148
      },
      {
       "id": "18438206728150059",
       "caption": "#제작지원 𝐒𝐚𝐲 𝐘𝐞𝐬 𝐭𝐨 𝐭𝐡𝐞 𝐇𝐨𝐥𝐢𝐝𝐚𝐲𝐬\n사랑을 약속하기 더없이 좋은 타이밍. 설렘으로 물드는 홀리데이의 순간을 루이 비통(louisvuitton)의 ‘르 다미에 드 루이 비통’ 파인 주얼리에 담아냈습니다. 첫 공개 이후 2년 만에 여덟 개의 새로운 크리에이션을 더한 이번 컬렉션은 그 순간을 더욱 특별하게 빛내는데요. 이번 이야기의 주인공은 효인(uiolny). 소중한 이에게 마음을 전하고 싶은 어느 겨울날, 그녀의 비밀스러운 프러포즈 작전이 시작됩니다.💍 그리고 이날만 기다려 온 또 한 사람. <아이즈매거진>과 함께한 필름 티저를 지금 감상해 보세요. 🎥 아이즈매거진",
-      "comments_count": 4,
-      "like_count": 146,
+      "comments_count": 6,
+      "like_count": 201,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr5r0Nh5DT/",
       "timestamp": "2026-12-08T11:30:06+0000",
       "reposts_count": 1,
-      "view_count": 36877
+      "view_count": 56261
      },
      {
       "id": "18149797681601399",
       "caption": "딘 생존신고 오데마 피게에서 합니다.💿 딘(deantrbl)이 오늘도 건강하게 살아 있는 걸 두 눈으로 확인했습니다. 안부가 궁금하셨던 분들은 이제 안심하셔도 좋습니다.🙏🏻 🎥 아이즈매거진",
-      "comments_count": 109,
-      "like_count": 6082,
+      "comments_count": 173,
+      "like_count": 10675,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr4LECC9JB/",
       "timestamp": "2026-12-08T11:20:45+0000",
-      "reposts_count": 228,
-      "view_count": 204233
+      "reposts_count": 504,
+      "view_count": 316416
      },
      {
       "id": "18139349086674249",
       "caption": "두툼… 햄식이 형이랑 케빈 파이기 직관 컷 공유합니다.👀 한 번만 보기 너무 아쉬운 크리스 헴스워스(chrishemsworth)와 케빈 파이기 실물.💥 오늘까지 살기 너무 잘했다. 🎥 아이즈매거진",
-      "comments_count": 6,
-      "like_count": 923,
+      "comments_count": 8,
+      "like_count": 1162,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr33OBiorJ/",
       "timestamp": "2026-12-08T11:15:48+0000",
-      "reposts_count": 27,
-      "view_count": 31284
+      "reposts_count": 40,
+      "view_count": 41863
      },
      {
       "id": "18124733575972586",
       "caption": "캡틴 형 나 이 날만 기다렸어.🛡️ 진짜 캡틴 아메리카가 제 눈앞에 등장했습니다.🚨 한 명 한 명 열심히 싸인해주는 크리스 에반스(chrisevans) 그냥 완벽이다 이거예요. 🎥 아이즈매거진",
-      "comments_count": 7,
-      "like_count": 1687,
+      "comments_count": 9,
+      "like_count": 2084,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr3g6kCNIq/",
       "timestamp": "2026-12-08T11:12:38+0000",
-      "reposts_count": 71,
-      "view_count": 45749
+      "reposts_count": 87,
+      "view_count": 60792
      },
      {
       "id": "18095895815227582",
       "caption": "BTS와 제이 팍의 조합이라니. 제이홉(uarmyhope)과 박재범(moresojuplease) 투샷은 AP 하우스에서만 가능해요. 🎥 아이즈매거진",
-      "comments_count": 550,
-      "like_count": 66948,
+      "comments_count": 783,
+      "like_count": 102798,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr2LVZBBVi/",
       "timestamp": "2026-12-08T11:03:00+0000",
-      "reposts_count": 9570,
-      "view_count": 400354
-     },
-     {
-      "id": "18122682674004354",
-      "caption": "#광고 정기고가 오랫동안 사랑받아 온 재즈 스탠더드 명곡들을 자신만의 감성으로 재해석한 정규 앨범 [Wonderland]를 선보입니다.🤍 익숙한 클래식 멜로디에 정기고(junggigo) 특유의 부드럽고 섬세한 보컬과 재즈 편곡이 더해져 원곡과는 또 다른 깊은 낭만을 선사하는데요.🎹 피아노 선율과 유려한 보컬이 어우러진 타이틀곡 ‘Misty’를 비롯해 총 9곡의 명곡과 고전적인 무드의 앨범 비주얼까지 함께 담아내어 연말의 여유로운 감성을 채우기에 더없이 좋죠.✨ 현실과 환상의 경계로 초대하는 듯한 정기고만의 로맨틱한 재즈 세계를 지금 바로 각종 음원사이트에서 감상해 보세요. 🎥 모브컴퍼니",
-      "comments_count": 2,
-      "like_count": 54,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgr2Lp1BPP8/",
-      "timestamp": "2026-12-08T11:00:05+0000",
-      "reposts_count": 0,
-      "view_count": 19521
-     },
-     {
-      "id": "17969622555217829",
-      "caption": "영상을 정리하다 알았습니다.🙇🏻‍♂️ 카메라가 제이홉만 따라다녔다는 걸요. 이유는 간단합니다, 제이홉(uarmyhope)이니까요. 🎥 아이즈매거진",
-      "comments_count": 349,
-      "like_count": 21833,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgr1ZFshEls/",
-      "timestamp": "2026-12-08T10:56:31+0000",
-      "reposts_count": 5005,
-      "view_count": 151833
-     },
-     {
-      "id": "18117001523464863",
-      "caption": "AP 하우스 서울 방문 후기. “제이홉과 마주쳤고, 해피엔딩입니다”.💜 🎥 아이즈매거진",
-      "comments_count": 606,
-      "like_count": 52384,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgr0U5FhW-k/",
-      "timestamp": "2026-12-08T10:51:01+0000",
-      "reposts_count": 6883,
-      "view_count": 194847
-     },
-     {
-      "id": "17920237446470069",
-      "caption": "크리스 헴스워스와 크리스 에반스, 케빈 파이기가 드디어 그린카펫에 등장했습니다.💚 <어벤져스: 둠스데이>의 주역들을 한국에서 만나보다니요.🥹 진짜 너무 기대되고 멋지고 다하네요. 🎥 아이즈매거진",
-      "comments_count": 29,
-      "like_count": 4080,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgrz93yiQAB/",
-      "timestamp": "2026-12-08T10:41:26+0000",
-      "reposts_count": 128,
-      "view_count": 75678
-     },
-     {
-      "id": "18149553043581973",
-      "caption": "오데마 피게 AP 뮤직 세션에 박재범도 참석이요. 봐도 봐도 또 보고 싶은 제이팍.❤️ 🎥 아이즈매거진",
-      "comments_count": 43,
-      "like_count": 3506,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgrzfToBMKR/",
-      "timestamp": "2026-12-08T10:38:35+0000",
-      "reposts_count": 294,
-      "view_count": 49478
-     },
-     {
-      "id": "18136501660773213",
-      "caption": "’미국 장기하‘로 불리는 소피 파워스를 만났습니다.🎤 K/DA 이블린 목소리의 주인공이기도 한데요.💜 언젠가 장기하와 만날지도 모른다는 이야기부터 아이들 소연, 미연과 함께한 작업, 한국 최신 유행어까지 전부 털어놨습니다. 한국 공연하겠다는 약속도 들려줬으니, 풀버전은 <아이즈매거진> 유튜브 채널에서 확인해 보세요. 🎥 아이즈매거진",
-      "comments_count": 4,
-      "like_count": 1171,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgryz6VBu4J/",
-      "timestamp": "2026-12-08T10:30:04+0000",
-      "reposts_count": 18,
-      "view_count": 263943
-     },
-     {
-      "id": "18194373181407081",
-      "caption": "던기던던기리리던.🎵 AP 하우스 서울에 DJ 던(hyojong_1994)의 등장. 이 조명, 온도, 습도 평생 기억할게요.🖤 🎥 아이즈매거진",
-      "comments_count": 9,
-      "like_count": 1045,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgryWakhLUZ/",
-      "timestamp": "2026-12-08T10:29:33+0000",
-      "reposts_count": 27,
-      "view_count": 62010
-     },
-     {
-      "id": "18115431479235523",
-      "caption": "사실 레이는 대체 불가 기니가 맞아요.🐹 새로 오픈한 미세키서울 제주 플래그십 스토어에서 아이브(ivestarship) 레이(reinyourheart)를 만났습니다.🤍 미세키서울 제주 플래그십 스토에서는 미세키서울의 다양한 아이템은 물론, 바다가 한눈에 보이는 풍경을 감상하며 쇼핑을 즐길 수 있는데요.🌊 올겨울 제주도 여행을 계획 중이라면 꼭 방문해 보세요. 🎥 아이즈매거진 \n\n📍제주 제주시 애월읍 애월북서길 56-1",
-      "comments_count": 33,
-      "like_count": 4998,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgryM2VCITM/",
-      "timestamp": "2026-12-08T10:26:32+0000",
-      "reposts_count": 318,
-      "view_count": 496778
-     },
-     {
-      "id": "17922998898539988",
-      "caption": "오데마 피게 AP 뮤직 세션에 제이홉이 등장했습니다.🪩 제이홉(uarmyhope)이 들어서자 한곳으로 모이는 현장의 시선…👀🎥 아이즈매거진",
-      "comments_count": 734,
-      "like_count": 52143,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgrxhb2CJQU/",
-      "timestamp": "2026-12-08T10:20:21+0000",
-      "reposts_count": 10476,
-      "view_count": 452798
-     },
-     {
-      "id": "18119475625840356",
-      "caption": "#광고 리락쿠마 주방용품? 제 지갑을 가져가세요.🥹 리락쿠마 데일리 키친 컬렉션이 출시됩니다. 보냉백부터 유리컵, 테이블 매트, 스푼포크 세트, 냄비 받침과 오븐 장갑까지 총 6종으로 구성했습니다. 리락쿠마의 여유롭고 사랑스러운 감성을 담아 매일의 식탁에 작은 즐거움을 더합니다.\n\n29 리미티드 오더(29cm.official) 단독으로 선보이며, 출시 기간에는 5% 혜택을 제공합니다. 29 리미티드 오더 페이지 댓글 이벤트에 참여하면 추첨을 통해 5명에게 리락쿠마 글라스 유리컵을 증정합니다. 컬렉션은 12월 10일 오전 11시 출시됩니다. 자세한 내용은 지금 바로 29CM 29 리미티드 오더 페이지에서 확인해보세요. 📸 29CM",
-      "comments_count": 4,
-      "like_count": 397,
-      "media_product_type": "FEED",
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/Dgruw8DJS6a/",
-      "timestamp": "2026-12-08T09:55:01+0000",
-      "reposts_count": 2
-     },
-     {
-      "id": "18110119979346015",
-      "caption": "아 귀엽다. 아 귀여운데. 아 귀여워.😭 아이브 레이(reinyourheart)가 미세키서울(misekiseoul) 제주 플래그십 스토어에 방문했습니다.🩶 🎥 아이즈매거진",
-      "comments_count": 24,
-      "like_count": 6374,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgrudnDin9K/",
-      "timestamp": "2026-12-08T09:53:23+0000",
-      "reposts_count": 245,
-      "view_count": 179900
+      "reposts_count": 14841,
+      "view_count": 674401
      }
     ],
     "paging": {
      "cursors": {
-      "after": "QVFIVEtXZAE90aVdsY2U1eWlZAVDJfVEZAWZAzZACUGNvOVV2ZAmRFeTg2US03QnVSaWQ5RVlMdEM4d3k3REZAFSWZATR3pqV2VFVXlfQmNWR3VCbkszN3VKemVHMHFB"
+      "after": "QVFIVHlPaGFkNVJIWGR6RGVScW9BSFM2Y2RZAQU9LakdfZAU9pUDlWRW9mYzFpZAEN3akc0eEsxS2MzbTE1eXZArYm9RWk1rd21ncHllWkFnWF82d21lUVFjOHln"
      }
     }
    }
   },
   "dailyfashion_news": {
    "id": "17841439039552612",
-   "followers_count": 1146127,
-   "media_count": 30908,
+   "followers_count": 1146471,
+   "media_count": 30918,
    "username": "dailyfashion_news",
    "media": {
     "data": [
      {
+      "id": "18481765294142249",
+      "caption": "VIRGIL ABLOH’S ‘TELEVISED RADIO’ IS BACK 다시 들을 수 있게 된 버질 아블로의 음악 세계 🎧\n\n패션 디자이너이자 DJ, 그리고 장르의 경계를 허물었던\n크리에이터 버질 아블로가 생전 직접 제작하고 진행했던 라디오 쇼\n‘TELEVISED RADIO’를 공식 재론칭했습니다\n\n2018년 처음 공개됐던 버질 아블로의 약 2시간 분량의\nDJ 믹스를 시작으로 스켑타, 토미 골드 등 다양한 아티스트의\n믹스가 순차적으로 공개될 예정입니다\n\n자신의 라디오 쇼를 ‘오디오 무드보드’라고 표현했던\n버질 아블로의 창작 활동에 영감을 주었던 음악과\n취향을 다시 만나볼 수 있게 됐습니다 ✍🏻\n\n📌 TELEVISED RADIO (텔레바이즈드 라디오)\napplemusic \n ▪️2018년 버질 아블로가 직접 기획하고 진행했던 라디오 쇼 및 DJ 믹스 시리즈 ▪️당시 애플 뮤직의 라디오 서비스인 Beats 1을 통해 처음 선보임 ▪️주로 2018년과 2019년 프랑스 파리의 루이 비통 본사에서 녹음 ▪️힙합, 인디 록, 재즈 등 장르를 넘나드는 음악으로 구성 ▪️최신 음악과 시대를 초월한 명곡을 동등한 가치로 바라보는 것이 프로그램의 핵심 철학\n\n📌 약 8년 만에 다시 공개된 첫 번째 DJ 믹스\n ▪️2018년 첫 에피소드에서 선보였던 버질 아블로의 DJ 믹스를 재공개 ▪️총 48개 트랙, 1시간 59분 분량으로 구성 ▪️프랭크 오션, 예, 아웃캐스트, 킹 크룰, 릴 야티, 카마시 워싱턴 등의 음악 포함 ▪️버질 아블로가 직접 디자인했던 오리지널 아트워크도 함께 공개 ▪️현재 애플 뮤직에서 청취 가능\n\n📌 향후 에피소드 공개 일정\n 1️⃣ 12월 11일 (스켑타, Skepta) ▪️영국의 래퍼이자 그라임 음악을 대표하는 아티스트 스켑타 ▪️1시간 분량의 DJ 믹스\n\n2️⃣ 12월 18일 (토미 골드, Tommy Gold) ▪️런던을 기반으로 활동하는 DJ 토미 골드 ▪️1시간 20분 분량의 DJ 믹스\n▪️스켑타와 토미 골드의 DJ 세트는 2025년 파리에서 개최된 ‘Virgil Abloh: The Codes’ 전시 기간에 녹음된 것 ▪️2027년까지 파리에서 녹음된 아카이브 믹스와 뉴욕에서 새롭게 녹음될 DJ 세트를 추가 공개할 예정\n\n📌패션 디자이너이자 DJ였던 버질 아블로\nvirgilabloh virgilabloharchive \n ▪️1980년 미국에서 태어난 패션 디자이너이자 크리에이티브 디렉터 ▪️10대 시절부터 DJ 활동을 시작했으며 대학 시절에도 파티에서 음악을 플레이함 ▪️‘FLAT WHITE(플랫 화이트)’라는 이름으로 DJ 활동을 펼침 ▪️칸예 웨스트, 에이셉 라키, 릴 우지 버트 등 다양한 뮤지션들과 앨범 아트워크 및 비주얼 작업 진행 ▪️2018년 독일의 DJ이자 프로듀서인 보이즈 노이즈(Boys Noize)와 EP ‘ORVNGE’ 발매 ▪️2019년 파이오니어 DJ와 협업해 내부 구조가 드러나는 투명한 DJ 장비를 디자인하기도 함 ▪️오프화이트 창립자이자 루이 비통 남성복 아티스틱 디렉터로 활동하며 패션과 음악의 긴밀한 연결을 보여줌 ▪️2021년 11월 암 투병 끝에 향년 41세로 별세\n\n#버질아블로 #애플뮤직\n\n📷게티이미지코리아",
+      "comments_count": 3,
+      "like_count": 128,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/Dgta2lKzXXo/",
+      "timestamp": "2026-12-09T01:41:18+0000",
+      "reposts_count": 0
+     },
+     {
+      "id": "18320297302304303",
+      "caption": "PANTONE COLOR OF THE YEAR 팬톤은 어떻게 올해의 컬러를 정할까? 🎨\n\n매년 전 세계의 이목을 집중시키는 팬톤의 올해의 컬러! 그 이면에는 컬러 전문가들의 1년간의 연구와 논의가 존재합니다\n\n때로는 시대의 흐름을 표현하기 위해 기존에 없던 새로운 컬러를 개발하기도 하는 팬톤!\n\n단순한 컬러 트렌드를 넘어 시대의 분위기까지 담아내는 팬톤의 올해의 컬러 선정 과정을 데패뉴가 전해드립니다 ✍🏻\n\n📌 팬톤 올해의 컬러 (Pantone Color of the Year) pantone\n\n▪️1999년 컬러와 문화의 상관관계를 알리고 컬러에 대한 대화를 이끌어내기 위해 시작된 프로젝트 ▪️2000년 새로운 밀레니엄을 맞아 평온함과 안정감을 상징하는 세룰리안(Cerulean)을 최초로 선정 ▪️다양한 국가와 문화적 배경을 가진 팬톤 컬러 인스티튜트 소속의 글로벌 컬러 전문가들이 선정에 참여 ▪️일회성 회의가 아닌 1년간의 지속적인 관찰과 연구, 논의를 통해 전 세계에서 공통적으로 나타나는 트렌드를 포착 ▪️패션, 예술, 영화부터 인기 여행지, 스포츠 행사, 소셜미디어, 신기술 및 사회경제적 변화까지 폭넓게 분석 ▪️세계적인 문화적 흐름과 시대적 분위기를 가장 잘 표현할 수 있는 색상 계열과 구체적인 색조를 선정 ▪️컬러가 주는 시각적 인상과 심리적·정서적 영향은 물론, 컬러의 이름이 전달하는 메시지까지 고려 ▪️2022년에는 현실과 디지털 세계가 융합하는 시대적 변화를 표현하기 위해 프로젝트 역사상 최초로 새로운 컬러인 베리 페리(Very Peri)를 개발\n\n#팬톤 #PANTONE #올해의컬러 #ColorOfTheYear #컬러트렌드\n\n📷 pantone, 게티이미지코리아",
+      "comments_count": 4,
+      "like_count": 239,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgsFpRukz35/",
+      "timestamp": "2026-12-09T00:30:02+0000",
+      "reposts_count": 1
+     },
+     {
+      "id": "18043335398648827",
+      "caption": "#데패뉴공패 #DFNAIRPORTFASHION KARINA & WINTER’S WINTER LOOKS \n\n믿고 보는 카리나와 윈터의 겨울 공항패션 🖤\n\n에스파의 카리나와 윈터가 일본으로 출국합니다 ✈️\n\n볼캡에 블랙 롱코트, 프라다 백을 매치한 카리나와 선글라스에 후드와 코트를 매치한 윈터!\n\n두 사람의 겨울 공항패션을 전합니다\n\n📌 aespa aespa_official katarinabluu imwinter\n\n▪️2020년 11월 17일 데뷔, SM엔터테인먼트 소속 걸그룹 ▪️멤버: 카리나, 지젤, 윈터, 닝닝 ▪️대표곡: Next Level, Supernova, Whiplash 등\n\n#aespa #karina #winter\n\n🎥 dailyfashion_news",
+      "comments_count": 15,
+      "like_count": 1332,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgtQDWmzhpt/",
+      "timestamp": "2026-12-09T00:06:15+0000",
+      "reposts_count": 69,
+      "view_count": 78855
+     },
+     {
+      "id": "18344206693279270",
+      "caption": "VERDY X CDG 베르디가 공개한 꼼데가르송 지갑 💚\n\n일본 그래픽 아티스트 베르디(VERDY)가 자신의 인스타그램을 통해 꼼데가르송과의 협업 지갑을 공개했습니다\n\n카모플라주 패턴 위에 베르디 특유의 캐릭터를 더한 디자인 👀\n\n한편 베르디는 도버 스트리트 마켓과 함께 홀리데이 컬렉션도 선보일 예정입니다\n\n📌 VERDY X COMME DES GARÇONS verdy commedesgarcons\n\n▪️카키와 브라운 컬러를 조합한 카모플라주 패턴 ▪️베르디 특유의 캐릭터 그래픽과 꼼데가르송 로고가 특징 ▪️콤팩트한 L자형 지퍼 지갑 디자인\n\n📌 VERDY HOLIDAYS AT DSM doverstreetmarketlondon\n\n▪️베르디와 도버 스트리트 마켓이 함께하는 홀리데이 컬렉션 ▪️꼼데가르송 지갑과 동일한 카모플라주 그래픽 공개 ▪️총 두 차례에 걸쳐 컬렉션 발매 예정 ▪️1차 발매일: 12월 10일(목) ▪️전 세계 DSM 매장 및 공식 온라인 스토어에서 발매 예정\n\n#VERDY #CDG #DSM \n\n📷 verdy",
+      "comments_count": 4,
+      "like_count": 235,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtM7xck3uO/",
+      "timestamp": "2026-12-08T23:38:09+0000",
+      "reposts_count": 6
+     },
+     {
+      "id": "18026762456724025",
+      "caption": "FRANK MILLER ‘배트맨’과 ‘300’의 거장, 프랭크 밀러 별세 🕊️\n\n미국 코믹스의 거장 프랭크 밀러가 향년 69세로 세상을 떠났다는 소식입니다\n\n‘배트맨’과 ‘데어데블’을 재해석하고 ‘씬 시티’와 ‘300’을 탄생시킨 인물\n\n특유의 어두운 세계관과 강렬한 그림체로 슈퍼히어로 만화의 새로운 흐름을 만들어냈으며 만화를 넘어 할리우드 영화에도 큰 영향을 미쳤습니다\n\n수많은 명작을 남긴 프랭크 밀러, 삼가 고인의 명복을 빕니다\n\n📌 프랭크 밀러 (Frank Miller) \n▪️1957년 1월 27일 미국 메릴랜드주 출생 ▪️미국의 만화가이자 작가, 영화감독 ▪️‘배트맨’과 ‘데어데블’에 어둡고 현실적인 서사를 더하며 현대 슈퍼히어로 만화의 변화에 기여 ▪️크리스토퍼 놀란 감독의 ‘다크 나이트’ 3부작에도 영향을 미친 인물 ▪️2005년 로버트 로드리게스와 영화 ‘씬 시티’ 공동 연출 ▪️2026년 12월 6일(현지 시간) 미국 뉴욕에서 향년 69세로 별세\n\n📌 대표 작품\n\n▪️배트맨: 다크 나이트 리턴즈 (1986) ▪️데어데블: 본 어게인 (1986) ▪️배트맨: 이어 원 (1987) ▪️씬 시티 (1991~) ▪️300 (1998)\n\n#FrankMiller #배트맨 #코믹스\n\n📷 게티이미코리아",
+      "comments_count": 7,
+      "like_count": 630,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgtKpWATq--/",
+      "timestamp": "2026-12-08T23:20:03+0000",
+      "reposts_count": 7
+     },
+     {
+      "id": "18133925156509763",
+      "caption": "MINJI’S ACTING DEBUT 뉴진스 민지, 배우로 새 출발? 🎬\n\n지난 8일 소속사 어도어는 민지가 배우로서 다양한 제안을 검토 중이라고 밝혔습니다\n\n이어 9일 마이데일리 단독 보도를 통해 드라마 <서울예전>(가제) 출연설이 전해졌습니다\n\n이에 어도어 측은 복수의 출연 제의를 받은 것은 사실이나, \n현재 출연이 결정된 작품은 없다는 입장을 밝혔습니다\n\n민지가 어떤 작품을 통해 새로운 모습을 선보일지 기대가 모입니다 👀\n\n📌 뉴진스 민지 newjeans_official\n\n▪️12월 8일 어도어는 민지가 배우로서의 가능성을 열어두고 다양한 제안을 검토 중이라고 밝힘 ▪️12월 9일 마이데일리는 민지의 드라마 <서울예전>(가제) 출연 소식을 단독 보도 ▪️해당 작품은 1991년 서울예술전문대학을 배경으로 청춘들의 꿈과 사랑을 그린 드라마로 알려짐 ▪️‘응답하라’ 시리즈에 참여한 김란주 작가가 극본을 맡은 것으로 전해짐 ▪️어도어 측은 현재 출연이 결정된 작품은 없다는 공식 입장을 밝힘\n\n#뉴진스 #민지\n#NewJeans #MINJI\n\n📷 newjeans_official",
+      "comments_count": 9,
+      "like_count": 1327,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtIjnDE-KO/",
+      "timestamp": "2026-12-08T22:59:54+0000",
+      "reposts_count": 30
+     },
+     {
+      "id": "18483166891191715",
+      "caption": "END OF AN ERA 추억의 VEVO, 17년 만에 역사 속으로 💔\n\n저스틴 비버부터 레이디 가가, 리한나까지\n\n팝송 뮤직비디오를 즐겨 봤다면 누구나 한 번쯤 마주했을 익숙한 로고, VEVO\n\n12월 8일(현지 시간), 글로벌 뮤직비디오 플랫폼 VEVO가 공식적으로 사업 종료 소식을 발표했습니다\n\n오는 2027년 3월 30일까지 단계적으로 운영을 종료할 예정인데요\n\n한 시대의 팝 문화를 함께했던 VEVO, 여러분의 기억 속 뮤직비디오는 무엇인가요? 🥹\n\n📌 VEVO vevo\n\n▪️2009년 12월 출범한 글로벌 뮤직비디오 네트워크 ▪️유니버설 뮤직 그룹과 소니 뮤직 등이 공동 설립 ▪️유튜브를 통해 아티스트의 공식 뮤직비디오 유통 및 광고 사업 전개 ▪️2018년 자체 웹사이트와 모바일 앱 서비스를 종료하고 유튜브 중심으로 운영 ▪️2026년 12월 8일 사업 종료 공식 발표 ▪️2027년 3월 30일까지 단계적으로 운영 종료 예정 ▪️관련 사업은 소니 뮤직과 유니버설 뮤직 그룹이 인계할 예정\n\n #VEVO #musicvideo \n\n📷 VEVO",
+      "comments_count": 12,
+      "like_count": 876,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgtGcq3zrzO/",
+      "timestamp": "2026-12-08T22:41:52+0000",
+      "reposts_count": 11
+     },
+     {
+      "id": "17918344992473908",
+      "caption": "THE NEW YORK TIMES ACQUIRES LETTERBOXD 영덕들의 성지 레터박스를 인수하는 뉴욕타임스 🎬\n\n자신이 본 영화를 기록하고, 평점을 매기고,\n취향을 공유하는 영화 소셜 플랫폼 레터박스를\n약 4,300억 원에 뉴욕타임스가 인수합니다\n\n2011년 뉴질랜드에서 시작해 현재 전 세계 3,500만 명의\n회원을 보유한 레터박스를 뉴스를 넘어 게임, 요리, 스포츠 등\n다양한 영역으로 사업을 확장해 온 뉴욕타임스가 주목했습니다 ✍🏻\n\n📌뉴욕타임스의 레터박스 인수건\nnytimes letterboxd\n\n▪️인수 기업: 뉴욕타임스 컴퍼니\n▪️매각 주체: 캐나다의 기술 지주회사 타이니 측과 레터박스 공동 창업자\n▪️인수 금액: 3억 3,000만 달러(약 4,300억 원)\n▪️전액 현금으로 진행되는 인수 거래\n▪️규제 당국의 승인 등을 거쳐 2027년 1분기 거래 완료 예정\n▪️2022년 스포츠 전문 미디어 디 애슬레틱 인수 이후 뉴욕타임스의 최대 규모 인수\n\n📌레터박스 (LETTERBOXD)\n▪️2011년 매튜 뷰캐넌과 칼 폰 랜도가 뉴질랜드에서 설립한 영화 소셜 플랫폼\n▪️자신이 감상한 영화의 기록과 평점, 리뷰 등을 다른 이용자들과 공유할 수 있는 서비스\n▪️영화 감상 일지, 보고 싶은 영화 목록, 개인별 영화 리스트 등의 기능 제공\n▪️자신이 가장 좋아하는 영화 네 편을 프로필에 설정하는 ’Four Favorites‘ 기능으로도 유명\n▪️할리우드 배우 및 감독들에게 인생 영화 네 편을 묻는 인터뷰 콘텐츠로도 화제를 모음\n\n📌뉴욕타임스는 왜 레터박스를 인수할까?\n\n1️⃣뉴스 미디어에서 라이프스타일 플랫폼으로\n▪️뉴욕타임스는 전통적인 뉴스 사업 외에도 게임, 요리, 스포츠, 제품 리뷰 등 다양한 서비스를 운영 중\n▪️뉴스를 읽는 것뿐만 아니라 이용자들의 일상적인 취미와 관심사까지 사업 영역으로 확장\n▪️영화 감상과 취향 공유 역시 이용자들이 지속적으로 방문할 수 있는 콘텐츠 영역이라는 점에 주목\n\n2️⃣젊은 세대와의 접점 확대\n▪️레터박스는 35세 미만의 이용자가 절반 이상을 차지하는 플랫폼\n▪️영화 감상 기록을 넘어 자신만의 취향과 정체성을 표현하는 공간으로 자리 잡음\n▪️뉴욕타임스가 기존 뉴스 독자층 외에 새로운 세대의 이용자들과 만날 수 있는 기회\n\n3️⃣구독 및 광고 사업 확대\n▪️뉴욕타임스는 뉴스와 다양한 라이프스타일 서비스를 결합한 통합 구독 상품을 운영\n▪️향후 레터박스의 유료 구독 서비스를 기존 통합 구독 상품에 포함하는 방안도 추진\n▪️영화 제작사와 배급사 등 엔터테인먼트 기업을 대상으로 한 광고 사업 확대 가능성\n\n📌인수 이후 레터박스는 어떻게 달라질까?\n▪️기존 무료 이용 방식과 선택형 유료 구독 서비스 유지 예정\n▪️뉴욕타임스 산하에서도 독립적인 서비스로 운영\n▪️뉴질랜드 오클랜드에 위치한 기존 본사 유지\n▪️공동 창업자를 포함한 기존 경영진이 계속해서 플랫폼 운영\n▪️뉴욕타임스의 뉴스 편집국과는 별도로 운영될 예정\n▪️기존에 추진해 온 TV 시리즈 영역으로의 서비스 확장도 이어갈 계획\n\n#뉴욕타임스 #레터박스 \n\n📷AI 생성형 이미지",
+      "comments_count": 2,
+      "like_count": 235,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgtFJUdTIrC/",
+      "timestamp": "2026-12-08T22:31:25+0000",
+      "reposts_count": 0
+     },
+     {
       "id": "18082525460725429",
       "caption": "DEAR SANTA, CARTIER PLEASE 산타 할아버지, 올해 크리스마스 선물은 까르띠에로 부탁드립니다🎅🏻❤️\n\n청담 한복판에 펼쳐진 까르띠에의 크리스마스 동화! 까르띠에 메종 청담에 다녀왔습니다!\n\n직접 착용해 보는 까르띠에의 워치와 주얼리부터 달콤한 핫초코까지!\n\n까르띠에와 함께 미리 즐겨본 크리스마스를 전해드립니다🙌🏻\n\n🎄까르띠에 연말 파티 cartier\n\n📍까르띠에 메종 청담\n\n▪️팬더 드 까르띠에 주얼리부터 메종의 아이코닉한 코드가 담긴 레더 아이템, 베누아를 비롯한 다양한 신상 워치까지 한자리에서 만나볼 수 있음\n▪️눈 내린 파리의 지붕 위를 거니는 장난기 가득한 아기 팬더들을 모티프로 한 동화 같은 홀리데이 공간\n\n#까르띠에 #cartier\n\n🎥dailyfashion_news",
-      "comments_count": 10,
-      "like_count": 316,
+      "comments_count": 28,
+      "like_count": 792,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgsLEplkxVZ/",
       "timestamp": "2026-12-08T14:02:39+0000",
-      "reposts_count": 5
+      "reposts_count": 33
      },
      {
       "id": "18198101611403220",
       "caption": "CELEBS AT AUDEMARS PIGUET 이 초호화 라이업 오데마 피게가 해냅니다✨\n\nAP 하우스 서울에서 열린 뮤직 세션에\n참석한 제이홉, 크러쉬, 박재범, 던, 딘, 대니구\n\n시계 뿐만 아니라 음악까지 진심으로 즐긴\n뜨거웠던 그 현장을 데패뉴가 전해드립니다🙌🏻\n\n🎧AP MUSIC SESSIONS\naudemarspiguet \n\n🗓️2026년 12월 8일(화) 오후 6시 30분 ~\n📍AP 하우스 서울 (강남구 압구정로 428)\n\n▪️스위스 하이엔드 워치 브랜드 오데마 피게가 선보이는 특별한 뮤직 세션\n▪️오데마 피게의 글로벌 앰버서더 제이홉도 참여\n▪️DJ SUKI, DJ DAWN, DEAN, CRUSH가 선보이는 퍼포먼스\n\n#AudemarsPiguet #오데마피게 \n#APMusicSessions\n\n🎥 dailyfashion_news",
-      "comments_count": 38,
-      "like_count": 2206,
+      "comments_count": 72,
+      "like_count": 4184,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgsJWFSk-cg/",
       "timestamp": "2026-12-08T13:47:33+0000",
-      "reposts_count": 244
+      "reposts_count": 445
      },
      {
       "id": "18658592287028863",
       "caption": "#제작지원 럭셔리한 무드 그대로 실용적이기까지 한 LORO PIANA SS27👜\n\n로로피아나의 2027 SS27 컬렉션 보고 왔습니다\n\n이번 컬렉션의 테마는 ‘Solutions For’로 일상의 다양한 순간과 상황에 필요한 옷을 제안\n\n클래식한 테일러링부터 감각적인 컬러 조합, 스카프와 니트를 활용한 레이어링까지 👀\n\n다가올 봄 참고하고 싶은 로로피아나의 컬렉션을 데패뉴가 전해드립니다 ✍🏻\n\n📌 LORO PIANA SS27 loropiana\n\n▪️ 일상의 다양한 라이프스타일을 고려해 세련미와 실용성을 결합한 컬렉션 ▪️ 자연스럽게 드러나는 품격을 위한 카멜 블레이저, 다양한 환경에 대응하기 위한 필드 재킷 등 대표적인 아이템마다 역할을 부여 ▪️ 클래식한 뉴트럴 컬러에 옐로, 퍼플, 오렌지 등 생동감 있는 컬러 포인트를 더함 ▪️ 정제된 테일러링부터 이브닝웨어까지 폭넓은 스타일을 제안 ▪️ 새로운 사이즈의 룸 백(Loom Bag)과 유연한 실루엣의 베일 소프티(Bale Softy) 등 시그니처 백\n\n#로로피아나 #LoroPiana\n#SS27 #LoroPianaSS27\n\n📷 dailyfashion_news",
-      "comments_count": 7,
-      "like_count": 360,
+      "comments_count": 8,
+      "like_count": 394,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgr2LE5E3Pw/",
@@ -355,595 +437,509 @@
      {
       "id": "18661145743012966",
       "caption": "J-HOPE DANCES WITH CRUSH 아니 제이홉 x 크러쉬 직관을 이렇게 해버리네\n\n🎧AP MUSIC SESSIONS\naudemarspiguet uarmyhope crush9244 \n\n🗓️2026년 12월 8일(화) 오후 6시 30분 ~\n📍AP 하우스 서울 (강남구 압구정로 428)\n\n▪️스위스 하이엔드 워치 브랜드 오데마 피게가 선보이는 특별한 뮤직 세션\n▪️오데마 피게의 글로벌 앰버서더 제이홉도 참여\n▪️DJ SUKI, DJ DAWN, DEAN, CRUSH가 선보이는 퍼포먼스\n\n#AudemarsPiguet #오데마피게 \n#APMusicSessions\n\n🎥 dailyfashion_news",
-      "comments_count": 516,
-      "like_count": 45280,
+      "comments_count": 834,
+      "like_count": 83997,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr9Nw-S7PT/",
       "timestamp": "2026-12-08T12:06:04+0000",
-      "reposts_count": 6380,
-      "view_count": 302134
+      "reposts_count": 10334,
+      "view_count": 598054
      },
      {
       "id": "17894697213686230",
       "caption": "J-HOPE & DAWN TOGETHER 딘의 공연을 즐기는 제이홉과 던\n\n🎧AP MUSIC SESSIONS\naudemarspiguet uarmyhope hyojong_1994 deantrbl \n\n🗓️2026년 12월 8일(화) 오후 6시 30분 ~\n📍AP 하우스 서울 (강남구 압구정로 428)\n\n▪️스위스 하이엔드 워치 브랜드 오데마 피게가 선보이는 특별한 뮤직 세션\n▪️오데마 피게의 글로벌 앰버서더 제이홉도 참여\n▪️DJ SUKI, DJ DAWN, DEAN, CRUSH가 선보이는 퍼포먼스\n\n#AudemarsPiguet #오데마피게 \n#APMusicSessions\n\n🎥 dailyfashion_news",
-      "comments_count": 67,
-      "like_count": 7857,
+      "comments_count": 114,
+      "like_count": 12806,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr6XHISi2V/",
       "timestamp": "2026-12-08T11:38:03+0000",
-      "reposts_count": 876,
-      "view_count": 95125
+      "reposts_count": 1283,
+      "view_count": 165690
      },
      {
       "id": "18106268579657142",
       "caption": "DEAN PERFORMS AT AP MUSIC SESSIONS 음색 깡패 DEAN이 돌아왔다🔥\n\n🎧AP MUSIC SESSIONS\naudemarspiguet deantrbl \n\n🗓️2026년 12월 8일(화) 오후 6시 30분 ~\n📍AP 하우스 서울 (강남구 압구정로 428)\n\n▪️스위스 하이엔드 워치 브랜드 오데마 피게가 선보이는 특별한 뮤직 세션\n▪️오데마 피게의 글로벌 앰버서더 제이홉도 참여\n▪️DJ SUKI, DJ DAWN, DEAN, CRUSH가 선보이는 퍼포먼스\n\n#AudemarsPiguet #오데마피게 \n#APMusicSessions\n\n🎥 dailyfashion_news",
-      "comments_count": 89,
-      "like_count": 5570,
+      "comments_count": 277,
+      "like_count": 19954,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr4FfHSqlQ/",
       "timestamp": "2026-12-08T11:20:08+0000",
-      "reposts_count": 353,
-      "view_count": 153100
+      "reposts_count": 1301,
+      "view_count": 311001
      },
      {
       "id": "17917217874473019",
       "caption": "Captain America Signing His Tiny Shield 본인 미니미 방패에 사인 중인 에반스🤭 \n\n🦸🏻‍♂️ <어벤져스: 둠스데이> (Avengers: Doomsday)\nmarvelkorea chrisevans\n\n▪️ 개봉일: 2026년 12월 16일 전 세계 한국 최초 개봉\n▪️ 감독: 안소니 루소 & 조 루소(Russo Brothers)\n▪️ 출연: 로버트 다우니 주니어, 크리스 에반스, 크리스 헴스워스, 페드로 파스칼, 톰 히들스턴, 바네사 커비, 세바스찬 스탠, 안소니 마키, 플로렌스 퓨, 폴 러드, 레티티아 라이트, 시무 리우, 채닝 테이텀, 이안 맥켈런, 와이어트 러셀 등\n▪️ 모든 세계를 파멸로 몰아넣을 절대적 존재 ‘닥터 둠’의 등장에 맞서, 서로 다른 세계의 히어로들이 새로운 ‘어벤져스 ’로 뭉쳐 모두의 운명을 건 사상 최대의 결전을 펼치는 액션 블록버스터\n\n#어벤져스둠스데이 #AvengersDoomsday #어벤져스 #둠스데이\n\n🎥 dailyfashion_news",
-      "comments_count": 12,
-      "like_count": 1431,
+      "comments_count": 13,
+      "like_count": 1734,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr3XaLTK6K/",
       "timestamp": "2026-12-08T11:11:55+0000",
-      "reposts_count": 55,
-      "view_count": 24611
+      "reposts_count": 76,
+      "view_count": 32351
      },
      {
       "id": "18094169978250681",
       "caption": "MISEKISEOUL in Jeju 레이랑 미세키서울 제주에서 데이트 🖤\n\n🏠 미세키서울 제주 플래그십 스토어\nmisekiseoul miseki.room\n\n📍 제주시 애월읍 애월리 2546 1-2F\n\n#미세키서울 #MISEKISEOUL #REI #제주\n\n🎥 dailyfashion_news",
-      "comments_count": 8,
-      "like_count": 1083,
+      "comments_count": 10,
+      "like_count": 1440,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr2KBCygpy/",
       "timestamp": "2026-12-08T11:03:49+0000",
-      "reposts_count": 42,
-      "view_count": 18424
+      "reposts_count": 60,
+      "view_count": 25282
      },
      {
       "id": "18159865234459226",
       "caption": "J-HOPE IS SO CHILL 놀 줄 아는 호석 오빠 so hot❤️‍🔥\n\n🎧AP MUSIC SESSIONS\naudemarspiguet uarmyhope \n\n🗓️2026년 12월 8일(화) 오후 6시 30분 ~\n📍AP 하우스 서울 (강남구 압구정로 428)\n\n▪️스위스 하이엔드 워치 브랜드 오데마 피게가 선보이는 특별한 뮤직 세션\n▪️오데마 피게의 글로벌 앰버서더 제이홉도 참여\n▪️DJ SUKI, DJ DAWN, DEAN, CRUSH가 선보이는 퍼포먼스\n\n#AudemarsPiguet #오데마피게 \n#APMusicSessions\n\n🎥 dailyfashion_news",
-      "comments_count": 152,
-      "like_count": 16017,
+      "comments_count": 213,
+      "like_count": 25296,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr19uNyqf8/",
       "timestamp": "2026-12-08T11:00:35+0000",
-      "reposts_count": 2928,
-      "view_count": 83043
+      "reposts_count": 4204,
+      "view_count": 143132
      },
      {
       "id": "18295243552290070",
       "caption": "I Mean Chris was Right in Front of Me 햄식이 오빠가 내 눈앞에? 이거 꿈이에요?\n\n🦸🏻‍♂️ <어벤져스: 둠스데이> (Avengers: Doomsday)\nmarvelkorea chrishemsworth \n\n▪️ 개봉일: 2026년 12월 16일 전 세계 한국 최초 개봉\n▪️ 감독: 안소니 루소 & 조 루소(Russo Brothers)\n▪️ 출연: 로버트 다우니 주니어, 크리스 에반스, 크리스 헴스워스, 페드로 파스칼, 톰 히들스턴, 바네사 커비, 세바스찬 스탠, 안소니 마키, 플로렌스 퓨, 폴 러드, 레티티아 라이트, 시무 리우, 채닝 테이텀, 이안 맥켈런, 와이어트 러셀 등\n▪️ 모든 세계를 파멸로 몰아넣을 절대적 존재 ‘닥터 둠’의 등장에 맞서, 서로 다른 세계의 히어로들이 새로운 ‘어벤져스 ’로 뭉쳐 모두의 운명을 건 사상 최대의 결전을 펼치는 액션 블록버스터\n\n#어벤져스둠스데이 #AvengersDoomsday #어벤져스 #둠스데이\n\n🎥 dailyfashion_news",
-      "comments_count": 11,
-      "like_count": 1328,
+      "comments_count": 12,
+      "like_count": 1568,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr1HYXzP46/",
       "timestamp": "2026-12-08T10:51:34+0000",
-      "reposts_count": 33,
-      "view_count": 26691
+      "reposts_count": 41,
+      "view_count": 34616
      },
      {
       "id": "17971422618197397",
       "caption": "J-HOPE & AP 시계 자랑하는 제이홉 귀요워,,🫶🏻\n\n🎧AP MUSIC SESSIONS\naudemarspiguet uarmyhope \n\n🗓️2026년 12월 8일(화) 오후 6시 30분 ~\n📍AP 하우스 서울 (강남구 압구정로 428)\n\n▪️스위스 하이엔드 워치 브랜드 오데마 피게가 선보이는 특별한 뮤직 세션\n▪️오데마 피게의 글로벌 앰버서더 제이홉도 참여\n▪️DJ SUKI, DJ DAWN, DEAN, CRUSH가 선보이는 퍼포먼스\n\n#AudemarsPiguet #오데마피게 \n#APMusicSessions\n\n🎥 dailyfashion_news",
-      "comments_count": 326,
-      "like_count": 24388,
+      "comments_count": 491,
+      "like_count": 36247,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr0qAsSy30/",
       "timestamp": "2026-12-08T10:48:52+0000",
-      "reposts_count": 5011,
-      "view_count": 141791
+      "reposts_count": 6572,
+      "view_count": 259139
      },
      {
       "id": "18027721709941341",
       "caption": "JAY PARK IN THE HOUSE 오데마 피게 뮤직 세션에 제이팍도 왔습니다 ♥️\n\n🎧AP MUSIC SESSIONS\naudemarspiguet\n\n🗓️2026년 12월 8일(화) 오후 6시 30분 ~\n📍AP 하우스 서울 (강남구 압구정로 428)\n\n▪️스위스 하이엔드 워치 브랜드 오데마 피게가 선보이는 특별한 뮤직 세션\n▪️오데마 피게의 글로벌 앰버서더 제이홉도 참여\n▪️DJ SUKI, DJ DAWN, DEAN, CRUSH가 선보이는 퍼포먼스\n\n#AudemarsPiguet #오데마피게 \n#APMusicSessions\n\n🎥dailyfashion_news",
-      "comments_count": 78,
-      "like_count": 3323,
+      "comments_count": 89,
+      "like_count": 4591,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr0AKdSstY/",
       "timestamp": "2026-12-08T10:42:36+0000",
-      "reposts_count": 318,
-      "view_count": 77111
+      "reposts_count": 448,
+      "view_count": 112391
      },
      {
       "id": "18508625941098553",
       "caption": "Chris Evans and Chris Hemsworth is Here for <Avengers: Doomsday> 캡틴 아메리카랑 토르 한국 팬들 만나러 오셨습니다👀\n\n<어벤져스: 둠스데이> 누구보다 기다리는 데패뉴\n오늘은 영화의 주역들인 둘을 만나고 왔습니다😤\n\n<어벤져스: 시크릿 워즈>로 이어지는 멀티버스 사가의\n최종 전초전인 이번 시리즈, 벌써부터 기대하는 중🙌🏻\n\n🦸🏻‍♂️ <어벤져스: 둠스데이> (Avengers: Doomsday)\nmarvelkorea chrishemsworth chrisevans\n\n▪️ 개봉일: 2026년 12월 16일 전 세계 한국 최초 개봉\n▪️ 감독: 안소니 루소 & 조 루소(Russo Brothers)\n▪️ 출연: 로버트 다우니 주니어, 크리스 에반스, 크리스 헴스워스, 페드로 파스칼, 톰 히들스턴, 바네사 커비, 세바스찬 스탠, 안소니 마키, 플로렌스 퓨, 폴 러드, 레티티아 라이트, 시무 리우, 채닝 테이텀, 이안 맥켈런, 와이어트 러셀 등\n▪️ 모든 세계를 파멸로 몰아넣을 절대적 존재 ‘닥터 둠’의 등장에 맞서, 서로 다른 세계의 히어로들이 새로운 ‘어벤져스 ’로 뭉쳐 모두의 운명을 건 사상 최대의 결전을 펼치는 액션 블록버스터\n\n#어벤져스둠스데이 #AvengersDoomsday #어벤져스 #둠스데이\n\n🎥 dailyfashion_news",
       "comments_count": 7,
-      "like_count": 813,
+      "like_count": 958,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr0EujTNkc/",
       "timestamp": "2026-12-08T10:42:28+0000",
-      "reposts_count": 24,
-      "view_count": 22109
+      "reposts_count": 26,
+      "view_count": 29735
      },
      {
       "id": "18642395659013575",
       "caption": "J-HOPE ARRIVED AT AP MUSIC SESSIONS 오데마 피게 뮤직 세션에 도착한 제이홉 🫶🏻\n\n🎧AP MUSIC SESSIONS\naudemarspiguet uarmyhope \n\n🗓️2026년 12월 8일(화) 오후 6시 30분 ~\n📍AP 하우스 서울 (강남구 압구정로 428)\n\n▪️스위스 하이엔드 워치 브랜드 오데마 피게가 선보이는 특별한 뮤직 세션\n▪️오데마 피게의 글로벌 앰버서더 제이홉도 참여\n▪️DJ SUKI, DJ DAWN, DEAN, CRUSH가 선보이는 퍼포먼스\n\n#AudemarsPiguet #오데마피게 \n#APMusicSessions\n\n🎥 dailyfashion_news",
-      "comments_count": 198,
-      "like_count": 15651,
+      "comments_count": 249,
+      "like_count": 20589,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgrx-NZyhpz/",
       "timestamp": "2026-12-08T10:25:09+0000",
-      "reposts_count": 2747,
-      "view_count": 123470
+      "reposts_count": 3456,
+      "view_count": 174776
      },
      {
       "id": "17939156046413348",
       "caption": "Rei Only Gives You 3 Seconds 레이한테 3초만에 답 안 해 주면... 🫠\n\n🏠 미세키서울 제주 플래그십 스토어\nmisekiseoul miseki.room\n\n📍 제주시 애월읍 애월리 2546 1-2F\n\n#미세키서울 #MISEKISEOUL #REI #제주\n\n🎥 dailyfashion_news",
-      "comments_count": 21,
-      "like_count": 3450,
+      "comments_count": 22,
+      "like_count": 4647,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgrwtCjT1V_/",
       "timestamp": "2026-12-08T10:12:56+0000",
-      "reposts_count": 244,
-      "view_count": 228646
+      "reposts_count": 325,
+      "view_count": 340289
      },
      {
       "id": "17890300740505004",
       "caption": "REI in Jeju 미세키서울 제주에 기니레이 등장 🖤\n\n🏠 미세키서울 제주 플래그십 스토어\nmisekiseoul miseki.room\n\n📍 제주시 애월읍 애월리 2546 1-2F\n\n#미세키서울 #MISEKISEOUL #REI #제주\n\n🎥 dailyfashion_news",
-      "comments_count": 17,
-      "like_count": 4070,
+      "comments_count": 24,
+      "like_count": 7137,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgrvD3fTSfB/",
       "timestamp": "2026-12-08T09:58:54+0000",
-      "reposts_count": 212,
-      "view_count": 66071
+      "reposts_count": 341,
+      "view_count": 111189
      },
      {
       "id": "17901507711412963",
       "caption": "2026 KBO GOLDEN GLOVE AWARDS 올해의 프로야구를 빛낸 10명의 황금장갑 주인공들 ⚾️\n\n2026시즌 KBO리그 각 포지션에서\n최고의 활약을 펼친 선수들이 공개됐습니다\n\n97%의 압도적인 득표율로 개인 통산 두 번째\n골든글러브를 품에 안은 김도영부터 16년 만에\n포수 부문에 새로운 역사를 쓴 허인서, 4년 만에\n국내 투수로서 황금장갑을 차지한 곽빈까지!\n\n총 79명의 후보 중 10명의 선수에게\n돌아간 황금장갑에 대해 정리해보았습니다 ✍🏻\n\n📌2026 신한 SOL KBO 골든글러브 시상식\n\n🗓️2026년 12월 8일(화) 📍서울 송파구 롯데호텔 월드 크리스탈볼룸  ▪️총 79명의 후보 중 포지션별 최고의 선수 10명 선정 ▪️KBO리그를 담당한 미디어 관계자들의 투표를 통해 수상자 결정 ▪️전체 투표인단 350명 중 337명 투표 참여 ▪️수상자에게 골든글러브 트로피와 500만 원 상당의 ZETT 야구용품 수여 ▪️가수 청하와 10CM가 축하 무대 담당\n\n📌이번 골든글러브에서 주목할 기록들\n\n1️⃣KBO리그 최초의 기록을 세운 김도영 ▪️정규시즌 MVP, KBO 수비상, 골든글러브를 한 시즌에 모두 수상 ▪️2023년 에릭 페디 이후 역대 두 번째로 해당 기록 달성 ▪️국내 선수이자 야수로는 역대 최초\n\n2️⃣포수 세대교체의 주인공 허인서 ▪️2011년부터 2025년까지 포수 골든글러브를 양분했던 강민호와 양의지 ▪️16년 만에 두 선수 이외의 새로운 수상자 탄생 ▪️1990년 김동수 이후 36년 만에 포수로서 신인상과 골든글러브 동시 수상 ▪️올스타전 MVP, 신인상, 수비상, 골든글러브를 한 시즌에 모두 받은 최초의 선수\n\n3️⃣국내 투수의 자존심을 지킨 곽빈 ▪️2023년부터 3년간 외국인 선수가 차지했던 투수 부문 골든글러브 ▪️2022년 안우진 이후 4년 만에 국내 투수가 수상 ▪️베어스 구단 역사상 1982년 황태환 이후 44년 만의 국내 투수 골든글러브 수상\n\n4️⃣ 외국인 선수 최초 3년 연속 수상한 레이예스 ▪️한 시즌 최다 안타 기록 경신에 이어 골든글러브까지 수상 ▪️오스틴 딘, 멜 로하스 주니어와 함께 외국인 선수 역대 최다 골든글러브 수상 공동 1위(3회)\n\n#KBO #야구 \n#골든글러브\n\n📷연합뉴스",
-      "comments_count": 14,
-      "like_count": 801,
+      "comments_count": 17,
+      "like_count": 888,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgruj-MExeI/",
       "timestamp": "2026-12-08T09:53:31+0000",
-      "reposts_count": 3
-     },
-     {
-      "id": "17965269864254023",
-      "caption": "#광고 믿듣 보이스, 정기고의 재즈 앨범은 차원이 달라🎷\n\n정기고가 재즈 스탠더드 명곡들을 자신만의 감성으로 재해석한 정규 앨범 ‘Wonderland’를 선보입니다🎤\n\n타이틀곡 ‘Misty’부터 ‘Fly Me To The Moon’까지 오랜 시간 사랑받아 온 재즈 명곡 9곡을 담은 이번 앨범!\n\n클래식한 재즈 선율에 정기고 특유의 부드럽고 섬세한 보컬을 더했습니다🫶🏻\n\n올 겨울 플레이리스트는 정기고 재즈로 꽉 채울 예정😎\n\n💿정기고 정규 앨범 ‘Wonderland’\njunggigo\n\n▪️2026년 12월 8일(화) 오후 6시 발매 ▪️오랜 시간 사랑받아 온 로맨틱한 재즈 스탠더드 명곡을 재해석한 정규 앨범 ▪️타이틀곡 ‘Misty’를 포함해 총 9곡 수록 ▪️클래식한 멜로디에 정기고 특유의 부드럽고 섬세한 보컬과 재즈 편곡을 더한 것이 특징 ▪️타이틀곡 ‘Misty’는 피아노 중심의 재즈 사운드와 서정적이고 로맨틱한 분위기가 돋보이는 곡 ▪️짙은 녹음과 꽃으로 둘러싸인 정원, 고전적인 테이블 세팅으로 현실과 환상의 경계를 표현한 앨범 커버\n\n#정기고 #JUNGGIGO #Wonderland #Misty \n\n🎥 junggigo",
-      "comments_count": 9,
-      "like_count": 337,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgrogftB70J/",
-      "timestamp": "2026-12-08T09:00:05+0000",
-      "reposts_count": 0,
-      "view_count": 36603
-     },
-     {
-      "id": "18135999202688766",
-      "caption": "MICHAEL JACKSON’S THRILLER JACKET 마이클 잭슨의 <스릴러> 재킷 175억 원에 낙찰 👩🏻‍⚖️\n\n마이클 잭슨이 1983년 <Thriller> 뮤직비디오에서 착용한 상징적인 레드 가죽 재킷이 경매에 등장했습니다\n\n아부다비에서 열린 줄리앙스 옥션에서 1,330만 달러(약 175억 원)에 낙찰되며 역대 뮤직비디오 착용 의상 중 최고가를 기록👀\n\n40여 년이 지난 지금도 새로운 역사를 쓰고 있는 마이클 잭슨의 전설적인 재킷을 데패뉴가 조명해 봤습니다 ✍🏻\n\n📌 <Thriller> 레드 가죽 재킷\n\n▪️1983년 뮤직비디오 촬영을 위해 제작된 두 벌의 재킷 중 하나 ▪️의상 디자이너 데보라 나둘먼 랜디스가 디자인 ▪️체격을 더욱 크고 강인하게 보이도록 어깨를 강조한 V자 실루엣이 특징 ▪️1980년대 전 세계적으로 레드 가죽 재킷 열풍을 일으킨 아이템 ▪️재킷 내부와 소매에는 마이클 잭슨의 친필 메시지와 사인이 남아 있음 ▪️좀비 장면에서 착용한 나머지 한 벌은 로큰롤 명예의 전당에 전시 중\n\n📌 마이클 잭슨 패션 레거시 경매 (Michael Jackson Fashion Legacy) juliens_auctions michaeljackson \n\n🗓️ 2026년 12월 7일 ~ 8일(현지 시간) 📍 아랍에미리트 로즈우드 아부다비 호텔\n\n▪️셀러브리티 소장품 및 대중문화 관련 물품 전문 경매사 줄리앙스 옥션이 주최 ▪️2011년에도 동일 경매사를 통해 해당 재킷이 180만 달러에 낙찰되며 기네스북에 등재 ▪️이번 경매의 최종 낙찰자 신원은 비공개\n\n📌 함께 출품된 마이클 잭슨의 소장품\n\n▪️<Thriller> MV에서 착용한 블랙 가죽 로퍼 ▪️1983년 문워크를 처음 선보였을 당시 착용한 흰색 장갑 ▪️<Bad> 월드 투어에서 착용한 발광 기능의 레드 재킷 ▪️<Smooth Criminal> MV에서 착용한 크림색 슈트 ▪️<Bad> 월드 투어에서 사용한 늑대인간 마스크\n\n#마이클잭슨 #MichaelJackson\n#Thriller #JuliensAuctions\n\n📷 Michael Jackson/YouTube, Juliens Auction",
-      "comments_count": 4,
-      "like_count": 609,
-      "media_product_type": "FEED",
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/Dgrhl0CE1yQ/",
-      "timestamp": "2026-12-08T08:00:10+0000",
-      "reposts_count": 11
-     },
-     {
-      "id": "18119467826593603",
-      "caption": "WHO WILL BE TOTTENHAM’S FIRST STATUE? 토트넘의 첫 동상 주인공, 손흥민이 될 수 있을까? 🇰🇷\n\n토트넘 홋스퍼가 구단의 전설적인 인물들을\n기리기 위한 동상 건립 프로젝트에 속도를 내고 있습니다\n\n최근 토트넘 팬 자문위원회 회의록에 따르면 내년 1월\n구단의 역사 및 유산을 담당하는 실무그룹이 회의를 개최하고\n동상 건립 절차에 관한 논의를 진행할 예정이라고!\n\n이에 현지 매체들은 프리미어리그 시대를 기준으로\n손흥민과 해리 케인을 동상 건립 대상이 될 만한\n대표적인 인물로 거론하고 있는 상황입니다 ✍🏻\n\n📌토트넘 홋스퍼의 첫 동상 건립 프로젝트\nspursofficial\n\n▪️토트넘 홋스퍼 스타디움에 구단의 역사적인 인물을 기리는 첫 동상 건립 추진 ▪️2025년 9월 팬 자문위원회(FAB) 회의에서 동상 건립 관련 논의 시작 ▪️2025년 12월 15일 구단 공식 홈페이지를 통해 동상 건립 추진 발표 ▪️2026년 9월 동상 프로젝트를 담당할 실무그룹 구성 계획 논의 ▪️2027년 1월 역사 및 유산 실무그룹 회의 개최 예정 \n📌현지 팬 매체가 손흥민에게 힘을 실은 이유\n\n▪️프리미어리그 출범 이후의 토트넘 레전드로 범위를 좁힐 경우 손흥민과 해리 케인이 대표적인 인물 ▪️해리 케인은 토트넘 유소년 아카데미 출신이자 구단 역대 최다 득점자라는 상징성을 지님 ▪️반면 손흥민은 주장으로서 구단의 오랜 무관을 끝내고 유럽대항전 우승을 이끌었다는 점에서 높은 평가 ▪️자신의 전성기를 토트넘에서 보내며 10년간 구단에 헌신한 점도 강조\n\n📌손흥민이 토트넘에서 남긴 주요 기록들\nhm_son7\n\n▪️총 10시즌 통산 기록: 454경기 출전, 173골, 98도움\n▪️구단 역대 통산 도움 1위, 구단 역대 통산 득점 5위\n▪️구단 역사상 100골을 돌파한 최초의 비영국인 선수\n▪️구단 역사상 최초의 비유럽인 주장\n▪️구단 역사상 주장으로서 메이저 대회 우승컵을 들어올린 12번째 선수\n\n#토트넘 #손흥민\n\n📷AI 생성형 이미지",
-      "comments_count": 5,
-      "like_count": 803,
-      "media_product_type": "FEED",
-      "media_type": "IMAGE",
-      "permalink": "https://www.instagram.com/p/DgrawXZSY1_/",
-      "timestamp": "2026-12-08T07:03:19+0000",
       "reposts_count": 5
-     },
-     {
-      "id": "18095073020235766",
-      "caption": "Discover Korea Through a Different Lens\n우리가 미처 몰랐던 대한민국의 아름다움 🇰🇷📸\n이곳이 정말 한국이라고요?\n\n2026 대한민국 관광공모전 사진 부문의 수상작이 \n공개되었습니다\n\n올해로 54회를 맞이한 이번 공모전에는 \n총 7,071점의 작품이 출품,전문가 심사와 국민 참여 투표, \n공개 검증을 거쳐 최종 96점이 선정되었습니다\n\n제주의 푸른 녹차밭부터 겨울의 경복궁, \n해무에 둘러싸인 삼천포대교까지 익숙하면서도 \n낯선 대한민국의 풍경 새로운 시선으로 포착한 대한민국의 \n아름다운 순간들을 데패뉴가 모아드립니다 ✍🏻\n\n📌 2026 대한민국 관광공모전 ▪️본상 10점 및 입선 86점\n▪️대상 (대통령상): 오설록의봄 – 드론\n▪️ 금상 (문화체육관광부 장관상)\n - 겨울을 지키는 경복궁 – 디지털카메라 - 해무 오던 날 – 드론 - 한국의 미륵불 – 스마트폰\n ▪️ 은상 (한국관광공사 사장상) - 미륵사지의 여름 – 디지털카메라 - 봄을 품은 석촌호수 – 드론 - 강정습지의 봄 – 스마트폰\n▪️ 동상 (한국관광공사 사장상) - 소원을 담은 풍등 – 디지털카메라 - 영월의 붉은 눈동자 용마루나무 언덕 – 드론 황매산의 여명 – 스마트폰\n\n#대한민국관광공모전 #국내여행 #한국관광공사\n\n📷 한국관광공사",
-      "comments_count": 4,
-      "like_count": 426,
-      "media_product_type": "FEED",
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgrXwwpk8Qi/",
-      "timestamp": "2026-12-08T06:34:17+0000",
-      "reposts_count": 5
-     },
-     {
-      "id": "18153082633600761",
-      "caption": "#광고 그래 그리 쉽지는 않겠지, 우리 디지몬을 잊기란… 🥹\n\n어린 시절 우리의 디지털 파트너였던 디지몬이\n무신사에서 새로운 모습으로 돌아왔습니다 ✨\n\n초대 ’디지털 몬스터‘의 감성을 트렌디하게 재해석한\n디지몬 오리지널 NEW WAVE 시리즈의 세 번째 물결, NEW WAVE 3!\n\n지난 시리즈에 이어 이번에도 오픈런 준비 되셨나요? 🔥\n\n본체 전면을 장식한 감각적인 그래픽부터\n100마리 이상의 디지몬을 육성하고 진화시키는\n오리지널 게임 시스템까지!\n\n서로 다른 NEW WAVE 기기 5대를 통신으로 연결하면\n발견할 수 있는 숨겨진 특수 디지타마도 놓칠 수 없죠 🥚\n\n가방에 달아 키링처럼 연출하기에도 좋은 레트로 아이템!\n추억 속 디지털 파트너를 다시 만날 시간입니다 😆\n지금 바로 무신사 드롭 페이지에서 확인해보세요! \n\n🥚 [무신사 드롭] 디지몬 NEW WAVE 3\nmusinsa.official bandainamcokoreamall\n\n🗓️ 티징 오픈: 12월 8일(화) 오전 11시\n🗓️ 발매: 12월 10일(목) 오전 11시\n🛒 발매처: 무신사 드롭\n💰 판매가: 각 34,800원\n\n▪️ 초대 ’디지털 몬스터‘의 감성을 트렌디하게 재해석한 NEW WAVE 시리즈의 세 번째 컬렉션\n▪️ 본체 전면에 감각적인 아트워크를 더해 레트로한 패션 아이템으로도 활용 가능\n▪️ 초대 디지털 몬스터 Ver.1~5의 디지몬과 추가 디지몬까지 총 100마리 이상 육성·진화·배틀 가능\n▪️ 기존 시리즈를 포함해 서로 다른 NEW WAVE 기기 5대를 통신으로 연결하면 숨겨진 특수 디지타마 해금\n▪️ 디지몬 알과 파피몬 그래픽 등 각기 다른 디자인으로 구성된 4종의 에디션\n\n📌 NEW WAVE 3 컬렉션 라인업\n\n▪️ DIGIVOLUTION GABUMON\n▪️ GRAFFITI GABUMON\n▪️ PIXEL DIGIEGG\n▪️ DIGIMON CAMOUFLAGE\n\n🎁 무신사 드롭 댓글 이벤트\n▪️ 무신사 드롭 페이지에 기대평 작성 시 이벤트 응모 가능\n▪️ 추첨을 통해 5명에게 디지몬 어드벤처 X 오오카와 부쿠부 피규어 증정\n\n#무신사드롭 #MUSINSADROP #디지몬 #DIGIMON",
-      "comments_count": 8,
-      "like_count": 441,
-      "media_product_type": "FEED",
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgrT5F-EzxI/",
-      "timestamp": "2026-12-08T06:00:28+0000",
-      "reposts_count": 1
-     },
-     {
-      "id": "17900678736614303",
-      "caption": "NEWJEANS’ NEW CHAPTER 뉴진스, 2027년 활동 계획 발표 🐰\n\n2027년 뉴진스 멤버들의 활동 계획이 공개되었습니다\n\n해린과 혜인은 듀오로, 하니는 솔로 아티스트로 그리고 민지는 배우라는 새로운 영역에 도전합니다\n\n새로운 출발선에 선 뉴진스 멤버들, 각자의 색으로 써 내려갈 다음 챕터를 응원합니다 🤍\n\n🐰뉴진스(NewJeans) newjeans_official\n\n▪️2022년 7월 데뷔한 어도어 소속 걸그룹 ▪️데뷔곡 ‘Attention’을 시작으로 ‘Hype Boy’, ‘Ditto’, ‘OMG’, ‘Super Shy’ 등 다수의 히트곡 발표 ▪️Y2K 감성과 이지리스닝 음악을 기반으로 글로벌 K팝 트렌드를 이끈 그룹 ▪️2023년 미니 2집 <Get Up>으로 미국 빌보드 200 1위 기록\n\n#뉴진스 #NewJeans #어도어 #ADOR \n\n📷 newjeans_official",
-      "comments_count": 123,
-      "like_count": 2365,
-      "media_product_type": "FEED",
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgrRXhDE2Ex/",
-      "timestamp": "2026-12-08T05:38:25+0000",
-      "reposts_count": 66
-     },
-     {
-      "id": "18353856802286649",
-      "caption": "PALACE × CARHARTT WIP 팔라스와 칼하트 WIP가 다시 만났습니다 🛹\n\n영국의 스케이트보드 기반 브랜드 팔라스와\n칼하트 WIP이 두 번째 협업 컬렉션을 공개했습니다\n\n칼하트 WIP의 대표적인 워크웨어 실루엣에 팔라스\n특유의 스케이트보드 감성을 더한 홀리데이 캡슐 컬렉션!\n\n초어 코트와 더블니 팬츠 등 칼하트 WIP의 상징적인 아이템에\n코듀라 소재를 활용해 내구성을 강화하고 자연스럽게 세월의 흔적이\n느껴지는 워싱을 더해 두 브랜드의 정체성을 담은 이번 협업은\n오는 12월 12일(토) 국내에서도 만나볼 수 있습니다 👏🏻\n\n📌PALACE × CARHARTT WIP\npalaceskateboards carharttwip\n\n🗓️2026년 12월 12일(토) 국내 발매 예정\n ▪️칼하트 WIP의 대표적인 워크웨어 아이템을 팔라스의 스케이트보드 감성으로 재해석 ▪️브라운, 탄, 다크 인디고 및 팔라스의 카무플라주 패턴을 중심으로 전개 ▪️아우터, 코듀로이 셔츠, 더블 니 팬츠, 스웨트웨어, 그래픽 티셔츠 및 액세서리로 구성\n\n📌이번 협업의 주요 디자인 특징\n▪️두 브랜드의 정체성을 담은 협업 로고: 칼하트 WIP의 직조 스퀘어 라벨에 팔라스 로고를 결합 ▪️더욱 견고해진 워크웨어: 디어본 캔버스, 코듀라 소재로 내구성과 디테일을 강화\n▪️빈티지한 워싱: 효소를 활용해 원단의 표면을 가공하는 엔자임 워싱 적용 \n📌뉴욕에서 촬영된 협업 캠페인 ▪️팔라스와 칼하트 WIP의 스케이터 및 두 브랜드와 인연을 맺어온 인물들이 캠페인에 등장 ▪️두 브랜드가 공유하는 스케이트보드 커뮤니티와 스트리트 문화를 조명\n▪️패션, 음악, 스트리트 문화를 중심으로 활동하는 포토그래퍼 저스틴 호건이 촬영을 담당\n\n#팔라스 #Palace\n#칼하트WIP #CarharttWIP\n\n📷Palace Skateboards",
-      "comments_count": 6,
-      "like_count": 503,
-      "media_product_type": "FEED",
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgrOq1ZE4R2/",
-      "timestamp": "2026-12-08T05:14:50+0000",
-      "reposts_count": 1
-     },
-     {
-      "id": "18001287606020384",
-      "caption": "#제작지원 케이스티파이의 15주년 생일을 맞아 바뀐 도산 플래그십 스토어🎉\n\n하나의 커스텀 포토 케이스에서 시작된 케이스티파이의\n창의적 여정이 15주년이 되었다는 사실👏🏼\n\n15년 동안 2,500여명의 아티스트를 지원하고\n73,000개 이상의 오리지널 디자인을 제작한 케이스티파이\n\n시작이 되어준 오리지널 캔버스부터\n브랜드의 역사를 함께한 아이코닉한 아티스트 및 협업 큐레이션을\n도산 플래그십에서 직접 만나 보세요👀\n\n케이스티파이의 15살 생일 파티에 데패뉴가 다녀왔습니다✍🏻\n\n📱CASETiFY 15주년 도산점\ncasetify casetify_kr\n\n🗓️ 2026년 11월 25일(수) 11:00-20:00\n📍 케이스티파이 도산 (서울 강남구 압구정로46길 67)\n\n▪️15주년을 맞아 도산 플래그십에서 B1F~3F까지 진행하는 공간 체험\n▪️스탬프 투어 완료 시, 도산 단독 포토 부스 체험 가능\n▪️15주년 기념 컬렉션 케이스 한 개 이상 구매 시 리테일 한정 스티커 팩 1종 증정 (한정 수량)\n\n#케이스티파이 #CASETiFY #CASETiFY15for15\n\n🎥 dailyfashion_news",
-      "comments_count": 5,
-      "like_count": 407,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgrNA3dBLX-/",
-      "timestamp": "2026-12-08T05:00:04+0000",
-      "reposts_count": 1,
-      "view_count": 38358
      }
     ],
     "paging": {
      "cursors": {
-      "after": "QVFIVEZALQ0ZAMY2NlU2h5SDhYOUNvSE9FWEdhTGd2eDUzeFpIbHZAhTU9FVFltSW1wQmlNY2VwbWFVTW83VGh4QVpYaV94Y05iUE1SVkwydVB5VUtvUVJLd0l3"
+      "after": "QVFIVHVLX2p6Q2NXQkk4WFdWRTFKSDloOTVHb25lQks2YWNCM3U0MWNRTnFoaDFqLVFqTmhibXJaS2dEUkZABTlk0c3N5aGo0ZAjB6ejV6eE5lQ2M1Vkx0bGhR"
      }
     }
    }
   },
   "fastpapermag": {
    "id": "17841461596034339",
-   "followers_count": 1030146,
-   "media_count": 21327,
+   "followers_count": 1031476,
+   "media_count": 21336,
    "username": "fastpapermag",
    "media": {
     "data": [
      {
+      "id": "18088653158720887",
+      "caption": "꽃마요 좋아하오? 전 장하오 좋아하오...🦀\n\n<IDOL’S TABLE> 오늘의 주인공은 앤더블 장하오! 하오가 준비한 음식은 삼시 세끼를 다 먹어도 좋을 만큼 맛있는 꽃게 요리라고 하는데요.\n\n먹고 나면 기분도 좋아진다고? 그럼 전 하오 보면서 먹어 볼게요. 기분 좋음이 2배가 될 테니.\n\n에디터 | 최지윤\n영상 | fastpaper\n어시스턴트 | 오채현\n\n#MnetPlus #엠넷플러스 #IDOLSTABLE #앤더블 #장하오",
+      "comments_count": 0,
+      "like_count": 10,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgtkD6dBihy/",
+      "timestamp": "2026-12-09T03:00:05+0000",
+      "reposts_count": 2,
+      "view_count": 288
+     },
+     {
+      "id": "18135418414772032",
+      "caption": "#광고 이나영부터 조슈아까지, 화이트 룩으로 빛낸 포페의 특별한 초대\n \n서울 장충동에 이탈리아의 감성을 담은 특별한 공간이 등장했습니다. 이탈리아 럭셔리 주얼리 브랜드 포페가 국내 론칭 2주년을 기념해 지난 11월 24일 화요일과 25일 수요일, 코브 더 장충에서 ‘CASA FOPE’를 개최한 것인데요. 이탈리아 비첸차의 건축물에서 영감 받은 세이지 그린으로 공간을 물들이고, 2026년 신제품부터 국내 최초로 공개하는 아카이브와 하이 주얼리까지 선보였습니다.\n \n화이트를 드레스 코드로 한 오프닝에는 배우 이나영과 우도환, 세븐틴 조슈아, 미야오 나린이 참석했습니다. 세 가지 골드 컬러를 믹스한 이나영부터 화이트 골드로 절제된 카리스마를 더한 우도환, 볼륨감 있는 옐로 골드 주얼리를 선택한 조슈아, 로즈 골드와 화이트 골드를 레이어링 한 나린까지. 같은 드레스 코드 속 저마다의 개성을 살린 주얼리 스타일링도 눈여겨볼 만하죠.\n \n18K 골드 스프링을 활용해 몸의 움직임에 따라 유연하게 늘어나는 독자 기술 ‘플렉스잇(Flex’it)’으로 일상 속 편안한 럭셔리를 제안하는 포페. 국내 론칭 2주년과 10번째 매장 오픈을 맞이한 포페의 특별한 행사 현장을 슬라이드에서 만나보세요.\n \n에디터 | 박채원 (CCL)\n이미지 및 영상 | fope1929\n \n#FOPE #FlexibleLuxury #포페 #CASAFOPE",
+      "comments_count": 0,
+      "like_count": 69,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtdQM3gJQv/",
+      "timestamp": "2026-12-09T02:00:01+0000",
+      "reposts_count": 2
+     },
+     {
+      "id": "18136770718670984",
+      "caption": "한우 먹으러 갔다가 토르를 만날 확률은?⚡️\n\n어제 크리스 헴스워스가 방문한 한우 맛집 ‘여의정’에서 귀여운 에피소드가 전해졌습니다. 당시 현장에 있었던 J Picks(j.picks_) 님의 이야기에 따르면, 평소 토르의 열렬한 팬인 아들은 뜻밖의 만남에 밥도 잊은 채 설렘을 감추지 못했다고 하는데요.\n\n식사가 끝날 무렵, 사인을 받고 싶어 종이를 들고 벽 뒤에 숨어 있던 꼬마 팬을 발견한 헴스워스는 먼저 다가오라고 손짓하며 사인과 기념사진까지 남겨줬다고 합니다. 배우가 꿈이라는 이야기에 메이킹 필름 카메라를 향해 한마디 해보라고 권유하고, 긴장한 아이에게 주먹 인사를 건네는 다정함까지 보여줬죠.\n\n한식에 대한 애정도 남달랐습니다. 연신 ‘딜리셔스’, ‘야미’를 외치며 한우를 서너 점씩 집어 먹고, 파김치도 즐겼다고 하는데요. 고사리를 먹는 한국의 식문화에 신기해하기도 했다고 하네요.ㅎㅎ 한우에 푹 빠진 토르 형도, 꿈에 그리던 히어로를 만난 꼬마 팬도 너무 귀엽네요.\n\n에디터 | 이서준 \n이미지 및 영상 | j.picks_ for fastpaper\n\n#크리스헴스워스 #ChrisHemsworth #토르 #어벤져스둠스데이 #여의정",
+      "comments_count": 8,
+      "like_count": 1407,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgtc_BOCOYh/",
+      "timestamp": "2026-12-09T01:58:24+0000",
+      "reposts_count": 15
+     },
+     {
+      "id": "17976564696185315",
+      "caption": "드레스 대신 벨루어 트레이닝복을 입은 디즈니 공주와 빌런들?\n\n디즈니 세계관에도 Y2K 열풍이 불어닥쳤습니다..💘 2000년대 패션을 대표하는 쥬시 꾸뛰르가 디즈니와 손잡고 새로운 컬렉션을 공개한 건데요.\n\n브랜드의 시그니처인 벨루어 트레이닝복에 디즈니 공주와 빌런들의 개성을 녹여냈습니다. 신데렐라의 사랑스러운 블루부터 오로라의 핑크, 티아나의 그린, 크루엘라와 백설공주 속 여왕에게서 영감을 받은 디자인까지.. 여러분은 공주파인가요, 빌런파인가요? 협업 컬렉션은 영국 공식 홈페이지 기준 12월 10일 출시됩니다.\n\n에디터 | 김보미\n이미지 | juicycouture\n\n#디즈니 #Disney #쥬시꾸뛰르 #JuicyCouture",
+      "comments_count": 0,
+      "like_count": 49,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtYC9WiGxn/",
+      "timestamp": "2026-12-09T01:10:07+0000",
+      "reposts_count": 1
+     },
+     {
+      "id": "18127052467963582",
+      "caption": "패스트페이퍼가 정리한, 오늘 아침 꼭 읽어야 할 뉴스 10개\n\n🔸젠슨 황 불륜 상대 앨리스 황 남편도 중국 정보원으로 지목\n🔸서울시 공무원 ‘카드깡’ 적발 공금 1억 원 횡령 혐의\n🔸스페이스X, 테슬라 합병 무산 AI 투자 자금 조달 비상\n🔸국세청, ‘세무냥이’ 합격 취소 5년간 시험 응시 자격 정지\n🔸AI 부정행위 막는 기말고사 체육복 착용, 금속탐지기 검사\n🔸챗GPT, 제미나이 구독료 12월부터 물가 통계에 반영\n🔸슈퍼 엘니뇨 본격화 이후 라니냐 전환 가능성\n🔸일본 후지산 무단 입산 헬기 구조비 시간당 120만 원 추진\n🔸아이폰 할부금 연체하면 앱 사용 제한, 애플 새 금융 도입\n🔸커피빈, ‘커피서울’로 변경 기존 멤버십 혜택은 그대로\n\n에디터 | 이서준\n\n#패페뉴스10",
+      "comments_count": 0,
+      "like_count": 167,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtWfMBiMta/",
+      "timestamp": "2026-12-09T01:01:38+0000",
+      "reposts_count": 4
+     },
+     {
+      "id": "17915651238580657",
+      "caption": "#광고 서울에서 펼쳐진 한 편의 프렌치 무비 롱샴의 특별한 초대\n\n한 편의 프랑스 영화 속으로 들어간 듯한 저녁.\n\n롱샴이 지난 11월 26일 목요일, 2027 스프링 컬렉션 론칭을 기념해 그랜드 워커힐 서울 빛의 시어터에서 특별한 디너 이벤트 ‘라 누벨바그 파리지엔(La Nouvelle Vague Parisienne)’을 개최했습니다. 프랑스 누벨바그 영화 운동에서 영감을 받은 2027 스프링 컬렉션 ‘파리지앵 뉴 웨이브(The Parisian New Wave)’를 선보이는 자리였는데요. 영화의 한 장면을 연상시키는 공간 속에 롱샴 특유의 자유롭고 우아한 파리지엔 무드가 펼쳐졌습니다.\n\n이날 행사에는 롱샴의 앰배서더 김세정과 정소민을 비롯해 배우 고아성, 한예리, ITZY(있지) 채령 등 국내 셀러브리티와 영화계 주요 인사들이 함께했죠.\n\n영화의 한 장면처럼 펼쳐진 롱샴의 특별한 저녁, 그날의 무드를 이미지와 영상으로 만나보세요.\n\n에디터 | 박채원 (CCL)\n이미지 및 영상 | Longchamp\n\n#LongchampSS27 #LongchampLaNouvelleVagueParisienne #LongchampCinema #롱샴",
+      "comments_count": 10,
+      "like_count": 428,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtPb2dAPME/",
+      "timestamp": "2026-12-09T00:00:01+0000",
+      "reposts_count": 11
+     },
+     {
+      "id": "18055170047818117",
+      "caption": "원래 오늘 한 번은 울려고했어요🥹\n\n‘나의 청춘이 여기 다 있다’ - 울산 HD FC 클럽하우스의 미화 주임님\n\n울산 HD FC가 25년간 함께한 미화 주임님과 나눈 특별한 작별 인사! 울산 HD FC의 시즌 마지막 홈경기에 특별한 시축자가 등장했습니다. 2002년부터 약 25년간 선수단 클럽하우스 미화를 맡아온 김영숙 주임님이 이 날의 시축자였는데요. 정년퇴직을 앞두고 선수단과 팬들의 큰 박수를 받으며 경기장에서 마지막 인사를 나누었죠. \n\n공개된 비하인드 유튜브 영상에는 김영숙 주임님에게 감사 인사를 전하는 선수들의 모습도 확인할 수 있었습니다. 25년간 울산 HD FC와 청춘을 함께한 김영숙 주임님에게 박수를 보내주세요! \n\n에디터ㅣ김가람\n이미지 및 영상ㅣYoutube(울산 HD FC_ULSAN HD FC)\n\n#울산HD",
+      "comments_count": 11,
+      "like_count": 3232,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtFKxYgAXX/",
+      "timestamp": "2026-12-08T22:30:01+0000",
+      "reposts_count": 19
+     },
+     {
+      "id": "17976600624191756",
+      "caption": "배우 민지의 첫 작품은 청춘 드라마?\n\n뉴진스 민지가 본격적인 연기 활동에 나섭니다. <마이데일리> 단독 보도에 따르면 1990년대를 배경으로 한 드라마 <서울예전>(가제)에 출연하는데요. 1991년 서울예전을 무대로 청춘들의 꿈과 사랑을 그리는 작품으로, 민지는 연극과 91학번 김부경 역을 맡아 첫사랑의 설렘을 그려낼 예정입니다.\n\n<응답하라 1994>, <응답하라 1997>을 공동 집필한 김란주 작가가 극본을 맡았으며, 첫 촬영은 2027년 봄으로 예정돼 있습니다. 배우로서 새로운 도전에 나서는 민지가 어떤 모습을 보여줄지 기대되네요.\n\n에디터 | 이서준\n이미지 | newjeans_official \n\n#뉴진스 #민지 #MINJI #서울예전",
+      "comments_count": 69,
+      "like_count": 1645,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgtDVhsS8gx/",
+      "timestamp": "2026-12-08T22:14:27+0000",
+      "reposts_count": 38
+     },
+     {
+      "id": "17986130733134823",
+      "caption": "코믹스 거장 프랭크 밀러 별세 \n\n미국 코믹스의 전설 프랭크 밀러가 세상을 떠났습니다. 현지 시간 12월 6일 뉴욕의 한 병원에서 향년 69세로 눈을 감았는데요. 친형 스티브 밀러와 ’프랭크 밀러 잉크‘ 측이 소식을 전했죠.\n\n<배트맨: 다크 나이트 리턴즈>, <배트맨: 이어 원>, <데어데블: 본 어게인> 모두 그의 작품. 직접 만든 <씬 시티>와 <300>은 영화로도 큰 사랑을 받았으며, 놀란 감독의 <다크 나이트> 시리즈 등 수많은 히어로 영화에 영향을 줬습니다.\n\n올해 7월엔 자서전을 내고 팬들을 만나며, 마지막까지 새 <씬 시티>를 작업하고 있었다고 하는데요. 고인의 명복을 빕니다.\n\n에디터 | 조희수\n이미지 | Dia Dipasupil/Getty Images\n\n#frankmiller #프랭크밀러",
+      "comments_count": 7,
+      "like_count": 272,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgsisRhvDn8/",
+      "timestamp": "2026-12-08T17:29:23+0000",
+      "reposts_count": 6
+     },
+     {
       "id": "17919840366508818",
       "caption": "센트럴 세인트 마틴 신입생들, 올해는 브리티시 뮤지엄 접수했어요 🤍\n\n센트럴 세인트 마틴의 연례 행사 ‘리셋 쇼(Reset Show)’. 올해는 캠퍼스 쇼에 앞서, 브리티시 뮤지엄에서 먼저 공개됐는데요. 리셋 쇼는 패션디자인과 1학년 학생들이 오직 흰색 소재만으로 룩 하나를 완성해 선보이는 무대이죠.\n\n입학 후 첫 학기를 마무리하는 자리이자, 대부분 학생들에게는 자신의 작품을 처음 런웨이에 올리는 순간! 박물관 한가운데를 새하얀 룩들로 가득 채웠는데요. CSM 학생 cecily_xiuer.29 와 m2nde_x1, yuki_isyuqi가 패페에게 보내준 룩들도 함께 감상하실까요? \n\n에디터 | 조희수\n이미지 및 영상 | cecily_xiuer.29 bafcsm\n\n#센트럴세인트마틴 #CSM #리셋쇼 #RESETSHOW",
-      "comments_count": 0,
-      "like_count": 38,
+      "comments_count": 4,
+      "like_count": 375,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgsV4OwnakL/",
       "timestamp": "2026-12-08T15:37:04+0000",
-      "reposts_count": 0
+      "reposts_count": 8
      },
      {
       "id": "18122865611286124",
       "caption": "가오슝에서 생긴 일… 주연: 윤경호💘\n\n윤경호씨 도대체 가오슝에서 뭘 하고 오신 거죠… 윤블리의 매력에 빠진 아이돌이 속출하고 있습니다. 에이티즈 우영과는 벌써 애칭을 부르며 짱친(?)이 된 것 같은 모습인데요. \n\n현재까지 윤경호가 수집한 아이돌은 있지 채령과 투어스 지훈, 경민, 에이티즈 우영, 엑스디너리 히어로즈 주연. 도대체 가오슝에서 얼마나 많은 아이돌들의 마음을 훔치고 온 걸까요. \n\n에디터 | 최지윤\n이미지 및 영상 | wooyounggg__, itzy.all.in.us, tws_pledis, guard.yoon\n\n#윤경호 #채령 #우영 #투어스 #주연",
-      "comments_count": 4,
-      "like_count": 785,
+      "comments_count": 6,
+      "like_count": 2023,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgsK3DUFHUq/",
       "timestamp": "2026-12-08T14:00:02+0000",
-      "reposts_count": 18
+      "reposts_count": 46
      },
      {
       "id": "18109018577197959",
       "caption": "한우는 못 참지.. 크리스 헴스워스가 다녀간 한우 맛집은 어디..?🍽️\n\n크리스 헴스워스가 서울 여의도의 한우 전문점 ‘여의정’에서 식사를 즐긴 것으로 전해졌습니다. 바쁜 내한 일정 속 한국의 맛도 즐긴 햄식이 형. 한국에서 맛있는 추억도 많이 쌓고 가세요.🫡\n\n에디터 | 이서준\n이미지 및 영상 | fastpaper\n\n#크리스헴스워스 #ChrisHemsworth #토르 #Thor #여의정",
-      "comments_count": 8,
-      "like_count": 1317,
+      "comments_count": 11,
+      "like_count": 2354,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgsI6IOlIRh/",
       "timestamp": "2026-12-08T13:43:44+0000",
-      "reposts_count": 42
+      "reposts_count": 65
      },
      {
       "id": "18123884548968571",
       "caption": "패페 친구들이 생각하는 올해의 노래, 올해의 영화, 올해의 인물은? \n\n2026년도 얼마 안 남았는데 연말결산은 하고 살자🪽 영수증 형식으로 올해를 정리할 수 있는 웹 서비스 ‘Year Picks’! 원하는 색상과 항목을 커스텀해 올한해 나만의 추억을 정리할 수 있는데요. 영화, 책, 앨범, 인물, 공연부터 직접 추가할 수 있는 항목까지 준비되어 있죠. 올해의 음식은 아무래도 한정선이 맞겠지… \n\n에디터ㅣ김가람\n이미지ㅣfastpaper, https://yearpicks.vercel.app\n\n#연말결산",
       "comments_count": 1,
-      "like_count": 90,
+      "like_count": 162,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgsD9-wAGd3/",
       "timestamp": "2026-12-08T13:00:01+0000",
-      "reposts_count": 4
+      "reposts_count": 7
      },
      {
       "id": "18162878200572399",
       "caption": "식케이와 양홍원이 한 비트에\n\n식케이와 릴 모쉬핏이 두 번째 합작 앨범 <ANTIHERO>의 발매를 앞두고 수록곡 ‘NO FUCKERY’의 뮤직비디오 예고편을 공개했습니다. \n\n영상에는 양홍원이 등장하는데요, 의외의 조합에 사람들은 놀라워하는 반응입니다. 레이블 대통합의 장이네요. \n\n에디터 | 이예지\n영상 | lilmoshpittt, younghotyellow94\n\n#식케이 #양홍원",
-      "comments_count": 10,
-      "like_count": 707,
+      "comments_count": 14,
+      "like_count": 1024,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgsAhLjv7kr/",
       "timestamp": "2026-12-08T12:30:04+0000",
-      "reposts_count": 16,
-      "view_count": 116756
+      "reposts_count": 25,
+      "view_count": 183189
      },
      {
       "id": "18055145849819973",
       "caption": "어 우리 눈 마주친 것 같은데.. (아무튼 맞음)\n\n두 사랑도 있더라.. 저는 캡틴 아메리카와 토르를 똑같이 사랑합니다.\n\n에디터 | 김보미\n영상 | fastpaper\n\n#어벤져스둠스데이 #AvengersDoomsday #크리스에반스 #크리스헴스워스",
-      "comments_count": 16,
-      "like_count": 1786,
+      "comments_count": 26,
+      "like_count": 3942,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr9dlRvhto/",
       "timestamp": "2026-12-08T12:08:15+0000",
-      "reposts_count": 80,
-      "view_count": 32075
+      "reposts_count": 153,
+      "view_count": 60840
      },
      {
       "id": "18457472332131870",
       "caption": "이 깜짝 라이브 선물 뭐예요 설레게\n\n오데마 피게 ‘AP MUSIC SESSIONS‘에서 만난 제이홉과 크러쉬! ‘Rush Hour’를 함께 부르는 이들의 의리 좋네요..🥹\n\n에디터ㅣ김가람\n영상ㅣfastpaper \n\n#오데마피게 #AudemarsPiguet #APMusicSessions #제이홉 #jhope audemarspiguet",
-      "comments_count": 619,
-      "like_count": 66323,
+      "comments_count": 1054,
+      "like_count": 147567,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr9QeiP6_I/",
       "timestamp": "2026-12-08T12:04:16+0000",
-      "reposts_count": 8467,
-      "view_count": 336330
+      "reposts_count": 17221,
+      "view_count": 716645
      },
      {
       "id": "18114832913245207",
       "caption": "완전 오놀아놈이셔..🖤\n\n오데마 피게 ‘AP MUSIC SESSIONS‘에서 펼쳐진 딘의 무대를 제대로 즐기고 있는 제이홉! \n\n에디터ㅣ김가람\n영상ㅣfastpaper \n\n#오데마피게 #AudemarsPiguet #APMusicSessions #제이홉 #jhope audemarspiguet",
-      "comments_count": 153,
-      "like_count": 16263,
+      "comments_count": 199,
+      "like_count": 25158,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr54V_h5D7/",
       "timestamp": "2026-12-08T11:35:25+0000",
-      "reposts_count": 2120,
-      "view_count": 77099
+      "reposts_count": 2955,
+      "view_count": 134389
      },
      {
       "id": "18114385688210208",
       "caption": "우리는 케빈 파이기, 토르랑 캡틴이 ‘Avengers’하면 ‘Assemble’하는 사이💚\n\n마블 팬이 할 수 있는 최고의 사랑 표현^^. 내가 너 3000만큼 좋아한다..\n\n에디터 | 김보미\n영상 | fastpaper\n\n#어벤져스둠스데이 #AvengersDoomsday #크리스에반스 #크리스헴스워스",
       "comments_count": 2,
-      "like_count": 906,
+      "like_count": 1137,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr5lrfvVrX/",
       "timestamp": "2026-12-08T11:30:50+0000",
-      "reposts_count": 23,
-      "view_count": 24719
+      "reposts_count": 29,
+      "view_count": 32224
      },
      {
       "id": "18234963490329296",
       "caption": "딘 생존신고 완..🥹🪽\n\n딘, 내 눈 앞에서 노래 부르고 있는 거 맞아요? 믿겨가 안되는데요? 오데마 피게 ‘AP MUSIC SESSIONS’에서 특별한 공연을 선사하고 있는 딘! 오랜만에 모습을 드러낸 그에게 큰 환호가 쏟아지고 있습니다. 오데마 피게 정말 감사합니다, 복 받으실 겁니다. \n\n에디터ㅣ김가람\n영상ㅣfastpaper \n\n#오데마피게 #AudemarsPiguet #APMusicSessions #dean #딘 audemarspiguet",
-      "comments_count": 72,
-      "like_count": 5486,
+      "comments_count": 104,
+      "like_count": 8756,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr4CXRP4p3/",
       "timestamp": "2026-12-08T11:21:34+0000",
-      "reposts_count": 231,
-      "view_count": 120770
+      "reposts_count": 355,
+      "view_count": 191035
      },
      {
       "id": "18120155933160226",
       "caption": "트레이드마크 모자 쓰고 온 케빈 파이기\n\n사장님, <어벤져스: 둠스데이> 개봉일만 기다리는 사람, 그게 저예요..\n\n에디터 | 김보미\n영상 | fastpaper\n\n#어벤져스둠스데이 #AvengersDoomsday",
       "comments_count": 1,
-      "like_count": 225,
+      "like_count": 259,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr3WECvgUE/",
       "timestamp": "2026-12-08T11:11:28+0000",
       "reposts_count": 5,
-      "view_count": 10562
+      "view_count": 14788
      },
      {
       "id": "18156143308549884",
       "caption": "제제이야..🖤🖤🖤🖤\n\n오데마 피게 ‘AP MUSIC SESSIONS‘에서 만난 제이홉과 박재범, 그리고 던까지! \n\n에디터ㅣ김가람\n영상ㅣfastpaper \n\n#오데마피게 #AudemarsPiguet #APMusicSessions #제이홉 #jhope audemarspiguet",
-      "comments_count": 250,
-      "like_count": 31679,
+      "comments_count": 348,
+      "like_count": 49337,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr3Y3qvICS/",
       "timestamp": "2026-12-08T11:11:14+0000",
-      "reposts_count": 2970,
-      "view_count": 299304
+      "reposts_count": 4553,
+      "view_count": 512804
      },
      {
       "id": "17953878915346240",
       "caption": "오데마 피게의 남자 오데마 피게의 아들\n\n지금은 오데마 피게 ‘AP MUSIC SESSIONS‘ 현장! 관계자의 제이홉 사랑에 환하게 미소 짓는 제이홉의 모습을 포착했습니다. 우타다 히카루의 ‘automatic’에 춤추는 설렘 모먼트까지..💓\n\n에디터ㅣ김가람\n영상ㅣfastpaper \n\n#오데마피게 #AudemarsPiguet #APMusicSessions #제이홉 #jhope audemarspiguet",
-      "comments_count": 255,
-      "like_count": 19844,
+      "comments_count": 318,
+      "like_count": 28898,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr2cG_uMHe/",
       "timestamp": "2026-12-08T11:04:31+0000",
-      "reposts_count": 3560,
-      "view_count": 104395
+      "reposts_count": 4911,
+      "view_count": 175605
      },
      {
       "id": "17973777891208249",
       "caption": "미세키서울 제주에 레이 왔수다..! 🍊\n\n미세키서울 제주 플래그십에 아이브 레이가 왔는데요. 제주도에서 만나니까 너무 반가운 나머지.. 카메라로 돌진하는 레이! 패페 친구들도 제주 가면 미세키서울 제주 플래그십으로 혼저 옵서예~\n\n에디터ㅣ조희수\n영상 | fastpaper\n\n#미세키서울 #MISEKISEOUL #레이 #아이브",
-      "comments_count": 16,
-      "like_count": 2686,
+      "comments_count": 19,
+      "like_count": 3807,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr2ZQ_vCZH/",
       "timestamp": "2026-12-08T11:03:06+0000",
-      "reposts_count": 247,
-      "view_count": 161947
+      "reposts_count": 336,
+      "view_count": 264724
      },
      {
       "id": "17958320343082753",
       "caption": "내 눈엔 헴식이만 보인단 말이야..\n\nBring me 헴식이…!⚡️⚡️ 묠니르에 맞은 것도 아닌데 정신을 못 차리겠어요. 아무래도 패페는 아스가르드로 떠나야겠습니다.\n\n에디터 | 김보미\n영상 | fastpaper\n\n#어벤져스둠스데이 #AvengersDoomsday #크리스헴스워스",
       "comments_count": 2,
-      "like_count": 350,
+      "like_count": 426,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr2KzxvJs1/",
       "timestamp": "2026-12-08T11:02:30+0000",
-      "reposts_count": 10,
-      "view_count": 9508
+      "reposts_count": 13,
+      "view_count": 13308
      },
      {
       "id": "17909571540354415",
       "caption": "캡틴 공인 비브라늄(?) 방패🇺🇸\n\n손바닥만한 비브라늄(?) 방패를 들고 <어벤져스: 둠스데이> 그린카펫에서 캡틴 아메리카를 만났습니다. 크리스 에반스의 친필 사인까지 더해졌으니, 저도 오늘 밤엔 차기 캡틴 아메리카를 꿈꿔봐도 될까요..?\n\n에디터 | 김보미\n영상 | fastpaper\n\n#어벤져스둠스데이 #AvengersDoomsday #크리스에반스",
-      "comments_count": 19,
-      "like_count": 4924,
+      "comments_count": 28,
+      "like_count": 7425,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgr1bPaBoBT/",
       "timestamp": "2026-12-08T10:54:39+0000",
-      "reposts_count": 207,
-      "view_count": 95753
-     },
-     {
-      "id": "17873169840663188",
-      "caption": "토르가 내 묠니르를 완성해줬어..\n\n<어벤져스: 둠스데이> 그린 카펫에서 만난 크리스 헴스워스에게 미니 묠니르를 내밀어 봤습니다. 토르의 ‘CH‘ 이니셜 덕분에, 저도 묠니르의 주인이 될 자격을 부여받았어요.\n\n에디터 | 김보미\n영상 | fastpaper\n\n#어벤져스둠스데이 #AvengersDoomsday #크리스헴스워스",
-      "comments_count": 10,
-      "like_count": 5573,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgr1AFjPIcl/",
-      "timestamp": "2026-12-08T10:50:29+0000",
-      "reposts_count": 84,
-      "view_count": 322571
-     },
-     {
-      "id": "18103560191655879",
-      "caption": "오늘 리듬 타고 오셨대요\n\n리듬 타는 제이홉에게 반하는 시간 5초면 됨. 오데마 피게의 ‘AP MUSIC SESSIONS’ 행사에 BTS 제이홉이 등장했습니다.\n\n오데마 피게는 음악을 사람과 사람을 연결하는 하나의 언어로 바라봅니다. 이번 AP MUSIC SESSIONS은 이러한 유산을 바탕으로 아티스트와 브랜드 커뮤니티가 함께 영감을 나누는 시간을 위해 마련되었는데요. \n\n서로 다른 창작의 세계가 만나 만들어지는 특별한 경험, 제이홉과 함께하니 더욱 의미있네요🖤\n \n에디터ㅣ김가람\n영상ㅣfastpaper \n\n#오데마피게 #AudemarsPiguet #APMusicSessions #jhope #제이홉 audemarspiguet",
-      "comments_count": 199,
-      "like_count": 11036,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgrz5CpBQ9e/",
-      "timestamp": "2026-12-08T10:41:32+0000",
-      "reposts_count": 2350,
-      "view_count": 79542
-     },
-     {
-      "id": "18124737674065390",
-      "caption": "서울에서 성사된 어벤져스 어셈블…!✌🏻\n\n토르, 캡틴 아메리카에 케빈 파이기까지라니요. 영화 <어벤져스: 둠스데이> 개봉을 앞두고 마블의 주역들이 서울에 집결했습니다. 그린카펫을 빛낸 이들의 등장을 영상으로 확인하세요.\n\n에디터 | 김보미\n영상 | fastpaper\n\n#어벤져스둠스데이 #AvengersDoomsday #크리스에반스 #크리스헴스워스 #케빈파이기",
-      "comments_count": 2,
-      "like_count": 443,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgrzkUHhfPW/",
-      "timestamp": "2026-12-08T10:37:32+0000",
-      "reposts_count": 17,
-      "view_count": 14404
-     },
-     {
-      "id": "18135430804699672",
-      "caption": "오데마 피게를 쌔끈하게 소화하는 남자, 박재범\n\n박재범이 오데마 피게 ‘AP MUSIC SESSIONS’에 함께합니다. 설레네요. \n\n에디터ㅣ김가람\n영상ㅣfastpaper \n\n#오데마피게 #AudemarsPiguet #APMusicSessions #박재범 #jaypark  audemarspiguet",
-      "comments_count": 78,
-      "like_count": 2936,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgryflfuuZS/",
-      "timestamp": "2026-12-08T10:28:25+0000",
-      "reposts_count": 250,
-      "view_count": 98735
-     },
-     {
-      "id": "18002183075830607",
-      "caption": "토르 형 오늘도 팬서비스 퍼펙..하다⚡️🫶🏻\n\n내한 그린카펫 입장 전, 기다리고 있던 팬들에게 사인을 해주는 크리스 헴스워스의 모습을 포착했습니다. 공항에 이어 그린카펫 입장전에도 스윗함 한도 초과인 햄식이 형.\n\n에디터 | 이서준\n영상 | fastpaper\n\n#어벤져스둠스데이 #AvengersDoomsday #크리스헴스워스 #ChrisHemsworth #Thor",
-      "comments_count": 1,
-      "like_count": 692,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgryVCuBnj3/",
-      "timestamp": "2026-12-08T10:26:54+0000",
-      "reposts_count": 24,
-      "view_count": 24869
-     },
-     {
-      "id": "18671576446030482",
-      "caption": "여기구나 내가 누울 자리.. ●▅▇█▇▆▅▄▇\n\n제이홉과 함께하는 오데마 피게 ‘AP MUSIC SESSIONS’. 이곳에 영원히 눕겠습니다. \n\n에디터ㅣ김가람\n영상ㅣfastpaper \n\n#오데마피게 #AudemarsPiguet #APMusicSessions #jhope #제이홉 audemarspiguet",
-      "comments_count": 277,
-      "like_count": 19744,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgrxdVEh9fm/",
-      "timestamp": "2026-12-08T10:19:22+0000",
-      "reposts_count": 3582,
-      "view_count": 160853
-     },
-     {
-      "id": "18379286680208665",
-      "caption": "#광고 프러포즈 준비한다면 루이 비통이 제안하는 로맨틱 모먼트\n\n사랑을 약속하기에 홀리데이만큼 설레는 계절이 또 있을까요?\n\n루이 비통이 ‘르 다미에 드 루이 비통’ 파인 주얼리와 함께 사랑스러운 프러포즈 스토리를 공개했습니다. 첫 공개 이후 2년 만에 여덟 개의 새로운 크리에이션을 더한 이번 컬렉션은 사랑을 약속하는 순간에 특별한 빛을 더하는데요. 이야기의 주인공은 효인(uiolny)과 유키(yuu_ki_1111), 그리고 두 사람의 귀여운 조력자 사월이입니다.\n\n두 사람의 프로포즈를 빛낸 ‘르 다미에 드 루이 비통’과 ‘LV 다이아몬드’ 파인 주얼리부터 ‘몬테레이 세라믹’과 ‘땅부르 컨버전스 미러 스틸’ 워치, ‘LV 스키’ 컬렉션까지. 루이 비통과 함께한 어느 겨울날의 고백 작전을 감상해 보세요. 영상 속 컬렉션은 루이 비통 공식 온라인 스토어에서 만나볼 수 있습니다.\n\n에디터 | 박채원 (CCL)\n영상 | louisvuitton\n\n#louisvuitton #루이비통 #르다미에드루이비통 #lv다이아몬드",
-      "comments_count": 1,
-      "like_count": 431,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgrv-sWuVFU/",
-      "timestamp": "2026-12-08T10:06:49+0000",
-      "reposts_count": 1,
-      "view_count": 5925
-     },
-     {
-      "id": "18145220755617447",
-      "caption": "Timuoxi Chalemei를 만나버린 티모시 👯\n\n과도한 보정 필터이 먹여진 중국인 버전 티모시 샬라메 밈을 아시나요? 한 팬이 <듄: 파트 3>의 프리미어 현장에서 티모시에게 이 밈을 보여주었고, 티모시와 함께 사진을 찍었습니다. \n\n워낙 유명한 밈이기에 글로벌 팬들의 반응이 뜨거운데요, 한국 버전 티모시 밈 만들어주실 분?\n\n에디터 | 이예지\n이미지 | linakrli\n\n#티모시샬라메 #TimuoxiChalemei",
-      "comments_count": 2,
-      "like_count": 450,
-      "media_product_type": "FEED",
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/Dgrs2viFOPn/",
-      "timestamp": "2026-12-08T09:38:36+0000",
-      "reposts_count": 9
-     },
-     {
-      "id": "17995686768112834",
-      "caption": "#협찬 겨울에 타는 썸도 좋네요. 정기고 정규 앨범 〈Wonderland〉 발매🎷\n\n가수 정기고의 정규 앨범 〈Wonderland〉가 발매되었습니다. 〈Wonderland〉는 오랫동안 사랑받아 온 로맨틱한 재즈 스탠더드 명곡들을 정기고의 목소리와 재즈 편곡으로 새롭게 풀어낸 앨범인데요. 익숙한 멜로디가 지닌 클래식한 아름다움을 바탕으로, 정기고 특유의 부드럽고 섬세한 보컬을 더해 원곡과는 또 다른 매력을 보여줄 예정이죠. \n\n이번 앨범은 타이틀곡 ‘Misty’를 포함해 총 9곡으로 구성되었으며, 지금 바로 모든 음원 사이트에서 감상이 가능합니다. \n\n에디터 | 최지윤\n영상 | junggigo \n\n#JUNGGIGO #정기고 #Wonderland",
-      "comments_count": 0,
-      "like_count": 706,
-      "media_product_type": "REELS",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgrogVQBJZy/",
-      "timestamp": "2026-12-08T09:00:05+0000",
-      "reposts_count": 1,
-      "view_count": 4722
+      "reposts_count": 302,
+      "view_count": 148608
      }
     ],
     "paging": {
      "cursors": {
-      "after": "QVFIVGhYUDE3ajlpZAEZAkcExubVFVOXJrMVFfZAC14ZA0F0elQ3NFBDZAEx0SW1CalFZAZAkJ0SU1iVFZAKNVhZALTgwSDF2WTE1M3pqTTY0QjUzUzlCRlJ3LTE3X2J3"
+      "after": "QVFIVHUtOGFhWGc1ZAmd1NFY3aExqY3RUcFZALYnZArYnVLMzhDTThlUVJwNTNkdzBvRnBOeTlUektJYnBNeFZAtbzE2WUpzM0tsWDctcUZAkNVVSQmJNOEtaNmlR"
      }
     }
    }
   },
   "dailybeauty.drop": {
    "id": "17841472114611986",
-   "followers_count": 75251,
-   "media_count": 1427,
+   "followers_count": 75278,
+   "media_count": 1428,
    "username": "dailybeauty.drop",
    "media": {
     "data": [
      {
+      "id": "17921304525265015",
+      "caption": "💊🏥 메디큐브 약국만 100개?\n\n에이피알의 뷰티 브랜드 메디큐브가 12월 중 전국 100여 곳의 약국 입점을 추진하며 오프라인 소비자 접점을 넓혀가고 있습니다.\n\n지난 4월부터 기존 B2B 유통 방식에 더해 약국과 직접 거래를 시작한 메디큐브.\n\n명동·성수·홍대 등 외국인 관광객이 많이 찾는 상권을 중심으로 입점처를 늘려온 데 이어 경기·부산·제주 및 창고형 약국까지 유통망을 확대하고 있는데요.\n\n특히 이번 행보는 약국이 외국인 관광객의 새로운 K-뷰티 소비 채널로 떠오르고 있다는 점에서 주목할 만합니다.\n\n한국관광공사에 따르면 올해 1~10월 외국인 의료관광 소비액은 2조 886억 원으로 전년 동기 대비 57.4% 증가했습니다.\n\n이 가운데 약국 소비액은 전년 동기 대비 약 2.9배 증가하며 주요 업종 중 가장 높은 성장률을 기록했습니다.\n\n메디큐브는 단순한 입점 확대를 넘어 약국 채널에 맞춘 제품 전략도 강화하고 있는데요.\n\n‘제로모공패드’, ‘PDRN 핑크 펩타이드 앰플’ 등 기존 인기 제품부터 일반 오프라인 채널에서 접하기 어려웠던 제품과 뷰티 디바이스 에이지알(AGE-R)까지 판매 제품군을 확대하고 있습니다.\n\n향후 약국 전용 제품 출시도 추진할 계획이며, 지난 10월에는 국내 코스트코에 입점하는 등 오프라인 유통 채널을 다각화하고 있습니다.\n\n외국인 관광객의 새로운 뷰티 소비 채널로 떠오른 약국, K-뷰티 브랜드의 또 다른 오프라인 격전지가 될 수 있을까요? 👀",
+      "comments_count": 0,
+      "like_count": 38,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtdfprI_Ti/",
+      "timestamp": "2026-12-09T02:02:51+0000",
+      "reposts_count": 4
+     },
+     {
       "id": "18362646310217216",
       "caption": "🍮비나우의 바디케어 브랜드 노크(Knock) 100억 달성? \n\n노크가 론칭 1년 만에 누적 매출 100억 원을 달성하며 K-뷰티의 성장 영역을 넓혀가고 있습니다.\n\n지난해 11월 공식 론칭한 노크(knock_comma)\n\n올해 1월 글로벌 판매를 본격적으로 시작한 이후 불과 10개월 만에 미국 월 매출이 200배 이상 증가하며 가파른 성장세를 보여주고 있는데요.\n\n특히 이번 성과는 스킨케어와 색조 중심으로 성장해 온 K-뷰티 시장에서 바디케어의 글로벌 성장 가능성을 보여줬다는 점에서 주목할 만합니다.\n\n노크의 차별화 전략은 바로 ‘제형’과 ‘향기’였습니다.\n\n기존 바디로션 대신 빠르게 흡수되는 토너 제형과 감각적인 패키지, 차별화된 향기 라인업을 통해 일상적인 바디 보습을 라이프스타일 경험으로 재해석했습니다.\n\n특히 ‘캐러멜트’ 향은 틱톡 내 현지 소비자들의 후기를 통해 브랜드 대표 향으로 자리 잡았으며, 지난 9월 출시한 ‘서울 바닐라’ 향 역시 국내외 수요를 동시에 확보하며 매출 성장을 뒷받침했습니다.\n\n또한 노크는 국내외 유통 접점도 빠르게 넓혀가고 있는데요.\n국내 올리브영부터 미국 아마존, 영국 부츠까지 판매처를 확대했으며, 글로벌 뷰티 편집숍 세포라 입점 논의와 함께 유럽 시장 진출도 추진하고 있습니다.\n\n스킨케어와 색조에 이어 K-바디케어의 새로운 가능성을 보여주는 노크의 성장 스토리를 지금 카드뉴스에서 확인해보세요👀\n\n출처: 한경비즈니스",
       "comments_count": 0,
-      "like_count": 229,
+      "like_count": 330,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgr9QGUo4rI/",
       "timestamp": "2026-12-08T12:01:52+0000",
-      "reposts_count": 10
+      "reposts_count": 16
      },
      {
       "id": "18137451517783172",
@@ -953,7 +949,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgrmuZdkcik/",
       "timestamp": "2026-12-08T08:45:02+0000",
-      "reposts_count": 2
+      "reposts_count": 3
      },
      {
       "id": "17981660777932639",
@@ -963,18 +959,18 @@
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgrRCi2I9wj/",
       "timestamp": "2026-12-08T05:35:33+0000",
-      "reposts_count": 5
+      "reposts_count": 6
      },
      {
       "id": "18171329689468888",
       "caption": "👀 구다이글로벌, 토리든 단계적으로 인수 완성 큰그림?\n\n구다이글로벌이 토리든 이사회에 공식 합류했습니다.\n\n최근 토리든 기존 이사 2명이 물러나고, 구다이글로벌 이상현 CFO가 기타비상무이사로 선임됐는데요. \n2025년 말 기준 두 이사가 보유했던 지분은 각각 25%, 5%로 합산 약 30%였습니다. \n\n이를 바탕으로 업계에서는 구다이가 해당 지분 약 30%를 인수한 것으로 보고 있습니다.\n\n이번 구조는 앞서 티르티르 인수 때와도 차이가 있습니다.\n\n티르티르는 구다이가 처음부터 지분 50%를 확보하고, 구다이 대표가 공동대표로 직접 경영에 참여했습니다. \n이후 잔여 지분까지 추가 취득해 최종적으로 100% 자회사로 편입했습니다.\n\n반면 토리든은 우선 약 30% 수준의 소수지분 + 이사회 1석만 확보한 것으로 추정됩니다.\n권인구·이윤희 공동대표도 그대로 경영을 이어가고 있어, 구다이가 당장 경영권을 가져오기보다 기존 창업진의 자율성을 유지한 채 단계적으로 관계를 넓히는 방식에 가깝습니다.\n\n정리하면,\n티르티르: 50% 선취득 → 공동경영 → 잔여 지분 인수 → 100% 확보\n토리든: 약 30% 소수지분 추정 → 이사회 합류 → 기존 공동대표 경영 유지 → 향후 추가 인수 가능성 관찰\n\n같은 ‘단계적 인수’라도, 토리든에서는 첫 단계부터 지배력을 강하게 가져가기보다 창업진을 남겨두고 훨씬 천천히 들어가는 방식을 택한 셈입니다.\n\n향후 관전 포인트는 남은 70% 지분입니다. 구다이의 IPO 공모자금과 콜옵션 행사 여부에 따라 추가 인수 속도가 결정될 가능성이 있습니다.\n\n출처: 블로터",
       "comments_count": 2,
-      "like_count": 445,
+      "like_count": 484,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgq2mAqI-dY/",
       "timestamp": "2026-12-08T01:44:27+0000",
-      "reposts_count": 6
+      "reposts_count": 9
      },
      {
       "id": "18134719663885080",
@@ -990,62 +986,62 @@
       "id": "18110984410983262",
       "caption": "🏆 올해 K뷰티 ‘수출의 탑’, 누가 받았을까?\n\n올해 K뷰티 수출이 또 한 번 역대급 기록을 쓰고 있습니다.\n11월까지 화장품 수출액은 139억 달러.\n12월에 약 11억 달러를 추가하면 사상 처음으로 연간 150억 달러까지 바라보게 되는데요.\n\n기업들의 수출 규모도 함께 커졌습니다.\n일정 금액 이상의 수출 실적을 달성한 기업에 수여하는 ‘수출의 탑’을 올해 뷰티 기업만 64곳이 수상했습니다.\n특히 지난해 뷰티 업계 최고 수상이 1억불 수출의 탑이었다면, 올해는 무려 8억불까지 올라왔습니다.\n\n대표 수상 기업을 보면,\n8억불 | 실리콘투\n7억불 | 에이피알\n3억불 | 코스맥스·더파운더즈·구다이글로벌\n1억불 | 달바글로벌\n7천만불 | 토리든\n브랜드사뿐 아니라 글로벌 유통사 실리콘투, ODM 기업 코스맥스까지 이름을 올렸다는 점도 눈에 띕니다.\n\n즉, 지금의 K뷰티 수출 성장은 몇몇 히트 브랜드만의 이야기가 아니라\n브랜드를 만들고 → 생산하고 → 해외에 유통하는 산업 밸류체인 전체가 함께 커지고 있다는 것.\n\n1억불에서 8억불까지.\n‘수출의 탑’ 숫자만 봐도 K뷰티 기업들의 글로벌 몸집이 얼마나 빠르게 커졌는지 보입니다. 👀\n\n디비디가 빠르게 담아봤어요.\n\n출처: CMN",
       "comments_count": 0,
-      "like_count": 442,
+      "like_count": 446,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgpLSmDkSm4/",
       "timestamp": "2026-12-07T10:06:50+0000",
-      "reposts_count": 12
+      "reposts_count": 13
      },
      {
       "id": "17932454001426938",
       "caption": "🇺🇸 미국 아마존 뷰티 베스트셀러: 메디큐브·바이오던스 최상위권 수성 & Facial Peels 카테고리 신흥 강자 등장(12월 2주차 기준) \n\nBeauty & Personal Care TOP100에서 K-뷰티가 총 20개 제품을 랭크인시키며 탄탄한 입지를 이어가는 가운데, 메디큐브와 바이오던스가 전체 최상위권을 굳건히 지키며 존재감을 드러내고 있습니다. 📈 \n\n 👀 Facial Peels 카테고리에 등장한 새로운 K뷰티는 누구?\n이번 주간엔 각질·모공 케어를 다루는 Facial Peels 세부 카테고리에서 새로운 K-뷰티 루키의 활약이 돋보였습니다. \n\n기존 1위를 지키고 있는 닥터멜락신 필샷 블랙라이스 앰플(1위)에 이어, 블랙프라이데이 기간 순위가 급상승한 풀리(FULLY) 포어 펩타이드 세럼(피지 멜팅 크림 투 오일 필링 젤)이 북미 소비자들의 선택을 받으며 2위에 안착했습니다. \n\n여기에 닥터지 브라이트닝 필링 젤(5위)까지 순위권에 오르며 Facial Peels 카테고리 상위권 내 K-뷰티 파워를 입증했습니다. \n\n💡 이번 주 순위로 보는 인사이트!\n메디큐브가 전체 2위 제로 모공 패드를 필두로 PDRN 핑크 콜라겐 겔 마스크(5위), 콜라겐 젤리 크림(21위), 하이드로겔 아이패치(31위), 제로 모공 캡슐 폼 클렌저(38위) 등 총 10개 제품을 TOP100에 올리며 압도적인 브랜드 파워를 이어갔습니다. \n\n이어 바이오던스는 바이오 콜라겐 리얼 딥 마스크가 3위(▼1), 하이드로겔 아이 패치가 6위에 자리하며 최상위권을 지켰고, 라네즈 립 슬리핑 마스크는 33위(▼29)를 기록했습니다. \n\n여기에 일리윤 세라마이드 아토 집중 크림(40위, ▼33), 닥터엘시아 345 릴리프 크림(48위, ▼15), 아누아 PDRN 히알루론산 100 수분크림(57위, ▼49), 셀리맥스 더 비타 A 레티날 샷 타이트닝 부스터(96위, ▼77)까지 K-스킨케어 주요 제품들이 블랙프라이데이 직후 순위 조정 속에서도 TOP100 내에서 순항을 이어갔습니다. \n\n더 자세한 K-뷰티 전체 순위 현황은 슬라이드에서 확인하세요! 👉👉\n출처: Amazon (2026.12.07 기준)",
       "comments_count": 0,
-      "like_count": 82,
+      "like_count": 84,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgos0cakfD5/",
       "timestamp": "2026-12-07T05:40:34+0000",
-      "reposts_count": 6
+      "reposts_count": 7
      },
      {
       "id": "18121783265588325",
       "caption": "매출이 60% 성장한 북미 뷰티 편집숍, 어쩌다 재정 위기에 놓였을까? 👀\n\n북미 아시안 뷰티 전문 유통업체 스코시(SUKOSHI)가 지난 12월 2일 캐나다 법원으로부터 채권자 보호 절차를 승인받았습니다.\n\n한국·일본·중국의 뷰티 제품을 판매하는 스코시는 아시안 뷰티의 인기를 기반으로 캐나다와 미국에 총 26개의 오프라인 매장을 운영하며 몸집을 키워왔는데요.\n\n하지만 2025년 매출이 전년 대비 60% 성장하는 동안 매장 점유 비용은 82%, 임차 매장 시설 투자 비용은 약 192% 증가했습니다.\n\n무리한 매장 확장으로 운영자금이 부족해지면서 신규 상품 발주에 차질이 생겼고, 재고 부족이 다시 매출 감소로 이어지는 악순환이 발생한 것입니다.\n\n주목할 점은 스코시의 최대 공급사가 국내 뷰티 유통기업 실리콘투라는 사실입니다.\n\n실리콘투는 북미 오프라인 유통 채널 확보를 위해 2023년과 2024년 총 570만 달러를 투자했으며, 스코시 지주사의 지분 20%를 보유하고 있는데요.\n\n발주 중단과 매장 축소 가능성, 대금 연체 문제는 입점한 K뷰티 브랜드에도 판매 기회 감소와 대금 회수 리스크로 이어질 수 있습니다.\n\n글로벌 오프라인 유통망을 빠르게 넓혀가는 K뷰티 시장. \n이제는 얼마나 많은 매장에 입점하느냐보다 함께하는 유통 파트너의 지속가능성에 주목해야 할 때 아닐까요? 👀\n\n출처: Retail Insider",
-      "comments_count": 5,
-      "like_count": 244,
+      "comments_count": 6,
+      "like_count": 251,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgoZSo-I72H/",
       "timestamp": "2026-12-07T02:49:56+0000",
-      "reposts_count": 10
+      "reposts_count": 11
      },
      {
       "id": "18110287430357055",
       "caption": "💰 10조에서 6조로? \n\n구다이글로벌의 기업가치에 물음표가 붙었습니다.\n\nIPO를 추진 중인 구다이글로벌의 비상장 주식 가치가 당초 기대했던 10조 원보다 낮은 6~7조 원 수준으로 평가되고 있다는 소식인데요.\n\n2026년 감사보고서까지 심사에 반영될 경우, 기업가치 산정 시점 역시 내년 3월 이후로 밀릴 가능성이 제기되고 있습니다.\n\n주목할 부분은 비교 기업인 에이피알과의 수익성 격차입니다. \n\n2025년 양사의 매출 규모는 1.5조 원 내외로 비슷했지만, 영업이익률은 구다이글로벌 18.6%, 에이피알 23.9%로 차이를 보였습니다.\n\n산하 브랜드들의 실적도 엇갈립니다. 스킨1004 운영사의 영업이익은 전년 대비 247% 증가한 반면, 티르티르는 94% 감소했고 조선미녀를 운영하는 구다이글로벌의 별도 영업이익도 사실상 정체됐죠.\n\n멀티 브랜드 전략의 핵심은 여러 브랜드를 통해 성장 동력을 다각화하는 데 있습니다. 브랜드 포트폴리오 확대 자체만으로는 차별화하기 어려워졌죠.\n\nIPO 시장의 투자심리마저 위축된 상황에서 구다이글로벌이 증명해야 할 것은 인수한 브랜드의 지속적인 성장과 그룹 차원의 실질적인 시너지입니다.\n\n브랜드를 잘 사는 기업에서 브랜드를 잘 키우는 기업으로. 구다이글로벌은 10조 원의 가치를 증명할 수 있을까요? 👀\n\n출처 : 머니투데이",
       "comments_count": 2,
-      "like_count": 243,
+      "like_count": 246,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgmubACI88C/",
       "timestamp": "2026-12-06T11:16:05+0000",
-      "reposts_count": 7
+      "reposts_count": 8
      },
      {
       "id": "18212761084370174",
       "caption": "❕NEW DROP❕ 돌고 돌아 또 PDRN, 닥터멜락신 신상 세럼 공개\n\nAPR 인수 발표로 다시 한번 주목받은 닥터멜락신(dr.melaxin_global)이 이번에는 ‘리쥬 PDRN 콜라겐 세럼’을 선보였습니다.\n이번 신상은 푸석하고 탄력이 떨어져 보이는 피부를 위한 물처럼 가벼운 핑크빛 데일리 세럼인데요.\n\n핵심은 Re-PDRN™ 5,000+ ppm.\n여기에 콜라겐과 나이아신아마이드 4%까지 더해 수분을 가볍게 채우면서 피부 장벽·탄력·광채를 함께 케어하도록 설계했습니다.\n\n최근 PDRN 제품들이 고기능성 이미지를 앞세우는 경우가 많았다면,\n닥터멜락신은 이번 세럼에서 매일 부담 없이 쓰는 워터리 제형을 강조한 점이 눈에 띕니다.\n\nPDRN에 콜라겐, 나이아신아마이드까지.\n익숙해진 성분 조합을 이번에는 얼마나 가볍고 데일리하게 풀어냈는지가 신제품의 포인트로 보입니다. 👀\n\n디비디가 빠르게 담아봤어요.\n\ndr.melaxin_global",
       "comments_count": 0,
-      "like_count": 102,
+      "like_count": 103,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgjxgSjETuT/",
       "timestamp": "2026-12-05T07:45:18+0000",
-      "reposts_count": 2
+      "reposts_count": 3
      },
      {
       "id": "18097087745496016",
       "caption": "❕NEW DROP❕ 틱톡에서 뜬 캐러멜트, 토너 이어 크림·바디버터까지\n\n지금 노크(knock.global)에서 가장 인기 있는 라인은 ‘서울 바닐라’지만, 그보다 먼저 글로벌 틱톡에서 입소문을 탄 제품은 캐러멜트 토너였습니다.\n\n기존 토너 4종 중에서도 캐러멜트는 자발적으로 올라온 틱톡 콘텐츠와 크리에이터 샤라웃이 가장 많이 쌓인 제품이었는데요.\n\n왜 유독 캐러멜트였을까요?\n먼저 글로벌 소비자 취향을 가장 뚜렷하게 겨냥한 달콤한 향이 제품을 고르는 이유가 됐고, 여기에 사용 전후 몸 피부에 도는 BODY GLOW 차이를 확실한 B&A로 보여주면서 틱톡에서 사용감을 직관적으로 전달했습니다.\n\n향처럼 화면으로 설명하기 어려운 요소는 제품을 궁금하게 만들고, 바른 뒤의 윤기는 영상에서 바로 보이는 결과가 된 셈입니다.\n\n이번에는 이 반응을 제품 확장으로 연결했습니다.\n서울 바닐라 라인에서 인기를 끈 바디크림·바디버터 포맷에, 이미 토너로 입소문을 탄 캐러멜트 향을 담아 신제품을 선보인 것인데요.\n\n즉, 새로운 향과 새로운 포맷을 동시에 실험하기보다\n틱톡에서 검증된 향 × 이미 잘 팔린 제품 포맷을 결합한 방식입니다.\n\n캐러멜트는 ‘향과 글로우’로 먼저 반응을 얻고,\n이제는 노크가 잘하는 바디케어 포맷으로 라인업을 넓히고 있습니다. 👀\n\nknock.global",
       "comments_count": 1,
-      "like_count": 225,
+      "like_count": 227,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DghMvIQI0U6/",
@@ -1056,7 +1052,7 @@
       "id": "18129022696913179",
       "caption": "화해는 왜 쇼핑을 내려놓고 다시 리뷰로 돌아왔을까? 👀\n\n국내 뷰티 플랫폼 화해가 13년 만의 리브랜딩을 통해 쇼핑 중심에서 리뷰·성분 기반의 ‘K뷰티 성장 플랫폼’으로 방향을 전환했습니다.\n\n성분 분석과 리뷰를 기반으로 성장한 화해는 그동안 축적된 트래픽을 매출로 연결하기 위해 쇼핑 사업을 강화해 왔는데요.\n\n하지만 소비자의 화해 이용 목적은 여전히 성분 검색(82%)과 제품 탐색·리뷰 확인(80%)에 집중돼 있었습니다.\n\n이에 화해는 1,000만 건의 검증된 리뷰를 기반으로 홈 화면을 피부 맞춤형 리뷰 피드로 개편하고, 랭킹에도 실제 소비자 관심도를 반영합니다.\n\n흥미로운 건 화해가 외부 채널에서의 구매까지 브랜드 성장의 기회로 바라본다는 점입니다.\n\n실제로 화해 어워드와 인플루언서 마케팅을 연계한 상반기 어워드 1위 브랜드의 광고비 대비 매출액(ROAS)은 130%에서 750%로 상승했는데요.\n글로벌 웹 월간 활성 이용자(MAU) 역시 1년 새 7배 성장한 344만 명을 기록하며 국내 뷰티 브랜드와 해외 바이어를 연결하는 역할까지 확대하고 있습니다.\n\n유통 채널이 다양해지는 K뷰티 시장. 화해가 쌓아온 ‘검증된 리뷰’가 인디 브랜드의 새로운 글로벌 성장 자산이 될 수 있을지 주목됩니다. 👀\n\n출처: 시장경제",
       "comments_count": 11,
-      "like_count": 405,
+      "like_count": 407,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dggrp1YkdxC/",
@@ -1067,7 +1063,7 @@
       "id": "18119695085023255",
       "caption": "Digging🔍 올해의 색 ‘아쿠아 스플래시’, K뷰티는 이렇게 썼다 👀\n\n팬톤의 올해의 색이 공개되자마자, K뷰티 브랜드들도 빠르게 피드에 반응했습니다.\n\n흥미로운 건 모두 같은 색을 썼지만, 색을 활용한 목적은 전부 달랐다는 점인데요.\n\nLA 매장 단독 판매 립마스크를 소개하며 트렌드 관심을 실제 구매처로 연결한 #라네즈\n 패키지·제형·모델·소품까지 물빛으로 맞춰 올해의 컬러를 브랜드 무드로 풀어낸 #조선미녀\n 팬톤 컬러칩 위에 ‘PDRN’을 직접 적어, 청록빛을 수분·윤기와 성분 이미지로 연결한 #아누아\n 브랜드를 상징하는 돌고래를 컬러칩 안에 넣어, 유행색 속에서도 정체성을 놓치지 않은 #뎁티\n\n결국 올해의 색은 단순히 ‘예쁜 컬러 콘텐츠’를 만드는 소재만은 아니었습니다.\n\n이미 갖고 있던 제품을 다시 보여줄 이유가 되고, 색으로 시선을 끈 뒤 매장·성분·무드·브랜드 심볼처럼 각자 강조하고 싶은 메시지를 얹는 장치가 된 셈이죠.\n\n특히 브랜드 고유의 심볼이나 기존 패키지 색과 자연스럽게 연결될수록, 팬톤이라는 공통 트렌드를 타면서도 “이건 어느 브랜드 콘텐츠인지”가 바로 보이는 차이가 생겼습니다.\n\n같은 아쿠아 스플래시라도, 결국 중요한 건 무슨 색을 썼느냐보다 그 색 다음에 어떤 브랜드 이야기를 붙였느냐였던 것 같네요. 👀",
       "comments_count": 0,
-      "like_count": 382,
+      "like_count": 385,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgetlUrkURm/",
@@ -1088,7 +1084,7 @@
       "id": "18135364069767618",
       "caption": "🇦🇺 일본·미국 찍고 호주까지, K뷰티의 다음 격전지는 호주? 👀\n\n구다이글로벌이 일본과 미국에 이어 호주 현지 법인 설립을 공식 발표했습니다.\n\n2025년 연결 매출의 82.5%가 해외에서 발생한 구다이글로벌은 현지 법인 설립을 통해 글로벌 시장에서의 유통 경쟁력을 강화하고 있는데요.\n\n특히 호주는 건조한 기후와 야외 활동 중심의 생활 환경으로 보습 및 피부 장벽 관리 제품에 대한 수요가 높은 시장입니다.\n\n이미 조선미녀는 호주 대표 대형 유통체인 ‘콜스(Coles)’의 850여 개 매장에 입점하며 현지 소비자의 일상적인 쇼핑 동선까지 진입했죠.\n\n흥미로운 건 호주 온라인 유통시장의 변화입니다.\n\n구다이글로벌의 호주 법인 설립 발표 하루 전인 12월 1일, 틱톡샵이 2027년 상반기 호주 론칭을 공식 발표했는데요.\n\n약 1,050만 명의 호주 틱톡 이용자를 기반으로 숏폼과 라이브 콘텐츠에서 상품 구매까지 이어지는 새로운 커머스 환경이 조성될 전망입니다.\n\n미국에서 틱톡샵을 성장의 발판으로 삼았던 K뷰티. 온·오프라인 유통 환경이 빠르게 변화하는 호주에서도 새로운 성공 공식을 만들어낼 수 있을지 주목됩니다. 👀\n\n출처: 조선비즈",
       "comments_count": 0,
-      "like_count": 244,
+      "like_count": 246,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgeEMCmo8bg/",
@@ -1143,7 +1139,7 @@
       "id": "18133521755483691",
       "caption": "셀리맥스는 왜 미국 약사 100명을 만났을까? 👀\n\n지난 11월 13일, 미국 캘리포니아주 애너하임에서 열린 ‘Korean Beauty Science & Pharmacy Conference 2026’에 K-뷰티 브랜드 셀리맥스가 참여했습니다.\n\n미국 현지 약사 100명이 모인 자리에서 셀리맥스가 집중한 것은 단순한 제품 소개가 아닌 제품 개발 과정이었는데요.\n\n웰누리 창립자이자 미국 약사인 Dr. Jasmine (Jazzy) Cho, PharmD, RPh (drjazzycho)가 발표를 맡아 제품 개발에 참고한 연구 문헌부터 성분 선정, 배합 설계, 임상시험까지 제품이 완성되기까지의 과학적 근거를 공유했습니다.\n\n웰누리 창립자이자 미국 약사인 Dr. Jazzy가 발표를 맡아 제품 개발에 참고한 연구 문헌부터 성분 선정, 배합 설계, 임상시험까지 제품이 완성되기까지의 과학적 근거를 공유했습니다.\n\n발표 이후에는 Skin Analysis Bar와 Product Bar를 통해 약사들이 피부 고민에 따른 제품과 제형을 직접 경험하고, 브랜드 관계자들과 의견을 나누는 시간도 마련됐죠.\n\n여기에 약학대학 교수와 현직 약사, 업계 관계자가 참여한 ‘변화하는 약사의 역할’을 주제로 한 패널 토론도 진행됐습니다.\n\n흥미로운 건 행사 이후 진행된 설문 결과입니다.\n\n자체 설문에 응답한 약사 83명 중 63.9%가 셀리맥스에 대한 주요 인상으로 ‘과학적 근거 기반 스킨케어 접근’을 꼽았습니다.\n\n유럽피부과학회(EADV)에 이어 미국 약사 커뮤니티로 전문가 접점을 넓혀가고 있는 셀리맥스는 이번 행사에서 나눈 의견을 향후 제품 개발에도 반영할 계획인데요.\n\n검증된 유효성분으로 피부 고민의 실질적인 해결을 추구하는 셀리맥스는 글로벌 소통을 확대하며 K-뷰티를 넘어 글로벌 더마 브랜드로의 도약을 모색하고 있습니다.\n\n소비자를 넘어 현지 전문가들과 직접 소통하며 제품의 개발 근거를 전달하는 셀리맥스.\n\n이러한 행보가 글로벌 시장에서 브랜드 신뢰도를 높이는 차별화된 전략으로 이어질 수 있을지 주목됩니다. 👀\n\nPhotos: by wellnoori.co\n\n#제작지원 #셀리맥스 #celimax #k뷰티\ncelimax.korea celimax.global wellnoori.co drjazzycho",
       "comments_count": 7,
-      "like_count": 324,
+      "like_count": 325,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgZZKTII73Q/",
@@ -1164,7 +1160,7 @@
       "id": "17935303107163587",
       "caption": "❕NEW DROP❕모델 넘어 공동개발까지, 원희 X 롬앤 립 출시 예고\n\n어느 날 롬앤 프로필에 등장한 의문의 계정.\n프로필에는 아일릿 원희를 상징하는 ‘기니’가 등장했고, 원희와 롬앤의 공동개발을 암시하는 게시물이 올라오기 시작했습니다.\n\n이번 협업은 단순한 모델 기용에서 한 단계 더 나아간 방식인데요.\n평소 코덕으로 알려진 원희가 롬앤 제품을 자연스럽게 샤라웃한 것을 시작으로,\n이후 브랜드 모델로 발탁됐고, 이제는 딸기를 모티브로 한 립 제품 공동개발까지 이어졌습니다.\n\n특히 눈에 띄는 건 공동개발 전용 계정입니다.\n완성된 제품을 공개하는 데 그치지 않고, 별도의 계정을 통해 제품 개발 과정과 힌트를 순차적으로 보여주며 출시 전부터 소비자가 협업 서사에 참여하게 만드는 방식입니다.\n\n즉, 셀럽을 단순히 브랜드의 ‘얼굴’로 활용하는 것이 아니라\n취향과 캐릭터를 제품 개발에 반영하고, 그 과정 자체를 콘텐츠로 만드는 협업으로 확장된 셈입니다.\n\n디비디가 빠르게 담아봤어요.\n\n📸 romandyou romand_bestie",
       "comments_count": 1,
-      "like_count": 285,
+      "like_count": 286,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgYxFZPI8LD/",
@@ -1175,7 +1171,7 @@
       "id": "17876320824641420",
       "caption": "Digging🔍 요즘 K-이너뷰티, 좋은 성분만큼 맛도 중요하다?\n\n이너뷰티가 일상적인 웰니스 루틴으로 자리 잡으면서 소비자의 관심도 성분과 기능성에서 맛과 섭취 경험으로 확장되고 있습니다.\n\n과거에는 콜라겐·비타민 등 특정 성분을 중심으로 제품을 선택했다면, \n\n최근에는 젤리·음료·캔디 등 일상에서 부담 없이 즐길 수 있는 형태의 제품들이 등장하고 있는데요.\n\n✔푸드올로지는 다이어트 제품을 과일 맛 젤리와 레몬그린티 등 간식과 음료의 형태로 풀어냈고,\n\n✔️니아르는 물 없이 씹어 먹는 파인애플 맛 츄어블 제품으로 V라인 관리를 일상적인 섭취 경험과 연결했습니다.\n\n✔정관장 역시 기존 홍삼 제품에 과일 맛과 간편한 스틱 형태를 적용해 섭취 부담을 낮췄습니다.\n\n결국 앞으로 이너뷰티 시장에서 중요한 것은 단순히 어떤 성분과 기능성을 제공하는지가 아니라, 소비자가 얼마나 자연스럽게 일상 속에서 제품을 지속적으로 찾게 만드는가입니다.\n\n오늘의 데일리뷰티드롭,\n성분과 기능성을 넘어 맛과 섭취 경험으로 확장되는 K-이너뷰티 전략을 분석했습니다.\n\n자세한 내용은 슬라이드로 👉👉\n\n📷 foodology.official near__official kgc_official_",
       "comments_count": 0,
-      "like_count": 71,
+      "like_count": 74,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgXWrpXo-7C/",
@@ -1192,22 +1188,11 @@
       "permalink": "https://www.instagram.com/p/DgXJBS6o81-/",
       "timestamp": "2026-11-30T10:00:40+0000",
       "reposts_count": 10
-     },
-     {
-      "id": "18095360084197497",
-      "caption": "🇺🇸 미국 아마존 뷰티 베스트셀러: 사이버먼데이 앞둔 K-뷰티 강세 & 스킨케어 넘어 카테고리 확장(12월 1주차 기준)\n\nBeauty & Personal Care TOP100에서 K-뷰티가 34개 제품을 랭크인시키며 꾸준한 글로벌 존재감을 이어가는 가운데, 사이버먼데이를 앞두고 TOP10 내 무려 9개 제품이 K-뷰티로 채워지며 압도적인 화력을 보여주고 있습니다. 📈\n\n👀 스킨케어는 잘 될 거라 생각했는데, 이 카테고리도 K뷰티가 장악했다고?\n\n이번 블랙프라이데이 주간엔 K-뷰티의 활약이 카테고리별로 두드러졌는데요. 스킨케어뿐 아니라 아이케어, 립케어 등 세부 카테고리 상위권에 K-뷰티 제품들이 대거 포진했습니다.\n\n아이케어 카테고리에서는 메디큐브 PDRN 콜라겐 볼륨 멀티 밤 스틱(1위), 바이오던스 하이드로겔 아이 패치(2위), 조선미녀 리바이브 아이 세럼(6위), 아비브 비건 콜라겐 아이 패치(7위)가 상위권에 올랐습니다.\n\n립케어 카테고리 역시 라네즈 립 슬리핑 마스크(1위)와 립 글로이 밤(5위), 누니 코리안 립 오일(6위), 닥터리주얼 어드밴스드 PDRN 리주버네이팅 립 세럼(8위) 등 주요 제품들이 강세를 보이며 북미 소비자들의 선택을 받고 있습니다.\n\n💡 이번 주 순위로 보는 인사이트!\n메디큐브가 전체 1위 제로 모공 패드를 필두로 PDRN 핑크 콜라겐 겔 마스크(3위), PDRN 콜라겐 멀티 밤 스틱(5위), PDRN 콜라겐 젤리 크림(6위) 등 무려 13개 제품을 TOP100에 올리며 탄탄한 브랜드 파워를 입증했습니다.\n\n이어 바이오던스는 바이오 콜라겐 리얼 딥 마스크(2위)로 최상위권을 지켰고, 라네즈 립 슬리핑 마스크가 4위, 바이오던스 하이드로겔 아이 패치가 8위에 자리하며 TOP10 내 K-뷰티 존재감을 더했습니다.\n\n여기에 일리윤 세라마이드 아토 집중 크림(7위, ▼3), 아누아 PDRN 히알루론산 100 수분크림(9위, ▼2), 셀리맥스 더 비타 A 레티날 샷 타이트닝 부스터(19위, ▼5), 닥터엘시아 345 릴리프 크림(33위, ▼6)까지 K-스킨케어 주요 제품들도 상위권에서 순항을 이어갔습니다.\n\n더 자세한 K-뷰티 전체 순위 현황은 \n슬라이드에서 확인하세요! 👉👉\n출처: Amazon (2026.11.30 기준)",
-      "comments_count": 0,
-      "like_count": 86,
-      "media_product_type": "FEED",
-      "media_type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgWqRUII6x0/",
-      "timestamp": "2026-11-30T05:31:58+0000",
-      "reposts_count": 6
      }
     ],
     "paging": {
      "cursors": {
-      "after": "QVFIVDVvYWR1anRTRS1fT1ZArWFlsa1kteXZAuaHo1bVlmV2lrcDQ0SW9YV295eTB6TFpCOXJqUzQ3Njh5dTl0ek1pZAlJkbTI0NGkyZAVN5SDVqX2JiNkJKTnJB"
+      "after": "QVFIVDREcUFjc2xPOUNMalBfQXh5R01JTWtILXZAFeVdaeGlsZAlNhVTlPZA2xNalZAwVVVkV2NxNHN1bmdwOE5QVS1zR0tCQVg0YmZARemRlaHlJMWlrR2FZATEtR"
      }
     }
    }
@@ -1215,10 +1200,22 @@
   "moreseoulmag": {
    "id": "17841477241682119",
    "followers_count": 0,
-   "media_count": 9,
+   "media_count": 10,
    "username": "moreseoulmag",
    "media": {
     "data": [
+     {
+      "id": "18084203387737370",
+      "caption": "타임라인을 정리하다 손이 멈췄어요. 5명이었던 게 고작 2년 전이라니 🐰\n5명→2명, 그동안 무슨 일이?\n2024년 계약 해지 선언부터 12/8 ADOR 공식 발표(해린·혜인 2027 상반기 새 앨범, 민지 연기·하니 솔로)까지 30초 타임라인으로 정리했어요.\n덤: 일본·영어권·대만·중남미 반응을 마지막 장면 ‘나라별 반응 한눈에’로 모았어요. 해린·혜인 응원은 일본이 가장 많았어요.\n📌 컴백 일정 나오면 다시 꺼내보게 저장\n💬 너라면? 1 둘이라도 듣는다 / 2 완전체 기다린다\n🔁 버니즈 친구한테 보내기\n👉 K이슈의 해외 반응까지, 팔로우하면 매일 @moreseoulmag\nEN: NewJeans 5 to 2 timeline + global reactions\nJP: NewJeans 2人体制 経緯まとめ 海外の反応\n中文: NewJeans 雙人回歸 始末整理 海外反應\n#NewJeans #뉴진스 #kpopnews #ニュージーンズ #韓國",
+      "comments_count": 0,
+      "like_count": 2,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgtI0riT0mv/",
+      "timestamp": "2026-12-08T23:03:23+0000",
+      "reposts_count": 0,
+      "view_count": 202
+     },
      {
       "id": "18433355767147352",
       "caption": "푸른길 7화에서 울었으면 손 🙋 대만도 똑같았대\n넷플릭스 푸른길 결말 해외 반응: 손석구·나가야마 에이타 글로벌 1위, 대만 PTT·미국·홍콩 반응\n덤: 돈키호테 액션씬은 에이타가 광고 모델이라 섭외됐다고\n📌 해외 반응은 끝에, 정주행 후 다시 보려고 저장\n💬 결말, 울었다 vs 아쉬웠다?\n🔁 같이 정주행한 친구한테 보내기\n👉 K이슈의 해외 반응까지, 팔로우하면 매일 @moreseoulmag\n\nEN: The Blue Road ending — Taiwan cried too\nJP: 『ザ・ブルー・ロード』結末、台湾も号泣\n中文: 《罪藍之路》結局，台灣網友也哭了\n.\n.\n.\n#푸른길 #나가야마에이타 #kdramarecs #韓国ドラマ #韓劇",
@@ -1235,12 +1232,12 @@
       "id": "18105466985383723",
       "caption": "손석구 돈키호테 액션씬, 에이타 덕분이었다? 🎬\n넷플릭스 푸른길 비하인드와 해외 반응: 손석구·나가야마 에이타 글로벌 1위, 대만·일본·홍콩·미국 반응 정리\n덤: 대만 팬들이 찾아낸 ’노다메 칸타빌레‘ 커플 재회\n📌 정주행 전에 저장해두기\n💬 결말, 울었다 vs 아쉬웠다?\n🔁 아직 안 본 친구한테 보내기\n👉 K이슈의 해외 반응까지, 팔로우하면 매일 @moreseoulmag\n\nEN: The Blue Road (Netflix) — behind the scenes & reactions from Taiwan, Japan, HK\nJP: 『ザ・ブルー・ロード』撮影秘話と台湾・日本・香港の反応\n中文: 《罪藍之路》幕後花絮與台灣、日本、香港反應\n.\n.\n.\n#푸른길 #손석구 #kdramarecs #韓国好きな人と繋がりたい #韓國",
       "comments_count": 0,
-      "like_count": 3,
+      "like_count": 6,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgr2leGk7nx/",
       "timestamp": "2026-12-08T11:03:37+0000",
-      "reposts_count": 0
+      "reposts_count": 1
      },
      {
       "id": "17950974132361340",
@@ -1252,7 +1249,7 @@
       "permalink": "https://www.instagram.com/reel/Dgrp_fkz4nL/",
       "timestamp": "2026-12-08T09:13:52+0000",
       "reposts_count": 0,
-      "view_count": 145
+      "view_count": 146
      },
      {
       "id": "18186093448429033",
@@ -1275,7 +1272,7 @@
       "permalink": "https://www.instagram.com/reel/DgqrW5_zfC7/",
       "timestamp": "2026-12-08T00:06:34+0000",
       "reposts_count": 0,
-      "view_count": 155
+      "view_count": 156
      },
      {
       "id": "18362652877175331",
@@ -1287,7 +1284,7 @@
       "permalink": "https://www.instagram.com/reel/DgpdUHOTZFD/",
       "timestamp": "2026-12-07T12:44:49+0000",
       "reposts_count": 0,
-      "view_count": 23
+      "view_count": 24
      },
      {
       "id": "18095608634222392",
@@ -1310,7 +1307,7 @@
       "permalink": "https://www.instagram.com/reel/DgpGC1wTKl0/",
       "timestamp": "2026-12-07T09:21:24+0000",
       "reposts_count": 0,
-      "view_count": 196
+      "view_count": 217
      },
      {
       "id": "18108216698429652",
@@ -1328,7 +1325,7 @@
   },
   "allkpop": {
    "id": "17841400984196608",
-   "followers_count": 560069,
+   "followers_count": 560070,
    "media_count": 5899,
    "username": "allkpop",
    "media": {
@@ -1337,68 +1334,68 @@
       "id": "18114146816629021",
       "caption": "that unreal voice never gets old 🎤\n\nsome voices just never lose their magic, and sung si kyung’s is definitely one of them.\n\nsung si kyung is a beloved south korean singer known for his smooth, warm vocals and emotional ballads. with his signature sweet voice and effortless singing style, he‘s earned the nickname ”the king of ballads.“\n\nhe makes singing look so effortless, yet every note is filled with emotion and perfection.\n\nthat smooth, rich voice is something you could listen to over and over again without ever getting tired of it.\n\nno need to show off, no need to try too hard. just sung si kyung being sung si kyung. ❤️\n\na voice like this is truly one of a kind!\n\n#sungsikyung #koreanballad #livemusic #kpop #성시경\n\n📸 Sources\n\ninstagram - bgbg_playlist",
       "comments_count": 2,
-      "like_count": 88,
+      "like_count": 151,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgsCpIvSE32/",
       "timestamp": "2026-12-08T12:51:20+0000",
-      "reposts_count": 2,
-      "view_count": 6380
+      "reposts_count": 4,
+      "view_count": 11563
      },
      {
       "id": "18672495490035020",
-      "comments_count": 30,
-      "like_count": 476,
+      "comments_count": 36,
+      "like_count": 614,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgrs3ivkixv/",
       "timestamp": "2026-12-08T09:38:43+0000",
-      "reposts_count": 33
+      "reposts_count": 36
      },
      {
       "id": "18164060218508517",
-      "comments_count": 8,
-      "like_count": 219,
+      "comments_count": 16,
+      "like_count": 355,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgrstS5Eh9Z/",
       "timestamp": "2026-12-08T09:37:19+0000",
-      "reposts_count": 6
+      "reposts_count": 7
      },
      {
       "id": "18076608203787910",
-      "comments_count": 3,
-      "like_count": 310,
+      "comments_count": 5,
+      "like_count": 446,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgrsOlNki0t/",
       "timestamp": "2026-12-08T09:33:07+0000",
-      "reposts_count": 11
+      "reposts_count": 16
      },
      {
       "id": "18007336242011095",
-      "comments_count": 18,
-      "like_count": 768,
+      "comments_count": 36,
+      "like_count": 1222,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Dgrr_J0khTn/",
       "timestamp": "2026-12-08T09:31:01+0000",
-      "reposts_count": 21
+      "reposts_count": 40
      },
      {
       "id": "18103204790096910",
-      "comments_count": 0,
-      "like_count": 324,
+      "comments_count": 1,
+      "like_count": 481,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgrryUMkudC/",
       "timestamp": "2026-12-08T09:29:16+0000",
-      "reposts_count": 1
+      "reposts_count": 2
      },
      {
       "id": "18102259997414793",
       "comments_count": 1,
-      "like_count": 19,
+      "like_count": 38,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgrrdSEEudu/",
@@ -1409,78 +1406,78 @@
       "id": "18156291796509148",
       "caption": "seventeen watched themselves goofing around in a van years ago, and the whole room lost it.\n\nseungkwan asked “were we like that?”, woozi said vernon looked like a rock star, then admitted he has no memory of it at all. dk didn’t either, and seungkwan just wanted to know why they filmed it 💎\n\ncomment “REMEMBER” and we’ll dm you the link to seventeen’s be the sun concert film from hybe cine fest 2026 💎\n\n#seventeen #svt #carat #vernon #woozi\n📸 Sources\n\nyoutube - SEVENTEEN",
       "comments_count": 3,
-      "like_count": 230,
+      "like_count": 270,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgqqqBeBcGk/",
       "timestamp": "2026-12-08T01:00:06+0000",
-      "reposts_count": 7,
-      "view_count": 7477
+      "reposts_count": 8,
+      "view_count": 8784
      },
      {
       "id": "18043516163845668",
       "caption": "the word was “diet”. it made it down the line just fine, until it reached hoshi. what he heard: “lion heart.”\n\nfirst a “natural man?”, then “diet! diet!” and it went on down the table. hoshi wouldn’t let go of “lion heart!”, and by the end of the line joshua answered “dynamite?” the host: “great song, though. fail!” then: “four letters! how is that dynamite?”\n\ncomment “LION” and we’ll dm you the link to seventeen’s in-complete concert film from hybe cine fest 2026 💎\n\n#seventeen #svt #carat #hoshi #joshua\n📸 Sources\n\nyoutube - SEVENTEEN",
       "comments_count": 4,
-      "like_count": 129,
+      "like_count": 135,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgqIXdkor-Q/",
       "timestamp": "2026-12-07T20:00:05+0000",
-      "reposts_count": 6,
-      "view_count": 3089
+      "reposts_count": 7,
+      "view_count": 3381
      },
      {
       "id": "17923826550465271",
       "caption": "jake and jay both saw it at i-land: a white, faceless figure.\n\njake was heading down to an interview room when “it swished right past behind me.” “kind of a white, faceless mannequin.” he thought it was a staff member running to the set, so he looked: “it wasn’t a path you could run through. no door, just a weird spot with rocks. and it went in there.”\n\ncomment “FACELESS” and we’ll dm you the link to enhypen’s blood saga concert film from their 2026 seoul show: about an hour of live stages, with a photocard 🖤\n\n#enhypen #엔하이픈 #engene #kpop #jake\n📸 Sources\n\nyoutube - ENHYPEN",
-      "comments_count": 2,
-      "like_count": 201,
+      "comments_count": 3,
+      "like_count": 216,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgqBi6EB4IK/",
       "timestamp": "2026-12-07T19:00:19+0000",
-      "reposts_count": 11,
-      "view_count": 2854
+      "reposts_count": 12,
+      "view_count": 3115
      },
      {
       "id": "18367837162218089",
       "caption": "enhypen exposed each other’s weirdest ringtones: the tune you hear when you call them.\n\none member: “me? i never set that!” another: “every time i call him: ‘why’s it like an old man’s?’” his plays “some ocean thing”… “like, dolphins going like this!”\n\nthen sunghoon: “call me too! what’s mine?” one ring and the room lost it: “wow, it’s just like my dad’s!” 😭 and someone picked up: “hello? this is sunghoon’s dad.”\n\ncomment “RINGTONE” and we’ll dm you the link to enhypen’s blood saga concert film from their 2026 seoul show 🖤\n\n#enhypen #엔하이픈 #sunghoon #engene #kpop\n📸 Sources\n\nyoutube - ENHYPEN",
-      "comments_count": 35,
-      "like_count": 691,
+      "comments_count": 33,
+      "like_count": 728,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgp6m4QAjP-/",
       "timestamp": "2026-12-07T18:00:11+0000",
-      "reposts_count": 45,
-      "view_count": 9140
+      "reposts_count": 46,
+      "view_count": 9619
      },
      {
       "id": "18101464187430472",
       "caption": "sunoo was the tagger in a jumping game of tag, and he caught his members one by one.\n\njake went first: “why always me?!” sunghoon was next: “i can’t sleep tonight!” then sunoo grabbed one more by the shirt, and he ended up rolling on the floor: “argh, i can’t sleep tonight!”\n\ncomment “INSANE” and we’ll dm you the link to enhypen’s blood saga concert film from their 2026 seoul show 🖤\n\n#enhypen #엔하이픈 #sunoo #engene #kpop\n📸 Sources\n\nyoutube - ENHYPEN",
       "comments_count": 4,
-      "like_count": 104,
+      "like_count": 121,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgpzudviBbx/",
       "timestamp": "2026-12-07T17:00:05+0000",
-      "reposts_count": 7,
-      "view_count": 2581
+      "reposts_count": 8,
+      "view_count": 2958
      },
      {
       "id": "17957703948300328",
       "caption": "when the fans started singing “this love” by davichi, kim jiwon couldn’t hold back her tears 🥹\n\nhearing an entire room sing along to a song just for her must have been such an overwhelming moment.\n\nand even with tears in her eyes, she‘s still so beautiful. honestly, how can someone look this pretty even while crying? 😭\n\nyou can feel just how much love there is between her and her fans.\n\na moment filled with love, gratitude, and unforgettable memories ❤️\n\n#kimjiwon #davichi #kpop #kdrama #김지원\n\n📸 Sources\n\nyoutube - 1004jjintem",
       "comments_count": 11,
-      "like_count": 668,
+      "like_count": 715,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgpcJTThHrO/",
       "timestamp": "2026-12-07T12:36:03+0000",
-      "reposts_count": 28,
-      "view_count": 43834
+      "reposts_count": 29,
+      "view_count": 56345
      },
      {
       "id": "18120950600045433",
       "comments_count": 1,
-      "like_count": 88,
+      "like_count": 91,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgpT6B0I1S8/",
@@ -1490,7 +1487,7 @@
      {
       "id": "18085915223418695",
       "comments_count": 1,
-      "like_count": 329,
+      "like_count": 356,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgpTxG-I2KS/",
@@ -1499,8 +1496,8 @@
      },
      {
       "id": "17919721521552433",
-      "comments_count": 6,
-      "like_count": 1198,
+      "comments_count": 7,
+      "like_count": 1246,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgpTR8WI5CE/",
@@ -1510,7 +1507,7 @@
      {
       "id": "17867672592696164",
       "comments_count": 23,
-      "like_count": 688,
+      "like_count": 831,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgpTEexI5sL/",
@@ -1520,7 +1517,7 @@
      {
       "id": "18130941466862771",
       "comments_count": 2,
-      "like_count": 164,
+      "like_count": 169,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgpSt1do2G6/",
@@ -1531,36 +1528,36 @@
       "id": "17980844066935742",
       "caption": "jeonghan held joshua’s face still so he could paint his lips, and he went way past the lip line.\n\nthen joshua got his turn and drew jeonghan a second pair of lips 💄\n\ncomment “LIPS” and we’ll dm you the link to vt’s reedle shot lip plumper in pure red 💄\n\n#seventeen #svt #carat #jeonghan #joshua\n📸 Sources\n\nyoutube - SEVENTEEN",
       "comments_count": 1,
-      "like_count": 110,
+      "like_count": 116,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgpKhsPxdRg/",
       "timestamp": "2026-12-07T11:00:10+0000",
       "reposts_count": 6,
-      "view_count": 7580
+      "view_count": 8043
      },
      {
       "id": "18143742697555237",
       "caption": "POV: your next case takes you to Busan in Good Boy 🚔🌊\n\nFrom iconic filming locations to hillside villages and late-night eats, here’s a one-day route through Busan.\nSave it for your Korea trip 👇\n\n📍 Yeongdo Bridge, Busan\nFollow in the footsteps of Dong-ju (Park Bo Gum) across Korea’s first drawbridge.\n\n📍 Cheonghak-dong Sunrise Village\nCatch the sunrise over Busan Port and discover the noodle shop from Dong-ju’s childhood.\n\n📍 Hocheon Village, Busan\nExplore the hillside neighborhood Dong-ju and Han-na call home, with glowing alleys and stunning city views after dark.\n\n📍 Seomyeon Food Alley\nGet a taste of local Busan with pork and rice soup and Korean street food.\n\n📍 Haeundae Lobster Pocha\nEnd your day with fresh lobster, sliced raw fish, and a night out by the coast.\n\nMore K-drama routes on VISITKOREA’s Hallyu with you. Link in bio 📌\n\nSponsored by Korea Tourism Organization\nStill: SLL, Studio&NEW, Drama House Studio / Photos: Korea Tourism Organization\n\n#HallyuWithYou #GoodBoy #KdramaTravel #VisitKorea #Busan",
       "comments_count": 3,
-      "like_count": 181,
+      "like_count": 193,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgorWD_o5pM/",
       "timestamp": "2026-12-07T05:27:41+0000",
-      "reposts_count": 6
+      "reposts_count": 7
      },
      {
       "id": "17946321597394717",
       "caption": "txt’s soobin was hypnotized for a past-life session, and the “morning dew” he woke up to came from a spray bottle.\n\nthe hypnotist told him he’d wake up comfortably to the morning dew. then: “what is this?” and “it’s the morning dew!”\n\nback on the couch: “no wonder the morning dew was so rough.” “something cold poured down.” “wow, that’s insane.”\n\ncomment “SPRAYED” and we’ll dm you the link to txt’s act : boy concert film from hybe cine fest 2026 💜\n\n#txt #tomorrow_x_together #moa #kpop #soobin\n📸 Sources\n\nyoutube - TOMORROW X TOGETHER OFFICIAL",
       "comments_count": 4,
-      "like_count": 231,
+      "like_count": 237,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgnh1xgxPcR/",
       "timestamp": "2026-12-06T19:45:37+0000",
       "reposts_count": 13,
-      "view_count": 7951
+      "view_count": 8153
      },
      {
       "id": "18112414808366119",
@@ -1572,31 +1569,31 @@
       "permalink": "https://www.instagram.com/reel/Dgna-o9h14C/",
       "timestamp": "2026-12-06T18:45:11+0000",
       "reposts_count": 4,
-      "view_count": 2420
+      "view_count": 2470
      },
      {
       "id": "17987496911898838",
       "caption": "accepting fans’ choice of the year at the 2025 mama awards, leader jungwon told engene what this win meant to him.\n\n“honestly, since our debut, in my whole life, i’ve never wanted anything as much as i wanted this.” then, to the fans: “so the name engene is one you can be proud of, we’ll show you so much more of our best from here on.”\n\ncomment “PROUD” and we’ll dm you the link to enhypen’s blood saga concert film from their 2026 seoul show 🖤\n\n#enhypen #jungwon #engene #kpop #mama2025\n📸 Sources\n\nyoutube - Mnet K-POP",
-      "comments_count": 16,
-      "like_count": 285,
+      "comments_count": 17,
+      "like_count": 291,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgnUGn-Tm50/",
       "timestamp": "2026-12-06T17:45:04+0000",
       "reposts_count": 24,
-      "view_count": 3605
+      "view_count": 3678
      },
      {
       "id": "18124964036283944",
       "caption": "accepting one of seventeen’s two grand prizes at the 2024 mama awards, woozi couldn’t hold back the tears.\n\n“i don’t know why my heart aches like this every time our team wins an award,” he said. “seventeen took the grand prize at mama two years in a row. this year we got two. they say dreaming is free, but we never even dared to dream of being here.”\n\ncomment “HEART” and we’ll dm you the link to seventeen’s be the sun concert film from hybe cine fest 2026 💎\n\n#seventeen #svt #carat #woozi #mama2024\n📸 Sources\n\nyoutube - Mnet K-POP",
-      "comments_count": 119,
-      "like_count": 3670,
+      "comments_count": 122,
+      "like_count": 3836,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgnOoBphB1g/",
       "timestamp": "2026-12-06T16:45:07+0000",
-      "reposts_count": 182,
-      "view_count": 30975
+      "reposts_count": 196,
+      "view_count": 32217
      },
      {
       "id": "17912190090332706",
@@ -1608,7 +1605,7 @@
       "permalink": "https://www.instagram.com/reel/DgnBMsxBmau/",
       "timestamp": "2026-12-06T15:00:06+0000",
       "reposts_count": 4,
-      "view_count": 2024
+      "view_count": 2051
      }
     ],
     "paging": {
@@ -1620,7 +1617,7 @@
   },
   "soompi": {
    "id": "17841400572438150",
-   "followers_count": 309709,
+   "followers_count": 309722,
    "media_count": 3439,
    "username": "soompi",
    "media": {
@@ -1628,31 +1625,31 @@
      {
       "id": "18138322528755944",
       "caption": "Haerin & Hyein are preparing for a NewJeans album, while Minji and Hanni are gearing up for solo activities. Read more through the link in our bio🔗",
-      "comments_count": 183,
-      "like_count": 6034,
+      "comments_count": 209,
+      "like_count": 6644,
       "media_product_type": "FEED",
       "media_type": "IMAGE",
       "permalink": "https://www.instagram.com/p/DgrPU99JniA/",
       "timestamp": "2026-12-08T05:20:55+0000",
-      "reposts_count": 397
+      "reposts_count": 426
      },
      {
       "id": "17969479055983358",
       "caption": "Park Bo Gum and Lee Sang Yi of \"The Village Barber 2\" share a shoutout for Soompiers!",
-      "comments_count": 23,
-      "like_count": 718,
+      "comments_count": 25,
+      "like_count": 826,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dgq4X81sxzi/",
       "timestamp": "2026-12-08T02:00:04+0000",
-      "reposts_count": 47,
-      "view_count": 13706
+      "reposts_count": 53,
+      "view_count": 16255
      },
      {
       "id": "17963295426015357",
       "caption": "Your 2026 C-drama watchlist is sorted 🎬 Swipe through for Chinese titles to check out, and visit the link in our bio for the full list of 50+ dramas on Viki this year!\n\n2026 C-Dramas on Viki\n📺 The Lament of Autumn\n\n2026 C-Dramas on Viki\n📺 My Page in the 90s\n\n2026 C-Dramas on Viki\n📺 Love for You\n\n2026 C-Dramas on Viki\n📺 A Splendid Match\n\n2026 C-Dramas on Viki\n📺 Love Story in the 1970s\n\n2026 C-Dramas on Viki\n📺 Against the Current\n\n2026 C-Dramas on Viki\n📺 Where the Mask Ends\n\n2026 C-Dramas on Viki\n📺 Overdo\n\n2026 C-Dramas on Viki\n📺 Road to Success\n\n2026 C-Dramas on Viki\n📺 Blossoms of Power\n\n2026 C-Dramas on Viki\n📺 Ashes to Crown\n\n2026 C-Dramas on Viki\n📺 Blossom Through The Cloud\n\n2026 C-Dramas on Viki\n📺 Love Between Lines\n\n2026 C-Dramas on Viki\n📺 Taming the Husband\n\n2026 C-Dramas on Viki\n📺 Dazzling\n\n2026 C-Dramas on Viki\n📺 Tigers Sniff the Rose\n\n2026 C-Dramas on Viki\n📺 The Story Untold\n\n2026 C-Dramas on Viki\n📺 The First Jasmine\n\n2026 C-Dramas on Viki\n📺 You Are My Fateful Love",
       "comments_count": 42,
-      "like_count": 1639,
+      "like_count": 1669,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DghBs5dHe6B/",
@@ -1663,7 +1660,7 @@
       "id": "18000992514023020",
       "caption": "The final K-dramas to close out the year🎄 Visit the link in our bio to vote for what you’re watching this month!\n\n🎁GIFT\n💎Sacred Jewel\n📻Signal: Part 2\n🎤Tantara\n🧑‍🧑‍🧒‍🧒Family Matters 2\n⚾️On Your Ground\n🎵2026 KBS Drama Special “Sound:Track”\n\nDecember K-Dramas\n🎁GIFT\n\nDecember K-Dramas\n💎Sacred Jewel\n\nDecember K-Dramas\n📻Signal: Part 2\n\nDecember K-Dramas\n🎤Tantara\n\nDecember K-Dramas\n🧑‍🧑‍🧒‍🧒Family Matters 2\n\nDecember K-Dramas\n⚾️On Your Ground\n\nDecember K-Dramas\n🎵2026 KBS Drama Special “Sound:Track”\n- Bye, Summer\n- Reminiscence\n- Autumn Morning\n- Lie Lie Lie\n- Sillok",
       "comments_count": 17,
-      "like_count": 1121,
+      "like_count": 1129,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgeaM2ZHQWx/",
@@ -1674,29 +1671,29 @@
       "id": "17971065096207248",
       "caption": "Nam Joo Hyuk and Han So Hee are set to star together in the new drama “Heartbeat” created by the “Lovely Runner” writer and director! Read more about the drama through the link in our bio🔗",
       "comments_count": 35,
-      "like_count": 2231,
+      "like_count": 2254,
       "media_product_type": "FEED",
       "media_type": "IMAGE",
       "permalink": "https://www.instagram.com/p/Dgbe88JqT9M/",
       "timestamp": "2026-12-02T02:32:28+0000",
-      "reposts_count": 81
+      "reposts_count": 82
      },
      {
       "id": "18005168760010861",
       "caption": "10 years ago today:\n“Guardian: The Lonely and Great God” (AKA “Goblin”) premiered on December 2, 2016🧣🗡️\n\nComment with all your love for the drama, and share your fave memories!",
-      "comments_count": 120,
-      "like_count": 8660,
+      "comments_count": 121,
+      "like_count": 8723,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgbazweHVM5/",
       "timestamp": "2026-12-02T01:53:04+0000",
-      "reposts_count": 452
+      "reposts_count": 454
      },
      {
       "id": "18119530442043763",
       "caption": "Long day at work? Unwind with our favorite office rom-com K-dramas🥰 Check out the list and share your favorites in the comments below!\n\n“My Dearest Nemesis”\n\n“Nine to Six”\n\n“No Gain No Love”\n\n“The Divorce Insurance”\n\n“See You at Work Tomorrow!” \n\n“Dynamite Kiss”\n\n“Filing for Love”\n\n“Yumi’s Cells 2”\n\n“What’s Wrong With Secretary Kim”\n\n“The Secret Life of My Secretary”\n\n“My Bias, My Boss”\n\n“Love Scout”\n\n“Jugglers”\n\n“Business Proposal”",
       "comments_count": 32,
-      "like_count": 2262,
+      "like_count": 2275,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/DgZo8B5HXmM/",
@@ -1707,7 +1704,7 @@
       "id": "17914460751665529",
       "caption": "Congratulations to GOT7’s Mark Tuan on his upcoming marriage🥹🎉 Read his letter through the link in our bio!",
       "comments_count": 81,
-      "like_count": 5584,
+      "like_count": 5595,
       "media_product_type": "FEED",
       "media_type": "IMAGE",
       "permalink": "https://www.instagram.com/p/DgWSS1kKihZ/",
@@ -1718,19 +1715,19 @@
       "id": "18153848602523890",
       "caption": "Happy 2nd anniversary to izna!\nHere’s a message from the group about their special digital single “IWALY” 🩷",
       "comments_count": 16,
-      "like_count": 2798,
+      "like_count": 2799,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgKNioNsuFz/",
       "timestamp": "2026-11-25T09:30:06+0000",
       "reposts_count": 210,
-      "view_count": 55935
+      "view_count": 55995
      },
      {
       "id": "18114150761182772",
       "caption": "It’s official—Choi Hyun Wook and Jung Chaeyeon will be starring in the new romance drama “Green Light” together! Read more about the drama through the link in our bio😍",
       "comments_count": 32,
-      "like_count": 2901,
+      "like_count": 2908,
       "media_product_type": "FEED",
       "media_type": "IMAGE",
       "permalink": "https://www.instagram.com/p/DgJdOckqXcY/",
@@ -1741,12 +1738,12 @@
       "id": "18576034822072113",
       "caption": "“The Glory” actors Lim Ji Yeon and Lee Do Hyun have broken up three years after going public. Read more through the link in our bio🔗",
       "comments_count": 227,
-      "like_count": 5259,
+      "like_count": 5260,
       "media_product_type": "FEED",
       "media_type": "IMAGE",
       "permalink": "https://www.instagram.com/p/DgHX8r6qCUs/",
       "timestamp": "2026-11-24T07:03:37+0000",
-      "reposts_count": 167
+      "reposts_count": 168
      },
      {
       "id": "18120504025820402",
@@ -1762,20 +1759,20 @@
      {
       "id": "18023333951733953",
       "caption": "Soompi ran into new JYP group oftheblue's KANG IAN and SHANE at their pre-debut pop-up💙\nStay tuned for their January debut!",
-      "comments_count": 67,
-      "like_count": 11737,
+      "comments_count": 69,
+      "like_count": 11800,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Df_xSXiKRgt/",
       "timestamp": "2026-11-21T08:17:59+0000",
-      "reposts_count": 1607,
-      "view_count": 78339
+      "reposts_count": 1613,
+      "view_count": 78778
      },
      {
       "id": "18135957979826712",
       "caption": "EXCLUSIVE📸 \"Good Partner 2\" Cast:\nJang Nara, Kim Hye Yoon, Park Hae Jin, Pyo Ji Hoon",
       "comments_count": 38,
-      "like_count": 2307,
+      "like_count": 2311,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Df_G46vDQlp/",
@@ -1786,19 +1783,19 @@
       "id": "18059556596804254",
       "caption": "Jang Nara and Kim Hye Yoon face off against Park Hae Jin and Pyo Ji Hoon in the Korean clapping game \"Se-Se-Se\"! Which team will emerge as the true \"Good Partner\" duo?",
       "comments_count": 79,
-      "like_count": 3526,
+      "like_count": 3527,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Df_Dd3XsFJm/",
       "timestamp": "2026-11-21T01:30:05+0000",
       "reposts_count": 223,
-      "view_count": 39949
+      "view_count": 39965
      },
      {
       "id": "18034962200887288",
       "caption": "All your favorite romance fantasy stories come to life in the world of K-dramas—check out these must-watch romantasy dramas to pick your next binge-watch! 🥰\n\n“The Remarried Empress”\n\n“My Demon”\n\n“Doom at Your Service”\n\n“Guardian: The Lonely and Great God”\n\n“Hotel Del Luna”\n\n“The First Night With the Duke”\n\n“My Roommate Is a Gumiho”\n\n“Tale of the Nine-Tailed”\n\n“Destined With You”\n\n“Alchemy of Souls”\n\n“Moon River”\n\n“The King: Eternal Monarch”\n\n“Legend of the Blue Sea”\n\n“The Haunted Palace”\n\n“Lovers of the Red Sky”\n\n“Moon Lovers: Scarlet Heart Ryeo”\n\n“The Bride of Habaek”",
       "comments_count": 58,
-      "like_count": 2156,
+      "like_count": 2159,
       "media_product_type": "FEED",
       "media_type": "CAROUSEL_ALBUM",
       "permalink": "https://www.instagram.com/p/Df8oh0fCBoj/",
@@ -1815,13 +1812,13 @@
       "permalink": "https://www.instagram.com/reel/Df6minTsI5k/",
       "timestamp": "2026-11-19T08:00:05+0000",
       "reposts_count": 13,
-      "view_count": 15844
+      "view_count": 15846
      },
      {
       "id": "18122850157985885",
       "caption": "Lee Min Ho and Park Gyu Young are set to star in the new drama “Virtual Love” (working title)! Read more through the link in our bio🔗",
       "comments_count": 63,
-      "like_count": 2396,
+      "like_count": 2397,
       "media_product_type": "FEED",
       "media_type": "IMAGE",
       "permalink": "https://www.instagram.com/p/Df6EQGsq6w0/",
@@ -1832,13 +1829,13 @@
       "id": "17951369184444214",
       "caption": "Park Jisung is back as an actor for \"Crash 2\" and has a message for Soompiers!",
       "comments_count": 29,
-      "like_count": 7481,
+      "like_count": 7480,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/Dfzk0d5MhwA/",
       "timestamp": "2026-11-16T14:30:04+0000",
-      "reposts_count": 736,
-      "view_count": 33166
+      "reposts_count": 737,
+      "view_count": 33179
      },
      {
       "id": "18054209519816095",
@@ -1877,13 +1874,13 @@
       "id": "18137367958662301",
       "caption": "Jin Young and Cho Yi Hyun of \"Summer Vacation\" share what you can find in their drama—and test who has a better memory!",
       "comments_count": 84,
-      "like_count": 7399,
+      "like_count": 7403,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DfgvvDAs2x4/",
       "timestamp": "2026-11-09T07:00:05+0000",
       "reposts_count": 238,
-      "view_count": 108085
+      "view_count": 108177
      },
      {
       "id": "18159591583520011",
@@ -1900,13 +1897,13 @@
       "id": "18219479143359432",
       "caption": "what makes me tingle?\n\nWatch Nam Ji Hyun and Kim Jae Yeong's \"Make Me Tingle\" on viki!",
       "comments_count": 46,
-      "like_count": 4753,
+      "like_count": 4755,
       "media_product_type": "REELS",
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DfUI2grMei2/",
       "timestamp": "2026-11-04T09:30:05+0000",
       "reposts_count": 90,
-      "view_count": 101753
+      "view_count": 101774
      }
     ],
     "paging": {
@@ -1918,7 +1915,7 @@
   },
   "koreaboo": {
    "id": "17841402202095772",
-   "followers_count": 226411,
+   "followers_count": 226408,
    "media_count": 289,
    "username": "koreaboo",
    "media": {
@@ -1952,7 +1949,7 @@
       "permalink": "https://www.instagram.com/reel/C9ctMWhJ5WC/",
       "timestamp": "2024-07-15T15:36:42+0000",
       "reposts_count": 6,
-      "view_count": 19677
+      "view_count": 19687
      },
      {
       "id": "18303942442081556",
@@ -2045,7 +2042,7 @@
       "permalink": "https://www.instagram.com/reel/C79948tS94l/",
       "timestamp": "2024-06-09T03:29:23+0000",
       "reposts_count": 0,
-      "view_count": 11718
+      "view_count": 11719
      },
      {
       "id": "18065732335555975",
@@ -2066,7 +2063,7 @@
       "permalink": "https://www.instagram.com/reel/C7o0OwZRRnT/",
       "timestamp": "2024-05-31T15:29:46+0000",
       "reposts_count": 2,
-      "view_count": 10088
+      "view_count": 10089
      },
      {
       "id": "18021073319268701",
@@ -2158,7 +2155,7 @@
       "permalink": "https://www.instagram.com/reel/C6J2BcApad6/",
       "timestamp": "2024-04-24T18:17:10+0000",
       "reposts_count": 0,
-      "view_count": 35715
+      "view_count": 35716
      },
      {
       "id": "18014738018071416",
@@ -2191,6 +2188,609 @@
   },
   "kbizoom": {
    "error": "HTTP Error 400: Bad Request"
+  },
+  "hypebeastkr": {
+   "id": "17841401030464343",
+   "followers_count": 724079,
+   "media_count": 30330,
+   "username": "hypebeastkr",
+   "media": {
+    "data": [
+     {
+      "id": "18138931117774922",
+      "caption": "#베르디 와 #꼼데가르송 의 협업 월렛 퍼스트룩이 공개됐습니다. 이번 협업은 베르디의 인스타그램을 통해 공개됐는데요. 해당 협업 제품의 공식 출시 일정은 아직 공개된 바 없습니다. 사진: verdy",
+      "comments_count": 0,
+      "like_count": 56,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgtb2FtmusU/",
+      "timestamp": "2026-12-09T01:48:27+0000",
+      "reposts_count": 1
+     },
+     {
+      "id": "18379397587209822",
+      "caption": "D-7. <#어벤져스: #둠스데이(Avengers: Doomsday)>의 공식 클립 ‘We’ve Got Trust Issues’가 공개됐습니다. \n공개된 영상에는 엑스맨과 어벤져스 진영 사이의 묘한 긴장감과 기류가 담겨 눈길을 끕니다. 개봉을 일주일 앞둔 시점에서 공개된 이번 클립으로 작품 속 두 세력의 관계와 전개에 대한 궁금증이 더욱 커지고 있습니다. 영화는 오는 12월 16일 개봉합니다. 영상: marvel",
+      "comments_count": 4,
+      "like_count": 393,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgtXVH9ze0G/",
+      "timestamp": "2026-12-09T01:09:40+0000",
+      "reposts_count": 10,
+      "view_count": 20594
+     },
+     {
+      "id": "17886742434535237",
+      "caption": "#롤스로이스 모터카(Rolls-Royce Motor Cars)가 1956년 세계 최고 비행속도 기록을 세운 피터 트위스의 업적을 기리는 프라이빗 컬렉션 ‘블랙 배지 스펙터 에어스피드’를 공개했습니다. \n1956년 롤스로이스 에이본 엔진을 탑재한 페어리 델타 2 항공기로 최초의 수평비행 시속 1,000마일 돌파 기록을 세운 비행을 기념하며, 전 세계 단 24대만 주문 제작됩니다.   블랙 배지 스펙터 시리즈 II를 기반으로 보닛과 루프에 60도 셰브런 패턴의 수작업 미러 브러시드 알루미늄 마감과 보스콤 블루 외장 컬러를 적용했으며, 23인치 비스포크 휠과 ‘WG774’ 각인 도어 핸들 등 디테일을 더했습니다.   실내에는 1,149개 별빛 애니메이션의 스타라이트 헤드라이너와 1,400개 이상 별빛으로 비행 경로를 그린 일루미네이티드 페시아, 음속 충격파를 형상화한 스타라이트 도어, 마케트리 목재 공예 패널 등이 탑재됐습니다. 워터스피드와 랜드스피드에 이어 속도 기록을 기념하는 프라이빗 컬렉션 3부작의 마지막 작품입니다. 사진: rollsroycecars",
+      "comments_count": 0,
+      "like_count": 70,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtW1tEmj_A/",
+      "timestamp": "2026-12-09T01:04:42+0000",
+      "reposts_count": 0
+     },
+     {
+      "id": "18116438339150945",
+      "caption": "이 조합, 처음입니다. #팀버랜드 와 #데님티어스 가 2026년 가을, 겨울 협업 컬렉션을 공개했습니다.\n\n이번 컬렉션은 아이코닉한 6인치 프리미엄 워터프루프 부츠와 필드 부츠를 비롯해 레더 및 데님 재킷, 팬츠 등으로 구성됐는데요. 각 제품에는 데님 티어스의 시그니처 코튼 리스와 팀버랜드의 트리 로고가 적용됐습니다.\n\n팀버랜드 x 데님 티어스 컬렉션은 오는 12월 11일 양사 공식 웹사이트 및 일부 취급 매장에서 만나볼 수 있습니다. 사진: timberland, denimtears",
+      "comments_count": 2,
+      "like_count": 69,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtTa89mjaa/",
+      "timestamp": "2026-12-09T00:34:50+0000",
+      "reposts_count": 0
+     },
+     {
+      "id": "17901894327435931",
+      "caption": "슈퍼히어로의 새로운 시대를 열었던 인물이 세상을 떠났습니다. <배트맨: 다크 나이트 리턴즈>, <씬 시티>, <300> 등의 원작자 프랭크 밀러가 향년 69세로 별세했습니다.\n\n유족에 따르면 사인은 죽상경화성 심혈관 질환으로, 미국 뉴욕의 한 병원에서 숨을 거뒀는데요. 그는 크리스토퍼 놀란의 <배트맨 비긴즈>와 <다크 나이트 라이즈>, 맷 리브스의 <더 배트맨> 등 현대 슈퍼히어로 영화에도 큰 영향을 미쳤습니다.\n\n이외에도 로버트 로드리게스와 함께 영화 <씬 시티>를 공동 연출했으며, 잭 스나이더의 영화 <300>의 원작자로도 잘 알려져 있습니다. 삼가 고인의 명복을 빕니다.",
+      "comments_count": 3,
+      "like_count": 174,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgtQd73BMEM/",
+      "timestamp": "2026-12-09T00:09:08+0000",
+      "reposts_count": 1
+     },
+     {
+      "id": "18106468190409062",
+      "caption": "HBO의 새로운 시리즈 <#해리포터(HARRY POTTER)> 파이널 예고편이 공개됐습니다. 오는 12월 25일 HBO에서 첫 공개되며, 국내에서는 쿠팡플레이를 통해 시청할 수 있는데요. 지금 영상을 통해 새로운 해리 포터 주역들을 확인해 보세요. 영상: hbomax",
+      "comments_count": 1,
+      "like_count": 446,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgtP020Tufy/",
+      "timestamp": "2026-12-09T00:04:40+0000",
+      "reposts_count": 30,
+      "view_count": 14715
+     },
+     {
+      "id": "18109300829638226",
+      "caption": "#스투시 와 #닥터마틴 협업 컬렉션이 공개됐습니다.\n이번 협업은 1990년대 영국 아카이브에 뿌리를 둔 워크 세이프티 부츠 ‘7735’ 모델을 바탕으로 제작했는데요. 워크웨어 헤리티지를 떠올리게 하는 스틸 토 캡 디테일을 적용해 투박하면서도 존재감 있는 실루엣을 완성했습니다.\n\n해당 컬렉션은 12월 11일 금요일 오전 10시(현지 시각)에 출시되며, 한국과 일본은 오전 10시 KST/JST 기준으로 발매됩니다. 사진: stussy",
+      "comments_count": 0,
+      "like_count": 153,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtO5kMk_Pl/",
+      "timestamp": "2026-12-08T23:55:19+0000",
+      "reposts_count": 2
+     },
+     {
+      "id": "18117263552622347",
+      "caption": "#키코코스타디노브 와 #닥터마틴 의 ‘메이드 인 잉글랜드’ 협업 두 번째 컬렉션이 공개됐습니다.\n\n단테 컬렉션에서 처음 선보였던 스타일을 소재 가공으로 다시 구성했으며, 닥터마틴 특유의 실용성과 반골 감성을 이어갑니다. \n\n옥스포드와 메리제인을 결합한 ‘토 박스 슈’는 블랙 크록 엠보싱 가죽과 옥스블러드 어퍼, 컷아웃 디테일, 트리플 콘트라스트 스티치, 도그 태그 등을 갖췄습니다. 올블랙 스웨이드 어퍼의 ‘스트랩 슈’는 리벳 디테일의 크로스오버 벨크로 스트랩이 특징입니다. \n\n해당 컬렉션은 오는 12월 10일 브랜드 공식 웹사이트를 통해 출시됩니다. 사진: kikokostadinov",
+      "comments_count": 1,
+      "like_count": 183,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtONOGmuk9/",
+      "timestamp": "2026-12-08T23:49:16+0000",
+      "reposts_count": 0
+     },
+     {
+      "id": "17902421517612283",
+      "caption": "#아디다스 와 #릭오웬스 가 마스토돈 출시 10주년을 기념하는 한정판 리이슈 ‘MSTDN PRO 10Y’를 선보입니다.\n\n2016년 처음 등장한 마스토돈은 프로 모델을 기반으로 두툼한 미드솔과 고급 가죽을 더해 협업의 상징으로 자리 잡았죠. \n\n10주년 모델은 전 세계 1,000켤레 한정 수량으로 개별 넘버링되며. 오는 12월 10일 아디다스 컨펌드 앱과 릭 오웬스 공식 웹스토어에서 글로벌 출시됩니다. 사진: rickowensonline",
+      "comments_count": 5,
+      "like_count": 245,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtMhXfEyOH/",
+      "timestamp": "2026-12-08T23:34:33+0000",
+      "reposts_count": 4
+     },
+     {
+      "id": "18181895641379790",
+      "caption": "#뉴진스 민지가 1990년대 청춘물 드라마 <서울예전>(가제)으로 본격적인 연기 활동에 나섭니다.\n\n1991년 서울예전을 배경으로 청춘들의 꿈과 사랑을 그린 작품이며, 민지는 연극과 91학번 김부경 역을 맡아 첫사랑의 설렘을 그려냅니다. 극본은 <응답하라 1994>, <응답하라 1997>을 공동 집필한 김란주 작가가 맡았으며, 첫 촬영은 2027년 봄으로 예정됐습니다.  사진: newjeans_official",
+      "comments_count": 9,
+      "like_count": 894,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgtK7GNh_za/",
+      "timestamp": "2026-12-08T23:21:02+0000",
+      "reposts_count": 54
+     },
+     {
+      "id": "17927568852447518",
+      "caption": "“두 눈 딱 감고 가자.” #HypetrakLive : <하입비스트>의 #하입트랙라이브 서른다섯 번째 주인공은 #로꼬 입니다.\n\n그가 선택한 곡은 금일 발매된 <#쉬운생각>의 타이틀곡 ‘제발 가자‘인데요. 과할 정도로 생각을 덜고 만들었다는 ‘#제발가자’ 라이브는 지금 영상을 통해 확인하세요. 영상: Euna/hypebeastkr",
+      "comments_count": 28,
+      "like_count": 5679,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgsD-UzhMU9/",
+      "timestamp": "2026-12-08T13:00:06+0000",
+      "reposts_count": 174,
+      "view_count": 151730
+     },
+     {
+      "id": "18103167167417312",
+      "caption": "모두가 음악으로 하나가 된 밤 🎵<하입비스트>가 #오데마피게(#AudemarsPiguet)의 ‘AP Music Sessions’를 함께했습니다.\n\n오데마 피게는 정교한 기술과 창의성, 탐구 정신이라는 공통점을 바탕으로 음악과 워치메이킹의 접점을 조명해 왔죠.\n\n창립 초기부터 차임 시계를 제작하며 소리를 탐구해 온 브랜드의 유산 아래 마련된 이번 자리에는 #방탄소년단 #BTS #제이홉 이 참석한 것은 물론 딘(DEAN)과 던, 크러쉬의 라이브 무대까지 이어지며 아티스트와 커뮤니티가 교감하는 시간을 완성했습니다. \n\n지금 슬라이드를 넘겨 오데마 피게의 ‘AP Music Sessions’ 현장을 확인해 보세요. 사진, 영상: Jisoo/ hypebeastkr",
+      "comments_count": 241,
+      "like_count": 25711,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgsBb8mGilT/",
+      "timestamp": "2026-12-08T12:38:27+0000",
+      "reposts_count": 2551
+     },
+     {
+      "id": "18149060059611959",
+      "caption": "#제이홉 과 #크러쉬 의 깜짝 합동 무대. 지금 영상을 통해 제이홉과 크러쉬의 #오데마피게 라이브를 확인해 보세요. 영상: Jisoo/hypebeastkr",
+      "comments_count": 868,
+      "like_count": 100212,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgr9SpVTrCz/",
+      "timestamp": "2026-12-08T12:06:54+0000",
+      "reposts_count": 13415,
+      "view_count": 441406
+     },
+     {
+      "id": "18148752274596436",
+      "caption": "#크러쉬 의 무대도 시작됐습니다. #오데마피게 ‘AP MUSIC SESSIONS’의 무대를 채운 크러쉬의 라이브를 확인해 보세요. 영상: Jisoo/hypebeast",
+      "comments_count": 6,
+      "like_count": 2422,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgr641Pz_95/",
+      "timestamp": "2026-12-08T11:53:06+0000",
+      "reposts_count": 96,
+      "view_count": 42767
+     },
+     {
+      "id": "18099176810665850",
+      "caption": "음악에 진심인 #오데마피게. 2026년 ‘AP MUSIC SESSIONS’의 무대를 채운 #딘. 지금 영상을 통해 딘의 라이브를 확인해 보세요. 영상: Jisoo/ hypebeastkr",
+      "comments_count": 60,
+      "like_count": 5159,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgr3ykNhsFx/",
+      "timestamp": "2026-12-08T11:18:44+0000",
+      "reposts_count": 333,
+      "view_count": 109983
+     },
+     {
+      "id": "17935621548166810",
+      "caption": "#제이홉 이 #오데마피게 ‘AP MUSIC SESSIONS’의 밤을 즐기는 법. 영상: Jisoo/hypebeastkr",
+      "comments_count": 505,
+      "like_count": 70621,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgr1bPAzLrA/",
+      "timestamp": "2026-12-08T10:56:41+0000",
+      "reposts_count": 10517,
+      "view_count": 486757
+     },
+     {
+      "id": "17939931105145275",
+      "caption": "<하입비스트>에게 오늘 핑크 머리로 바꿨다며 자랑하는 #제이홉 👀 #오데마피게 ‘AP MUSIC SESSIONS’에 참석한 제이홉의 모습을 확인해 보세요. 영상: Jisoo/hypebeastkr",
+      "comments_count": 2327,
+      "like_count": 363052,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgr0PcaT0oO/",
+      "timestamp": "2026-12-08T10:45:18+0000",
+      "reposts_count": 42782,
+      "view_count": 2546233
+     },
+     {
+      "id": "18122309566788608",
+      "caption": "#박재범 도 함께 했습니다. #오데마피게 의 특별한 밤을 빛낸 #제이팍 을 확인해 보세요. 영상: Jisoo/hypebeastkr",
+      "comments_count": 279,
+      "like_count": 44845,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgrznHnTxqn/",
+      "timestamp": "2026-12-08T10:39:15+0000",
+      "reposts_count": 2925,
+      "view_count": 355961
+     },
+     {
+      "id": "17959409685309363",
+      "caption": "진정한 AP의 남자. #BTS #방탄소년단 #제이홉 의 등장. 제이홉이 #오데마피게 ‘AP MUSIC SESSIONS’에 참석했습니다. 지금 영상을 통해 제이홉의 모습을 확인해 보세요. 영상: Jisoo/ hypebeastkr",
+      "comments_count": 327,
+      "like_count": 49149,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgrxfWZz4hi/",
+      "timestamp": "2026-12-08T10:19:42+0000",
+      "reposts_count": 6836,
+      "view_count": 405579
+     },
+     {
+      "id": "18123935537282711",
+      "caption": "#르메르(#LEMAIRE)가 한남 플래그십 스토어에서 프랑스 아티스트 롤랑 토포르(Roland Topor) 특별전 <Je Dors Beaucoup (나는 많이 잔다)>를 선보입니다.\n\n파리 엘제비르 부티크에 이어 서울에서 열리는 이번 전시는 사라-린 트란(Sarah-Linh Tran)과 조스 오젠데가 공동 큐레이팅을 맡았는데요. 변형과 인간·동물·풍경의 상호작용을 담은 드로잉, 일러스트레이션, 오브제와 함께 작품을 재해석한 르메르 캡슐 컬렉션이 어우러집니다. 전시는 12월 5일부터 12월 27일까지 르메르 한남 플래그십 스토어에서 열립니다. 사진: lemaire \n\n🗓️ 2026년 12월 5일부터 27일까지\n\n📍르메르 한남 플래그십 스토어 (서울시 용산구 대사관로 11길 8-3)",
+      "comments_count": 0,
+      "like_count": 96,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgrov-BGhS7/",
+      "timestamp": "2026-12-08T09:02:43+0000",
+      "reposts_count": 2
+     },
+     {
+      "id": "18183876610451333",
+      "caption": "제84회 골든글로브 후보 명단이 공개되며 <#오디세이>가 최다 지명을 기록했습니다. 크리스토퍼 놀란 감독의 <오디세이>는 드라마 부문 작품상과 감독상, 연기상, 음악상 등 9개 부문에 이름을 올렸는데요.\n\n특히 이번 후보 명단에는 드라마 부문 작품상 후보 6편 중 4편이 비영어권 영화상 후보와 겹칠 만큼 국제적 색채가 두드러진 점도 눈에 띕니다. 지금 슬라이드를 넘겨 제84회 골든글로브 후모 명단을 확인해 보세요.",
+      "comments_count": 5,
+      "like_count": 386,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgrEPa8GoE7/",
+      "timestamp": "2026-12-08T03:43:42+0000",
+      "reposts_count": 8
+     },
+     {
+      "id": "17973787277984231",
+      "caption": "#디스이즈네버댓 과 #언더커버 의 협업 컬렉션이 국내에서 처음 공개됩니다.\n\n지난 9월 일본 시부야에서 먼저 선보인 컬렉션으로, 언더커버의 사과 모티프 등 아트워크를 재해석한 워시드 데님 다운 자켓, 자카드 후드 집업, 데님 팬츠, 그래픽 티셔츠, 액세서리를 갖췄습니다. 한국 익스클루시브 크루넥도 함께 출시됩니다. 12월 12일부터 13일까지 이틀간 디스이즈네버댓 성수 플래그십 스토어에서 단독 선발매됩니다. \n\n오픈 당일인 12일 저녁 7시부터 8시까지는 #혁오 의 뮤직 셀렉션과 다카하시 준의 라이브 페인팅 퍼포먼스가 진행됩니다. 슬라이드를 넘겨 확인해 보세요. 사진: #thisisneverthat",
+      "comments_count": 10,
+      "like_count": 638,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgq-avxmrUm/",
+      "timestamp": "2026-12-08T02:52:50+0000",
+      "reposts_count": 5
+     },
+     {
+      "id": "18648704281013647",
+      "caption": "#생로랑 과 #리바이스 의 만남. #생로랑 이 2027 봄 캠페인을 공개했습니다 .이번 시즌에는 생 로랑과 리바이스가 함께한 501® 모델도 라인업에 포함됐는데요. 지금 슬라이드를 넘겨 확인해 보세요. 사진: ysl",
+      "comments_count": 7,
+      "like_count": 1365,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgq9-bXGmRX/",
+      "timestamp": "2026-12-08T02:48:58+0000",
+      "reposts_count": 55
+     },
+     {
+      "id": "18361033027169194",
+      "caption": "타이어 자국이 킥입니다. #리바이스 와 라르 드 로토모빌(lartdelautomobile)의 협업 컬렉션. \n\n이번 협업은 브랜드가 성장한 정비소 환경과 정비사들의 세계에서 영감을 받았습니다. 리바이스를 입고 차를 고치던 아버지, 과거 정비사 시절 함께했던 첫 워크숍 매니저 등 브랜드의 여정을 함께한 인물들을 룩북에 담았는데요.   라인업은 타이어 자국 디테일의 데님 셋업, 개러지 워시 가공 블랙 셋업, 도버 스트리트 마켓(DSM) 글로벌 익스클루시브 그린 셋업, LA 행사 한정으로 선보였던 에크루 셋업, 그리고 정비사를 위한 커버롤까지 다섯 가지 룩으로 구성됐습니다. 해당 컬렉션은 12월 10일 브랜드 글로벌 공식 웹사이트에서 구매 가능합니다. 사진: lartdelautomobile",
+      "comments_count": 1,
+      "like_count": 164,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgq7kEoGtPb/",
+      "timestamp": "2026-12-08T02:27:53+0000",
+      "reposts_count": 1
+     },
+     {
+      "id": "18139801366736634",
+      "caption": "법무부가 형사미성년자(#촉법소년) 기준 연령을 현행 만 14세 미만에서 만 13세 미만으로 낮추는 방안을 추진합니다. 12월 8일 국무회의에서 관련 논의 결과가 보고됐는데요.\n\n법무부 차관은 공론화 절차와 대국민 여론조사, 세 차례 국무회의 논의를 거쳤다고 밝혔으며, 촉법소년 범죄 중 13세 비중이 60%를 넘는 점과 범죄 증가, 국민 불안감 해소 필요성을 근거로 들었습니다. 형법과 소년법 개정을 신속히 추진하는 한편, 형사책임 대상이 되는 소년을 위한 안전장치와 교정·교화 방안도 함께 검토합니다. 사진: Getty images",
+      "comments_count": 10,
+      "like_count": 198,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/Dgq5OYoTqmp/",
+      "timestamp": "2026-12-08T02:07:30+0000",
+      "reposts_count": 1
+     }
+    ],
+    "paging": {
+     "cursors": {
+      "after": "QVFIVE5zZAVFpb0pYM1N0T3gxSHVvcEJ4YXE0MlRuWjdBSm1CTy00REhyR1lWcnQ3VEFFa0h6eVplS0FBV1dxNjdWRjlvdGY4OU1qWTkxUEQ4U0V4NE04SFRn"
+     }
+    }
+   }
+  },
+  "millionhiphop": {
+   "id": "17841405578274762",
+   "followers_count": 460775,
+   "media_count": 10910,
+   "username": "millionhiphop",
+   "media": {
+    "data": [
+     {
+      "id": "18129738005514535",
+      "caption": "충격적인 사실",
+      "comments_count": 9,
+      "like_count": 738,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgtblCbk-8J/",
+      "timestamp": "2026-12-09T01:46:07+0000",
+      "reposts_count": 5
+     },
+     {
+      "id": "17948500131085795",
+      "caption": "‘Mood’의 주인공 24k골든이 ‘No Strings Attached’의 뮤직비디오를 공개했습니다.\n\n지난 11월 13일 자신의 26번째 생일에 발매한 동명의 EP 수록곡인데요.\n\n18세에 첫 음반 계약을 체결했던 24k골든은 이번 EP를 자신의 첫 독립 EP라고 소개하며 새로운 시작을 알렸습니다.\n\n🎧 24kGoldn - No Strings Attached",
+      "comments_count": 0,
+      "like_count": 266,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgsCTBUuRHw/",
+      "timestamp": "2026-12-08T12:45:04+0000",
+      "reposts_count": 4,
+      "view_count": 52382
+     },
+     {
+      "id": "18427761790156245",
+      "caption": "지난 12월 4일 발매된 돈 톨리버의 여섯 번째 정규 앨범 《NITROUS》의 두 번째 트랙 ‘VOGUE’.\n\n테임 임팔라(Tame Impala)와 FKA twigs가 피처링에 참여했으며, Roy Blair도 보컬과 프로듀싱에 참여한 곡입니다.\n\n돈 톨리버 역시 직접 작사, 작곡 및 프로듀싱에 참여했는데요.\n\n《NITROUS》는 지난 1월 발매된 《OCTANE》에 이어 올해 두 번째로 선보인 정규 앨범입니다.\n\n🎧 Don Toliver - VOGUE (feat. Tame Impala & FKA twigs)",
+      "comments_count": 8,
+      "like_count": 2662,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgrzWZSuQ3x/",
+      "timestamp": "2026-12-08T10:35:05+0000",
+      "reposts_count": 47,
+      "view_count": 91091
+     },
+     {
+      "id": "18133913666479593",
+      "caption": "#광고 투X 아박 한 판을 그대로 마시는 맛 🍪🥛\n차갑게 타면 아이스박스 한 조각 그 느낌 그대로\n\n🥤 NS 프로틴 스탠다드 쿠키앤밀크 1회 50g 단백질 27.4g\n🌾 복합 단백질 4종 · 19종 곡물 & 식이섬유 · 4종 부원료\n💸 3kg 98,000원 → 49,800원 (49%↓) · 정가 1통 값이면 지금은 거의 2통\n\n쿠앤크 덕후 친구 태그 👇\n\nnsprotein_official\n#NS프로틴 #쿠키앤크림 #아이스박스",
+      "comments_count": 7,
+      "like_count": 49,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgrod6Kk_y3/",
+      "timestamp": "2026-12-08T09:00:01+0000",
+      "reposts_count": 0
+     },
+     {
+      "id": "18108182009573258",
+      "caption": "F1 아부다비 그랑프리를 찾은 트와이스 모모. 🏎️\n\n오늘 모모가 자신의 인스타그램을 통해 2026 F1 시즌 최종전인 아부다비 그랑프리 현장에서 찍은 사진들을 공개했습니다.\n\n이번 그랑프리에는 미나와 사나도 함께 참석했는데요.\n\n미사모는 지난 5일 예선에서 F1 데뷔 후 첫 폴 포지션을 차지한 레드불 레이싱 소속 아이작 하자르에게 피렐리 폴 포지션 어워드를 직접 전달하기도 했습니다.\n\n📷 momo",
+      "comments_count": 14,
+      "like_count": 2352,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgrj5Vrk2t9/",
+      "timestamp": "2026-12-08T08:20:19+0000",
+      "reposts_count": 2
+     },
+     {
+      "id": "18186535717386803",
+      "caption": "게임 시장 분석업체 게임디스커버코(GameDiscoverCo)에 따르면 GTA 6는 지난 11월 19일 출시 이후 11월 말까지 약 5,850만 장이 판매된 것으로 추정됩니다.\n\n추정 매출은 약 50억 달러, 한화로 약 6조 5,650억 원에 달하는데요.\n\n플랫폼별 판매 비중은 PS5가 77%, Xbox Series X|S가 23%를 차지했습니다.\n\n트위치에서도 11월 한 달간 약 2억 2,300만 시간의 시청 시간을 기록하며 게임 부문 1위에 올랐습니다.\n\n출시 2주도 채 되지 않아 거둔 성과라는 게 놀랍네요.\n\n다들 GTA 6 재밌게 즐기고 계신가요?\n\n*판매량 및 매출은 시장 분석업체의 추정치입니다.\n\n📰 GameDiscoverCo, Wccftech\n📷 Rockstar Games",
+      "comments_count": 10,
+      "like_count": 478,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/Dgq8Oq9uctL/",
+      "timestamp": "2026-12-08T02:55:52+0000",
+      "reposts_count": 6
+     },
+     {
+      "id": "18119745974110535",
+      "caption": "유튜브 몰래카메라가 실제 비극으로 이어진 사건.\n\n2021년 2월 5일, 미국 테네시주 내슈빌에서 20세 남성 티머시 윌크스(Timothy Wilks)가 유튜브용 가짜 강도 몰래카메라를 촬영하던 중 총격으로 사망했습니다.\n\n총격을 가한 23세 남성 데이비드 스타니스 주니어는 몰래카메라라는 사실을 몰랐으며, 자신과 주변 사람들을 보호하기 위한 행동이었다고 경찰에 진술했습니다.\n\n당시 경찰은 정당방위 여부를 조사했으며, 사건 직후 보도 기준으로 그에게 제기된 형사 혐의는 없었습니다.\n\n누군가에게는 장난이지만, 상대방에게는 실제 위협이 될 수 있다는 사실을 보여준 사건입니다.\n\n📷 AI 이미지",
+      "comments_count": 5,
+      "like_count": 647,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/Dgq2wlfuv9R/",
+      "timestamp": "2026-12-08T01:46:26+0000",
+      "reposts_count": 1
+     },
+     {
+      "id": "18193376656412146",
+      "caption": "슈퍼아이돌이 돌아왔습니다ㅋㅋㅋ 🇨🇳\n\n다시 중국을 방문한 스피드(ishowspeed)가 자신의 전설적인 밈 중 하나인 ‘Super Idol’을 재현한 영상을 공개했습니다.\n\n이걸 중국에서 다시 찍어버리네요. 😂\n\n🎥 IShowSpeed / YouTube",
+      "comments_count": 4,
+      "like_count": 714,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgqxhE0zhLP/",
+      "timestamp": "2026-12-08T01:00:43+0000",
+      "reposts_count": 12,
+      "view_count": 150547
+     },
+     {
+      "id": "18389415145237047",
+      "caption": "술에서 깨고 싶지 않을 때 듣는 노래 \n\nPost Malone - Mourning",
+      "comments_count": 4,
+      "like_count": 1521,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgpanOtOLV8/",
+      "timestamp": "2026-12-07T12:20:05+0000",
+      "reposts_count": 52,
+      "view_count": 119766
+     },
+     {
+      "id": "17920924053514617",
+      "caption": "신랑 입장곡으로 추천하는 이 곡은, 남자들 중의 남자들의 인생 영화로도 뽑히는 행오버1 엔딩에 나오는 OST 입니다\n\nFlo Rida - Right Round (feat. Ke$ha)",
+      "comments_count": 4,
+      "like_count": 422,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgpM07zu1Qp/",
+      "timestamp": "2026-12-07T11:20:01+0000",
+      "reposts_count": 7,
+      "view_count": 97228
+     },
+     {
+      "id": "18134484358836232",
+      "caption": "#광고 품절 대란 신상 흑임자맛 프로틴, 지금 반값 할인 중 🖤\n흑임자 붕어빵·흑임자떡 같은 꼬숩달달한 맛에\n1회 50g 기준 단백질 36.4g, 분리대두단백 83%, 당류는 0.4g💪\n4kg 초대용량 정가 119,000원 → 50% 할인 59,800원!\n\nnsprotein_official\n#흑임자 #프로틴할인 #프로틴 #단백질쉐이크",
+      "comments_count": 8,
+      "like_count": 59,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgpDsaCk-Va/",
+      "timestamp": "2026-12-07T09:00:04+0000",
+      "reposts_count": 1
+     },
+     {
+      "id": "18122525363084754",
+      "caption": "몇 번을 다시 봐도 웃긴 영화 ‘행오버’에 관한 10가지 사실. \n\n1. 영화의 시작은 실제 사건이었다. 영화 제작자 트립 빈슨이 라스베이거스에서 총각파티를 즐기던 중 실종됐던 일화에서 영감을 받았다.\n\n2. 스튜 역의 에드 헬름스는 이빨이 빠진 장면을 위해 실제로 자신의 인공 치아를 제거했다.\n\n3. 영화에 등장하는 호랑이는 실제 호랑이였다. 촬영에는 총 세 마리의 호랑이가 동원됐다.\n\n4. 브래들리 쿠퍼는 촬영 중 실제 호랑이에게 젖병으로 먹이를 준 적도 있다. 해당 장면은 영화에 포함되지 않았다.\n\n5. 주인공들이 난장판으로 만들어 놓은 호텔 객실은 실제 객실이 아닌 촬영용 세트장이었다.\n\n6. 브래들리 쿠퍼가 맡은 필 역할은 당초 배우 폴 러드에게도 제안됐지만 그가 거절했다.\n\n7. 영화의 각본은 제작 과정에서 R등급 성인 코미디로 수정됐다.\n\n8. 약 3,500만 달러의 제작비로 전 세계 약 4억 6,900만 달러의 흥행 수익을 기록했다.\n\n9. 2010년 골든글로브 시상식에서 뮤지컬·코미디 부문 최우수 작품상을 수상했다.\n\n10. 브래들리 쿠퍼는 배우 생활을 그만둘 생각까지 했던 시기에 이 영화에 출연하게 됐으며, 자신의 커리어를 바꾼 작품이라고 밝혔다.\n\n개봉한 지 벌써 17년이나 된 영화.\n\n친구들과 아무 생각 없이 웃고 싶을 때 여전히 추천하고 싶은 영화입니다.\n\n다들 행오버 시리즈 중 몇 편을 가장 재밌게 보셨나요?\n\n🎬 The Hangover (2009)",
+      "comments_count": 6,
+      "like_count": 936,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgo68sLk61c/",
+      "timestamp": "2026-12-07T07:44:02+0000",
+      "reposts_count": 14
+     },
+     {
+      "id": "18126847906725759",
+      "caption": "포스트 말론과 퀘이보의 대표곡 ‘Congratulations’.\n\n2016년 11월 공개된 곡으로, 포스트 말론의 데뷔 정규 앨범 《Stoney》에 수록됐습니다.\n\n빌보드 Hot 100 최고 8위를 기록하며 총 50주간 차트에 머물렀으며, 미국 레코드산업협회(RIAA)로부터 14배 플래티넘 인증을 받았습니다.\n\n🎧 Post Malone - Congratulations (feat. Quavo)",
+      "comments_count": 0,
+      "like_count": 602,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgmwFIAut0B/",
+      "timestamp": "2026-12-06T11:30:05+0000",
+      "reposts_count": 12,
+      "view_count": 82264
+     },
+     {
+      "id": "18653134051037195",
+      "caption": "#광고 🍠 겨울만 되면 생각나는 군고구마, 프로틴으로 나왔어요\n\n군고구마향분말 + 고구마엑기스분말로 진하고 달콤한 고구마맛, 1회 55g 단백질 31.8g\n\nNS 린매스 프로틴 고구마 4kg 119,000원 → 59,800원 (50%↓)\n\n군고구마 좋아하는 친구 태그하기 👇\n\nnsprotein_official\n#고구마프로틴 #군고구마 #린매스업 #NS프로틴",
+      "comments_count": 3,
+      "like_count": 55,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dgme9byk-PG/",
+      "timestamp": "2026-12-06T09:00:03+0000",
+      "reposts_count": 0
+     },
+     {
+      "id": "18673140643007026",
+      "caption": "일본 몰래카메라 예능의 스케일이 심상치 않습니다. \n\n지난 12월 1일 넷플릭스를 통해 공개된 일본 예능 ‘허니 트랩(HONEY TRAP)’.\n\n일본 연예인 6명을 대상으로 순애, 불륜, 연애 사기, 호스트클럽 등 다양한 연애 관련 몰래카메라를 진행하는 프로그램입니다.\n\n진행자에 따르면 장기간의 촬영에 수백 명이 참여했으며, 몰래카메라의 대상이 된 연예인들은 자신들이 프로그램에 출연하고 있다는 사실조차 몰랐다고 하는데요.\n\n각각 진행되던 몰래카메라가 점차 하나의 이야기로 연결되는 것도 특징입니다.\n\n역시 몰래카메라에 진심인 일본이네요.\n\n📷 Netflix",
+      "comments_count": 3,
+      "like_count": 440,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/Dgli1OMOhOx/",
+      "timestamp": "2026-12-06T00:15:38+0000",
+      "reposts_count": 6
+     },
+     {
+      "id": "17943971502394855",
+      "caption": "요즘 애들은 에미넴 모른다던데... 맞나요?\n\nEminem - Not Afraid",
+      "comments_count": 7,
+      "like_count": 585,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgj2uxYuhcC/",
+      "timestamp": "2026-12-05T08:30:06+0000",
+      "reposts_count": 26,
+      "view_count": 64704
+     },
+     {
+      "id": "18120689603596993",
+      "caption": "농심의 미국 마케팅 근황. \n\n최근 농심 미국 공식 인스타그램에 GTA 6를 패러디한 이미지들이 공개됐습니다.\n\n신라면부터 새우깡, 바나나킥, 빵부장, 닭다리까지 농심의 대표 제품들을 GTA 6 세계관에 녹여낸 마케팅 콘텐츠인데요.\n\n실제 게임 속에서도 만나볼 수 있다면 재밌겠네요 ㅋㅋ \n\n📷 nongshimusa",
+      "comments_count": 10,
+      "like_count": 1479,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgjGE-YE-zB/",
+      "timestamp": "2026-12-05T01:25:01+0000",
+      "reposts_count": 8
+     },
+     {
+      "id": "18474913810139795",
+      "caption": "이 노래를 들어봐\n\n2020년 발매된 미국의 R&B 싱어송라이터 Q Marsden(qmarsden)의 ‘Garage Rooftop’.\n\nEP 《The Shave Experiment》에 수록된 곡으로, 몽환적인 사운드와 감미로운 보컬이 매력적인 곡입니다.\n\n🎧 Q Marsden - Garage Rooftop",
+      "comments_count": 1,
+      "like_count": 308,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DghugDnuLRt/",
+      "timestamp": "2026-12-04T12:40:04+0000",
+      "reposts_count": 11,
+      "view_count": 71528
+     },
+     {
+      "id": "17882620197562587",
+      "caption": "사랑이 뭔데?\n\n2020년 발매된 토리 레인즈의 ‘Who Needs Love’. 믹스테이프 《The New Toronto 3》에 수록된 곡으로, 사랑보다 돈과 성공을 택하겠다는 냉소적인 가사가 인상적인 곡입니다.\n\n🎧 Tory Lanez - Who Needs Love",
+      "comments_count": 1,
+      "like_count": 187,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dghd8-rOYaO/",
+      "timestamp": "2026-12-04T10:15:05+0000",
+      "reposts_count": 5,
+      "view_count": 49177
+     },
+     {
+      "id": "18113488118302647",
+      "caption": "돈 톨리버의 여섯 번째 정규 앨범 ‘NITROUS’가 오늘(4일) 발매됐습니다.\n\n지난 1월 ‘OCTANE’으로 커리어 첫 빌보드 200 1위를 기록한 돈 톨리버가 올해 두 번째 정규 앨범을 들고 돌아왔는데요.\n\n이번 앨범은 돈 톨리버가 직접 녹음부터 프로듀싱, 엔지니어링까지 주도한 프로젝트라는 점에서도 의미가 있습니다.\n\n올해 초부터 연말까지 제대로 달리는 돈 톨리버.\n\n다들 이번 앨범 어떻게 들으셨나요?",
+      "comments_count": 0,
+      "like_count": 1072,
+      "media_product_type": "FEED",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/Dgg7jY5ut5d/",
+      "timestamp": "2026-12-04T05:15:33+0000",
+      "reposts_count": 7
+     },
+     {
+      "id": "18138465022741941",
+      "caption": "2026년, 전 세계는 어떤 음악을 가장 많이 들었을까요? 🎧\n\n스포티파이가 ‘2026 랩드(Wrapped)’를 통해 올해 전 세계에서 가장 많이 스트리밍된 아티스트, 음원, 앨범 순위를 공개했습니다.\n\n글로벌 최다 스트리밍 아티스트는 배드 버니가 차지했으며, 드레이크와 테일러 스위프트, 위켄드, 방탄소년단이 뒤를 이었습니다.\n\n음원 부문에서는 Djo의 ‘End of Beginning’이 1위를 기록했습니다. 도미닉 파이크의 ‘Babydoll’과 솜버의 ‘back to friends’도 각각 2위와 3위에 올랐는데요.\n\n저스틴 비버의 ‘Beauty And A Beat’가 4위, 마이클 잭슨의 ‘Billie Jean’이 9위에 오른 것도 눈에 띕니다.\n\n특히 방탄소년단은 글로벌 아티스트 5위, 음원 5위, 앨범 2위를 기록하며 세 부문 모두 TOP 5에 진입한 전 세계 유일한 아티스트가 됐습니다.\n\n올해도 정말 다양한 음악과 함께했네요.\n\n여러분이 2026년 가장 많이 들은 아티스트와 노래는 무엇인가요?\n\n📷 spotifykr",
+      "comments_count": 12,
+      "like_count": 1208,
+      "media_product_type": "FEED",
+      "media_type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DggiY5jE2VS/",
+      "timestamp": "2026-12-04T01:35:30+0000",
+      "reposts_count": 18
+     },
+     {
+      "id": "17994456555114363",
+      "caption": "메트로 부민의 ‘Trance’ 뮤직비디오가 공개됐습니다.\n\n2022년 12월 발매된 정규 앨범 《HEROES & VILLAINS》의 수록곡으로, 트래비스 스캇과 영 떡이 참여한 곡인데요.\n\n음원 발매 이후 약 4년 만에 뮤직비디오가 공개됐습니다.\n\n🎧 Metro Boomin, Travis Scott, Young Thug - Trance",
+      "comments_count": 0,
+      "like_count": 601,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgfG1SwOL-w/",
+      "timestamp": "2026-12-03T12:25:01+0000",
+      "reposts_count": 16,
+      "view_count": 75335
+     },
+     {
+      "id": "17981518337932841",
+      "caption": "요즘 제대로 반응 오고 있는 러스의 ‘Come Back To Me’ 뮤직비디오가 공개됐습니다.\n\n지난 10월 2일 발매된 곡으로, 러스가 직접 작사, 작곡, 프로듀싱, 믹싱, 마스터링까지 맡았는데요.\n\n발매 한 달도 되기 전에 700만 스트리밍을 돌파했으며, 러스 본인도 최근 몇 년간 발표한 곡 중 가장 큰 반응을 얻은 곡이라고 언급했습니다.\n\n역시 이런 감성은 러스가 잘하네요.\n\n🎧 Russ - Come Back To Me",
+      "comments_count": 1,
+      "like_count": 384,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgfFqS8u4OH/",
+      "timestamp": "2026-12-03T12:05:05+0000",
+      "reposts_count": 15,
+      "view_count": 65782
+     },
+     {
+      "id": "18109173305637088",
+      "caption": "싱어송라이터 스텔라 레프티(Stella Lefty)가 부른 저스틴 비버의 ‘Baby’.\n\n목소리가 너무 매력적.\n\n🎧 Justin Bieber - Baby\n\nCovered by Stella Lefty",
+      "comments_count": 2,
+      "like_count": 362,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgewiHCOe2x/",
+      "timestamp": "2026-12-03T10:35:01+0000",
+      "reposts_count": 4,
+      "view_count": 79182
+     },
+     {
+      "id": "17952244224365431",
+      "caption": "#광고 어느 날, 지구의 모든 가격이\n블랙홀로 빨려 들어갔다. 🕳️\n\n가격은 빨아들이고, 혜택은 쏟아낸다.\n🖤 NS BLACKHOLE DAY 🖤\nUP TO 62% OFF 🚀\n\n· 린매스 프로틴 고구마 4kg — 59,800원\n· 아이솔레이트 소이프로틴 흑임자 4kg — 59,800원\n· 스탠다드 쿠키앤밀크 3kg — 49,800원\n· 블레이즈9 — 1+1 개당 9,900원\n\n👉 프로필 링크에서 확인\nnsprotein_official\n\n#이도황 #NS프로틴 #NS블랙홀데이 #블랙프라이데이",
+      "comments_count": 29,
+      "like_count": 117,
+      "media_product_type": "REELS",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgewbDTOy3I/",
+      "timestamp": "2026-12-03T09:01:01+0000",
+      "reposts_count": 1,
+      "view_count": 92193
+     }
+    ],
+    "paging": {
+     "cursors": {
+      "after": "QVFIVGdMeG53ZA0Y1ejBOZAEs1bWphRWpoTDRwSHJVY012aEo3WHhkc3ZAHU09ranRzckFsUXNQM0VSVVJZALUZAnek1WelpaM0JGcVZASSE8xRzZAuNG84UC1GUVh3"
+     }
+    }
+   }
   }
  }
 }
