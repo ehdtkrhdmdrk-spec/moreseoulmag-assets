@@ -10,5 +10,13 @@
  "poll": {
   "option_a": "30분이면 끝",
   "option_b": "6시간도 가능"
- }
+ },
+ "result": {
+  "media_id": "17884652652630965",
+  "audio_id": "2370628820359785",
+  "id": "17884652652630965",
+  "media_audio_type": "MUSIC",
+  "permalink": "https://www.instagram.com/reel/DgvuETxh7Fc/"
+ },
+ "published_at": "2026-12-10T08:07:09.755714+09:00"
 }
