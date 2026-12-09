@@ -20,6 +20,11 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           HASHTAGS: ${{ inputs.hashtags }}
+      - run: python3 tools/collect_insights.py
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
       - run: python3 tools/collect_youtube.py
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
