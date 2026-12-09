@@ -1,135 +1,40 @@
 {
- "query": "APT. ROSE Bruno Mars",
- "at": "2026-12-09T16:59:18.329123+09:00",
+ "query": "Mina Okabe Every Second",
+ "at": "2026-12-09T16:59:49.427697+09:00",
  "results": {
-  "music": [
-   {
-    "audio_id": "516577098186440",
-    "duration_in_ms": 19764,
-    "title": "Wow อุ้ยwowไปอีก (Wow, Wow, Wow) (Reels Sound - Before And After)",
-    "cover_artwork_thumbnail_uri": "https://static.xx.fbcdn.net/rsrc.php/yM/r/LXmIH1W7DBC.webp",
-    "display_artist": "POTG",
-    "audio_type": "music",
-    "download_url": "https://video-dfw6-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPljchqDvRDAG78kLPDQbmeaOr3ek8YRvCR6lF4lUGzrxI1Lx4jItpy-qG80h0VBPrJ_QVwyzAqTWPyPm7kFTaC.mp4?strext=1&_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-dfw6-1.xx.fbcdn.net&_nc_ohc=AniyveOdFucQ7kNvwE4bjaj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6OTcyMzUyMjExNzE4MDY4LCJhc3NldF9hZ2VfZGF5cyI6NjE0LCJ2aV91c2VjYXNlX2lkIjoxMDgyMiwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_730xOy6qA878WMrJRoL7dZSpvpuMG-tJUa-HMlhXDCZlk-IVqW6AZKmt4Pv2e8WGP_xxbmiX7XVZNhN2iVAzyLEo-n9sTZVm_Q&oh=00_AQV2PFNVdDwARSoX9a7eMu5FE3LII2sOJN6mDHO-wefi7g&oe=6B1EDB43&dl=1"
-   },
-   {
-    "audio_id": "2118719125216762",
-    "duration_in_ms": 161504,
-    "title": "Get Up Funk",
-    "cover_artwork_thumbnail_uri": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/304856203_3228283880716895_704447749641659814_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=rQLdezZc-5QQ7kNvwFhtdJk&_nc_oc=Adq8kmfD6lwTykSA1Q65NA47mid8Xg2-F3uNUxcpjh8H3kdTE0QTVn6dPrJhYlRkMU8&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&edm=AOP_XFkEAAAA&_nc_gid=PljJDE4cg1ni10q7UTojLQ&oh=00_AQVsD9BUu8vHd2y7KVfKulpTtrYp1hEmRZjxxOD2WY2_KQ&oe=6B1EED17",
-    "display_artist": "bbox",
-    "audio_type": "music",
-    "download_url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQNVYeu4U9slL4JzIIjgDf5NnQqIdD3OqmfG89RKXvSyA8COSLdjGKMSgq422CeErsi-WYxMUILD1_4AmcxtAHbF.mp4?strext=1&_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=8C0HCxywMDwQ7kNvwGDQl6F&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTMwNTAyNzgyNDEzNDA3NCwiYXNzZXRfYWdlX2RheXMiOjYxNCwidmlfdXNlY2FzZV9pZCI6MTA4MjIsImR1cmF0aW9uX3MiOjE2MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9b7H__T6yADrFiqH0emYW9Vbe804v6t85sXpUj8D1_yiN1ezxKUSsJVhhBs2Z4KkuE-Edi7B63JumoOlcupyMVjsGL6Szz84oNH&oh=00_AQWrye7CGGlH-q4WQRSdwRrEywakYb2oZgL-uU8s303V2w&oe=6B1ECB66&dl=1"
-   },
-   {
-    "audio_id": "492340268675021",
-    "duration_in_ms": 150534,
-    "title": "Show Me The Way",
-    "cover_artwork_thumbnail_uri": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/455904593_1035088328620027_3090306394998563505_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-H0dQkM5aR4Q7kNvwFUf-sg&_nc_oc=AdpBrhfKfl9NpzQcpCyJXgnkN_pCnHNh85aDIA20bM-m6tE6rxRxx9wdIZ77PL5-w3A&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&edm=AOP_XFkEAAAA&_nc_gid=PljJDE4cg1ni10q7UTojLQ&oh=00_AQX0PBq9mCIk1V41k-Q0sMleHaV_VJju_qgPEikYrCES2g&oe=6B1EF252",
-    "display_artist": "Kiri T",
-    "audio_type": "music",
-    "download_url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQPBzww6g6X26AxMBr_vz1s4ZiKDjP5XsdBqHWp-vdSmnhBcF9Vr3osRV2rzcSf57mmr0fWP_B2i1Ds2fU2ehzay.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=nmeFxsCJm10Q7kNvwHspXIr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6ODE3NDI5MzY2OTQ5ODYzLCJhc3NldF9hZ2VfZGF5cyI6MjAyMSwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjE1MCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1NuXIzflG5Bq6Z3wSVT2oWUJurXWhuRXOA0rn5J6XUAL3sQMt4FW5ARgTWj1OXcmWeWEUdirlditLbzOlYdZjb356Lzkz-jmyoQ&oh=00_AQUSEob2mGjpGQQi0DYU2LMC84K5qnpmLlCXdwhi1LTL3Q&oe=6B1EC93C&dl=1"
-   },
-   {
-    "audio_id": "1227314594401670",
-    "duration_in_ms": 133293,
-    "title": "Control",
-    "cover_artwork_thumbnail_uri": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/455904593_1035088328620027_3090306394998563505_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-H0dQkM5aR4Q7kNvwFUf-sg&_nc_oc=AdpBrhfKfl9NpzQcpCyJXgnkN_pCnHNh85aDIA20bM-m6tE6rxRxx9wdIZ77PL5-w3A&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&edm=AOP_XFkEAAAA&_nc_gid=PljJDE4cg1ni10q7UTojLQ&oh=00_AQX0PBq9mCIk1V41k-Q0sMleHaV_VJju_qgPEikYrCES2g&oe=6B1EF252",
-    "display_artist": "Kiri T",
-    "audio_type": "music",
-    "download_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQP9C6StNRHAXjPtvvm3QUrUfaFBHtE3pBryK9NiIQG0mjs4GcL6LuYD_cT9ZHdfW8TmPiizHvJbPvJH7kfl8Lst.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=mL7iiVzyhwsQ7kNvwEfFA5T&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6MzM5MDg4MDgwMTA1NjIzNCwiYXNzZXRfYWdlX2RheXMiOjE5MjYsInZpX3VzZWNhc2VfaWQiOjEwNTY4LCJkdXJhdGlvbl9zIjoxMzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxbYF3KZYHnW8U7myxx3q1EqdL16bnVeUylOpMnmBxB2nxtUyCMcru3PVK58OkT_b5UUZyjupTEE1Ov6SKfpTTUS-PjllmODM_t0&oh=00_AQXLCes5QjxXw9DKKAJc3nCYQQXPSeMwDJqGU-APE0z-dA&oe=6B1EEDA4&dl=1"
-   },
-   {
-    "audio_id": "2133090890113175",
-    "duration_in_ms": 189264,
-    "title": "Like That",
-    "cover_artwork_thumbnail_uri": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/455904593_1035088328620027_3090306394998563505_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=-H0dQkM5aR4Q7kNvwFUf-sg&_nc_oc=AdpBrhfKfl9NpzQcpCyJXgnkN_pCnHNh85aDIA20bM-m6tE6rxRxx9wdIZ77PL5-w3A&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&edm=AOP_XFkEAAAA&_nc_gid=PljJDE4cg1ni10q7UTojLQ&oh=00_AQX0PBq9mCIk1V41k-Q0sMleHaV_VJju_qgPEikYrCES2g&oe=6B1EF252",
-    "display_artist": "Kiri T",
-    "audio_type": "music",
-    "download_url": "https://video-dfw6-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPxZqey_IMfTsPqvUerXj2K2S3VehtCkOmR2kEJ8sK6InPqpDgvo-jN28O9dtlUB22NIJYmabTXWRU-sdxdIqlM.mp4?strext=1&_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-dfw6-1.xx.fbcdn.net&_nc_ohc=Gr1KaHrVJjoQ7kNvwF1cYwE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6NzUyOTU0MjcwMzUzNDU2LCJhc3NldF9hZ2VfZGF5cyI6MjgyMCwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjE4OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U47RL-xfIidOltmp7CZymtPmb8aGS9vLpbVyzFiDgk7THY5-5Szgqdt8tnIfjy1HsClhKl8kDRo0PmvuZ6LX00myu9f_tA-_1oOA&oh=00_AQVJvUVXvEADjGeIRlxC8qTr8JGXRSYkJRgBjFrGG4NZqw&oe=6B1EC804&dl=1"
-   },
-   {
-    "audio_id": "7983498785001568",
-    "duration_in_ms": 170620,
-    "title": "We Feelin' Up Remix (Neko Fuzz)",
-    "cover_artwork_thumbnail_uri": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-1/314933798_700214065054732_4440784473411178040_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=LBaOdetEC48Q7kNvwH3dV83&_nc_oc=AdrU-1Y_l0-49kuKQgLqO_T_pbhG6mCNgtJkE8Cndyb2b0EKU-pudappWoER6RCxHYY&_nc_zt=24&_nc_ht=scontent-dfw5-2.xx&edm=AOP_XFkEAAAA&_nc_gid=PljJDE4cg1ni10q7UTojLQ&oh=00_AQXfE0RN--LG4ZpaY7F4W7PR6jpFeReyUaMaOpvhYZSj7Q&oe=6B1EF751",
-    "display_artist": "Sleeping Lion",
-    "audio_type": "music",
-    "download_url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQMj8q80gezeVxWQqSlSCWhgt4M6cYzhFwKweTz6OTumfHeAQ_xF86jf58OPfMHDPrqG2_jOF3gedkRtpsHSQdAl.mp4?strext=1&_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=l_32TRnwnFcQ7kNvwEEfoEH&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6NDQ1OTgzNzg0OTYzNzg5LCJhc3NldF9hZ2VfZGF5cyI6OTE4LCJ2aV91c2VjYXNlX2lkIjoxMDU2OCwiZHVyYXRpb25fcyI6MTcwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_G648RbvBHoOOSPKvmd8k0qW7fwBUIO63L2Cy6PSqtiSLdlNKMaE5gUMDqjwJrCJGcqfEwy4vedkJCzX_dhkOU29-jqmZgYRM6P&oh=00_AQUhl5zDvqDoFnhnE-Ix1ugnNVQV3iQB1mBdlemORz1eWw&oe=6B1ED63E&dl=1"
-   }
-  ],
+  "music": [],
   "original_sound": [
    {
-    "audio_id": "365310693332692",
-    "duration_in_ms": 75790,
-    "title": "ROSÉ & Bruno Mars - APT",
+    "audio_id": "921489863065301",
+    "duration_in_ms": 29603,
+    "title": "Mina Okabe - Every second",
     "audio_type": "original_sound",
-    "download_url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQP1iGpcV7IIj15cVbPh8x4Ge3sSXSAP0sbsTG1miy1sl8UTI2LMJomUscMLOM1yPllccPQyKAxfY_RxmbJRgyu3.mp4?strext=1&_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=RIX4dRBg11QQ7kNvwE8aqRq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6NTkwODAwMTI2NzE1NzM0LCJhc3NldF9hZ2VfZGF5cyI6NzcwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=6d40ABTEqOMVhi4c4mUi-w&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5SGncR6C9QX3Q5Z0BUpu5OwaSmbLG-L2g60O_wuKyfGbwRqL8jkvY5JHyBcIYKX4PlRbVayu2C1N_hb0AzPvrC0hrEd0RgYaRg_r1jEEqEmQg-t9oOn2Y3D_oLTZ_vWc9s7&oh=00_AQVl4_9uYWCkfaddtWyI-cUcOWG_wRJF90ad8GoiM-4IOQ&oe=6B1EDD7D",
-    "ig_username": "zumbakarinahasyim"
+    "download_url": "https://video-sea5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQO3S_kgf6awAc1ztoftmLyAamipk4zYJV9FFknGS3yC0FN68tpWPtT9uKzotWM4a3CIHAG-g1CMJI-_p0DrrBbF.mp4?strext=1&_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-sea5-2.xx.fbcdn.net&_nc_ohc=sdWNcyCK5WcQ7kNvwEZ6YB5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6ODIxMzY1NTg2MTM5MzA2LCJhc3NldF9hZ2VfZGF5cyI6OTE2LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=-Q09b-haTVPztWwa18itEQ&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwE5jezfnnXTLTN7ZA2gsM2CbJsNF0ZIlUCCu_-xWDfp7RNLxhTmTvE_gQFR_oyEFSBmqu7spmUr2gP6L-ptx9_W7BEyyKXI7PAYqcy2FD58lcKF4-6tnvEEphYc-PlWCAWu&oh=00_AQVJJkvf5qU_x2wUqVw-yBO_ocnhsOBfOxgso08g_SsEtA&oe=6B1EF0DE",
+    "ig_username": "cosyquirk"
    },
    {
-    "audio_id": "466871383097407",
-    "duration_in_ms": 122438,
-    "title": "APT-Bruno Mars ft Rose",
+    "audio_id": "2188148994914000",
+    "duration_in_ms": 14441,
+    "title": "Mina Okabe - every second",
     "audio_type": "original_sound",
-    "download_url": "https://video-dfw6-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPNYAJB4yNazPq4WxucZ1dQ7C3aXzhb_llscw3UAoKc12xtsJ3tp9ABc2O-F2sVG_dtz0BhZ80i-0XkPVs0vxSz.mp4?strext=1&_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-dfw6-1.xx.fbcdn.net&_nc_ohc=sRtWVUCLYXoQ7kNvwERr08R&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MzIzNDczMTM2OTk5NjQ3NSwiYXNzZXRfYWdlX2RheXMiOjcyNCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=6d40ABTEqOMVhi4c4mUi-w&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3n-nIXmChJod6UAmcwq9EyzOxPqOD4FxKQzexR6d8g8A8m3PUOfQ1XxOt1yjXl-czasWo_3KEiNUPch0wMJGynpffvGG_pOmCKN8dhGNjSfcMqeheGYfCqga4rm2LmTVURH&oh=00_AQWwsTtdhHrRZL-a-8cTN-GbNAQz9rfLCLejj5EF1G4YnA&oe=6B1ED206",
-    "ig_username": "sanggar_seni_balong_baseli"
+    "download_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m86/AQOXpQWbuY1nUVDAXE4S9DKmoa_45WwO3nRZ6_s0qw5uDW46zbbOHgOdIi7vrmRymGiFzuo7tEELvWtQM7eq5OM.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=J5PXvyTQra0Q7kNvwF3T-JC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6ODAwMTQ0NzA1NTU3MTMwLCJhc3NldF9hZ2VfZGF5cyI6NzQ5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=-Q09b-haTVPztWwa18itEQ&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U74BzYJufJOT8LBKFwZdCsTWHPbgME62i2PD4Ml3D3tcLM9xiqRO0tCAlTl-un48X35BFi5FpNUbfKlXY1YsC60y-TC1Qz8fH-iKBStI1MaahjdyyQxQVBVZASDvLpssqXsU&oh=00_AQUGO7YOevN7Of_WelVcGMR4LBfiJaebHXs7BXl0jeaDtw&oe=6B1ACD47",
+    "ig_username": "beatapp.pro"
    },
    {
-    "audio_id": "519284157641626",
-    "duration_in_ms": 36221,
-    "title": "APT. - Rosé, Bruno Mars",
+    "audio_id": "4887122694717504",
+    "duration_in_ms": 7218,
+    "title": "Mina Okabe - Every Second",
     "audio_type": "original_sound",
-    "download_url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m69/AQPTSA3pLom4VPLZSgTLnU8YHPjllI-sWgwTB6pM2Lp3mI0gaU9ePF77A6tT6cb1CfcB6PZsI85A6TceiqYLz_OS.mp4?strext=1&_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=zgfTjw_dWmUQ7kNvwEme_mm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MzgzMzI0MDg0MzU4MzEwNCwiYXNzZXRfYWdlX2RheXMiOjc3NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=6d40ABTEqOMVhi4c4mUi-w&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwgAWE0b-HHtp32dcB8m94pv42_jTsSvm53nxAoRBkkuf6K8_oD_llGmYjK0tvwjIQfvHynAMjujsRvQuizHBvWPjwPYkr9vVcb4CgeoZehq4lLvRpsMxLsT0z2FUhXgdM72&oh=00_AQXGIzLOcDbJ-T5FsnmewAYcdq5oncoGLF2MPaPSQE8hKg&oe=6B1EE837",
-    "ig_username": "carissacecee"
+    "download_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPUgOYU38yrK0AnwaMWGR-SJg9Auv8jr5TX23x-6U9bMzBMCx_WyLR2eGoBpzJA4nSo3yx5WabsZMsD_WLXYHTm.mp4?strext=1&_nc_cat=104&_nc_sid=b66105&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=CKlPO71AkMIQ7kNvwHwet_r&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5kYXNoX2Jhc2VsaW5lX2F1ZGlvX3YxIiwieHB2X2Fzc2V0X2lkIjoxMTcyMjMxNDUwMTkwNDQyLCJhc3NldF9hZ2VfZGF5cyI6MTcyMCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=70400757c7ed2619&_nc_vs=HBkcFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HS2pSZ3hCSVlEeUdab0FHQUJtRVotQ1Z4aUFTYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm1In38uyIlQQVAigCQzMsF0Ab8an752yLGBZkYXNoX2Jhc2VsaW5lX2F1ZGlvX3YxEQB1AGXmnQEA&_nc_gid=-Q09b-haTVPztWwa18itEQ&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5JDmrw5WAomATaO57SXDDUZo9PDglUiwnvH9SKXSyD5FiEJ3o67KjCMnGLVCG2do8NiYo2H-iIwPlzE2sEv0R4vlLjstDmq7bVBWLSqPoA18rnWqsVAthAJnaThfwz2fW6y&oh=00_AQVCJuyulIw-yMY-dBHV1nVHQth1dIrgZUpMzbjvgD7ALg&oe=6B1EC90E",
+    "ig_username": "beautifuldestinations"
    },
    {
-    "audio_id": "554275194275050",
-    "duration_in_ms": 15333,
-    "title": "ROSÉ & Bruno Mars-APT",
+    "audio_id": "25406030069035297",
+    "duration_in_ms": 52000,
+    "title": "Mina Okabe - Every Second",
     "audio_type": "original_sound",
-    "download_url": "https://video-dfw5-2.xx.fbcdn.net/o1/v/t2/f2/m86/AQPRbWlVbVX8uXm3lJyzkaXbWtYCd3A4J9_TZ2aoRulYjJA0FjAEMQpQmI3o5jtl-YEW94ZZ5yoSAu76TD6DvUiw.mp4?_nc_cat=105&_nc_sid=ef5aa3&_nc_ht=video-dfw5-2.xx.fbcdn.net&_nc_ohc=xvMJW9nyf0wQ7kNvwH27uOW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MzQ0MTgyNTUyOTQ1ODI1OSwiYXNzZXRfYWdlX2RheXMiOjcxMSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=6d40ABTEqOMVhi4c4mUi-w&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyxZ70YIV9MuDtNND307xr7qfNTNjZyJFc6HMitngPmQ3_7j2uFXgKklhWm2HGYQCdPAcwmHOKIjWKok3HVx_R-xHGdWRW3-Q_ULpYHPJ-Z5T_LWCo8P32BaZRoyl3_SHbIC&oh=00_AQW-y_ynES4ggiHwexVQpSZVpguLCahPVlr_1ADE8kgOmg&oe=6B1AEEC5",
-    "ig_username": "delicious.found"
-   },
-   {
-    "audio_id": "595173180015031",
-    "duration_in_ms": 52847,
-    "title": "APT-Rosé, Bruno Mars,Kerbez folk cover",
-    "audio_type": "original_sound",
-    "download_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m86/AQP0ccYsJW3MnN9COygOb-IQOLSBBVD0ikCLGc3tr2YgIkb2Du_f2E2JMmviaW2m8rhiAG-tMqyHa6xQp0-vrO4.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=eTn2aOVHNXUQ7kNvwHnlAEf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTc5NTY0MTU2Nzg2OTc4OSwiYXNzZXRfYWdlX2RheXMiOjY3NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjUyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=6d40ABTEqOMVhi4c4mUi-w&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4gnZw1lcCx_flc9Z13ZOjXoCarqWA1ccIFWHjV0mmJShlKnxcL_TPWbngRowqBRJC_m6psi7_2CK5tO4Qcxk0p2_FlXnDT6Zkd9LJg6K4qBLkliY1KBSucuU0NTCg1apZnl&oh=00_AQU8ox499efY6wvnOlw2gmQPcpXSdB1Bp4nTSLjWeuAxVg&oe=6B1AFA33",
-    "ig_username": "kerbez.folk"
-   },
-   {
-    "audio_id": "596567029492472",
-    "duration_in_ms": 30465,
-    "title": "APT. (ALIEN CUT REMIX) - Rosè & Bruno Mars",
-    "audio_type": "original_sound",
-    "download_url": "https://video-dfw5-3.xx.fbcdn.net/o1/v/t2/f2/m86/AQO2ZiZbH2Dl0w9MNFKe7l08UNQ6LFUDiqE-Q0svg5q5jO1LJZ0FgrDtEC7HyPBGR2533HuUINQ7RQwPNSOqOTbR.mp4?_nc_cat=111&_nc_sid=ef5aa3&_nc_ht=video-dfw5-3.xx.fbcdn.net&_nc_ohc=sF70lr0fITIQ7kNvwGfqsbw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6OTM5ODM4MDY3NjE3NTYzLCJhc3NldF9hZ2VfZGF5cyI6NzIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=6d40ABTEqOMVhi4c4mUi-w&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5x_DOvsFpoypVz9rS2kEG7wWHPTiyBPWID8iZqqJbDi0jolyQiflryTmM8nRcdsqsUkiI-GRLT2uedhziCvS2psdKAs8iAna8j-3tbBeuUCT3ywFwZefftYYrgX9yQdx3td&oh=00_AQUcvGd4o10nC9dcr7GewCjEocqQnbGQuoxhRRZNSF3_7w&oe=6B1AE16B",
-    "ig_username": "alien_cut"
-   },
-   {
-    "audio_id": "633918092305430",
-    "duration_in_ms": 32205,
-    "title": "Rose & Bruno Mars - APT (Showmusik Mashup Sped Up)",
-    "audio_type": "original_sound",
-    "download_url": "https://video-dfw5-1.xx.fbcdn.net/o1/v/t2/f2/m86/AQOqAs5GvBC5MoHjR_fKWwgJJsHVYH1Yr9lex8EgcU93YHuFv9cuSHayxV0yYrFJPn5lPcgkfGl6Ry-cuXkj9YuJ.mp4?_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-dfw5-1.xx.fbcdn.net&_nc_ohc=XwJ6pzTHUEcQ7kNvwFbu3zm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTcxMjQ4MDM5NTk5NjMwMSwiYXNzZXRfYWdlX2RheXMiOjY5OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=6d40ABTEqOMVhi4c4mUi-w&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-NkczJFVIISVAhuy57UE4wVkiL25RALvsNbCCoL589-iDxJPUca5nLxUJ1yzk2OoYD6vNJ4d7mBoBz_BlrlSeSzpU9rXNfl67Mouo4P86h7PLUYzMzJBYbsCoUopDevqlR9&oh=00_AQXQkTLyNdsdN55IgjDorjbm3N886AbOBHbeUjAA2dq4Yw&oe=6B1AF150",
-    "ig_username": "showmusik"
-   },
-   {
-    "audio_id": "768831619328055",
-    "duration_in_ms": 20418,
-    "title": "Rosé & Bruno Mars, APT",
-    "audio_type": "original_sound",
-    "download_url": "https://video-dfw6-2.xx.fbcdn.net/o1/v/t2/f2/m86/AQO-_Zt-hu_ILIj4TZw2c3-fwtnEd6BZt7rtuAq2QWKQkfuWcxox4BRb7cLWRbaEbA49_TZdTJuECGxWPtB8QiE.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-dfw6-2.xx.fbcdn.net&_nc_ohc=mztKwHa8EuIQ7kNvwGOzsAM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6Nzc5MTgyMzkxNTMyNTA5LCJhc3NldF9hZ2VfZGF5cyI6NDM1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=6d40ABTEqOMVhi4c4mUi-w&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uxj6Xg76HgTGxPHPHWLBfK0WTC7L3YkKBPULwc__jtPJNFUiAQgNtATQnc6TkEPk5o8Dr56dKrYb441KWfZXkfTJMIaM9ukdhHLniqMbgowVUIrRz0_O9iLVPDz_Fb59UDCv&oh=00_AQViNoKnBKOHQ_my-IBJOv4PlcDWEZ4S60sCW7DcXSSLsg&oe=6B1AE7BF",
-    "ig_username": "s.trickkiste"
-   },
-   {
-    "audio_id": "771322371924891",
-    "duration_in_ms": 37233,
-    "title": "APT - ROSÉ & Bruno Mars",
-    "audio_type": "original_sound",
-    "download_url": "https://video-dfw6-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQM2gWbGdKAt7tMEqMC1y8x98Dl-Ovsy1y8eWtljYcjYHByb1Plw987Gzdvlpfhg4OZ0fOxzwGLIzhCQuZ8_E3Z1.mp4?strext=1&_nc_cat=103&_nc_sid=ef5aa3&_nc_ht=video-dfw6-1.xx.fbcdn.net&_nc_ohc=0UVq5vj0sYAQ7kNvwHYO6oi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MjQ5MTI4MTgwODgzMjEzNzAsImFzc2V0X2FnZV9kYXlzIjo1MTAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=6d40ABTEqOMVhi4c4mUi-w&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9DjCGHPIPz17GXPmr0Sl4QVwNY0VKc0FlS0BNWCWuV6RYj0XlYDJZE_0obZsouf5J2ND9NlDi2PhlR0tTKV2z238G4nUKweV9uHNCColxkcVbRhYTTEIANB0jXv-BWk1o5A&oh=00_AQXmY07royQ3VhRW7MlpDE0RTgDO-711of_BbisYTvE6dg&oe=6B1EF427",
-    "ig_username": "salonbetaniavaradero"
+    "download_url": "https://video-sea5-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQNfKcJjgSacfy5PK-yIvjrW8PqCO83AzZlTM9UvXp23Vtkv4cIBdsoM3JfZNcBxfN8Cc8Rq7zfEkinaaXKYQl1p.mp4?strext=1&_nc_cat=108&_nc_sid=ef5aa3&_nc_ht=video-sea5-1.xx.fbcdn.net&_nc_ohc=VBO61rZ4wAAQ7kNvwGCTBxK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MjQwODM4MjI0NjI0ODM4MCwiYXNzZXRfYWdlX2RheXMiOjM2NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjUyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=-Q09b-haTVPztWwa18itEQ&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3yu8UYUnzdvOYQ2RcR8DNdnK0ikdL_CHhpmYmlkmITmqlYNm4jItOmf4wgm1LXsRYAVW6VmwNk41rRL2pZ_RatpBBZjf6i-zgCSpjwz_xHI922imPVniioa93vYlanMHfHr&oh=00_AQWiWzPbXm3p6uhYcXLd9khERS2ATIXsEcF7iCiuFFLtbA&oe=6B1EE966",
+    "ig_username": "bowie_1008"
    }
   ]
  }
