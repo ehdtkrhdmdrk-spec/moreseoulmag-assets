@@ -1,4 +1,4 @@
 [
- {"slug": "test-oliveyoung", "queries": ["Olive Young", "Olive Young Myeongdong"], "count": 3},
- {"slug": "test-daiso", "queries": ["Daiso Korea", "Daiso Myeongdong"], "count": 2}
+ {"slug": "test2-oliveyoung", "queries": ["Olive Young", "Olive Young Myeongdong"], "count": 3},
+ {"slug": "test2-daiso", "queries": ["Daiso Korea", "Daiso Myeongdong"], "count": 2}
 ]
