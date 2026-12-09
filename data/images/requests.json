@@ -1,4 +1,4 @@
 [
- {"slug": "test-oliveyoung-store", "queries": ["Olive Young store Myeongdong", "Olive Young Seoul"], "count": 3},
- {"slug": "test-seongsu", "queries": ["Seongsu-dong Seoul street", "Seongsu Seoul cafe"], "count": 3}
+ {"slug": "test-oliveyoung", "queries": ["Olive Young", "Olive Young Myeongdong"], "count": 3},
+ {"slug": "test-daiso", "queries": ["Daiso Korea", "Daiso Myeongdong"], "count": 2}
 ]

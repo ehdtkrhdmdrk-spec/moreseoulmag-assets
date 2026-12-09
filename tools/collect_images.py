@@ -14,7 +14,16 @@ import json, os, re, sys, urllib.parse, urllib.request
 
 UA = {"User-Agent": "moreseoulmag-image-bot/1.0 (github.com/ehdtkrhdmdrk-spec/moreseoulmag-assets)"}
 OUT = "photos/auto"
-PEOPLE = re.compile(r"\b(person|people|portrait|face|woman|man|girl|boy|selfie|singer|actor|actress|idol|model|crowd)\b", re.I)
+PEOPLE = re.compile(r"(person|people|portrait|face|woman|women|\bman\b|\bmen\b|girl|boy|selfie|singer|actor|actress|idol|model|crowd|"
+                    r"photocall|photo call|red ?carpet|fansign|fan meeting|concert|showcase|kpop|k-pop|member|celebrity|award|premiere|interview)", re.I)
+STOP = {"seoul", "korea", "korean", "the", "and", "store", "shop"}
+
+
+def relevant(q, text):
+    """Every meaningful query word (except generic place words) must appear in title/tags."""
+    words = [w for w in re.findall(r"[a-z0-9]+", q.lower()) if len(w) > 2 and w not in STOP]
+    t = text.lower().replace(" ", "")
+    return all(w in t for w in words)
 OK_LICENSE = {"cc0", "pdm", "by", "by-sa"}
 
 
@@ -29,7 +38,8 @@ def openverse(q, n):
     out = []
     for r in get_json(url).get("results", []):
         tags = " ".join(t.get("name", "") for t in (r.get("tags") or []))
-        if PEOPLE.search(tags + " " + (r.get("title") or "")):
+        text = tags + " " + (r.get("title") or "")
+        if PEOPLE.search(text) or not relevant(q, text):
             continue
         if (r.get("width") or 0) < 900:
             continue
@@ -52,7 +62,7 @@ def commons(q, n):
         if not any(k in lic for k in ("cc0", "public domain", "cc by")) or "nc" in lic or "nd" in lic:
             continue
         cats = (md.get("Categories", {}).get("value") or "") + " " + p.get("title", "")
-        if PEOPLE.search(cats) or (ii.get("width") or 0) < 900:
+        if PEOPLE.search(cats) or not relevant(q, cats) or (ii.get("width") or 0) < 900:
             continue
         author = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value") or "").strip()
         out.append({"url": ii.get("thumburl") or ii.get("url"), "title": p.get("title"), "author": author,
