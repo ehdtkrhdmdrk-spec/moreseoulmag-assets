@@ -1,0 +1,84 @@
+{
+ "reel": {
+  "kicker": "도쿄돔 12/13~15 · 해외 반응은 끝에",
+  "hook": [
+   "빅뱅 몰랐던 4명이",
+   "나고야 다녀오더니"
+  ],
+  "hook_en": "4 friends who barely knew BIGBANG went to Nagoya",
+  "hook_photo": "bb-trio--yg-v.jpg",
+  "hook_credit": "BIGBANG 공식 유튜브 · YG엔터테인먼트",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "title": "오사카 돔 3일, 15만 명",
+    "sub": "11/27~29 교세라돔",
+    "en": "150,000 fans over 3 nights at Kyocera Dome Osaka",
+    "photo": "bb-down--yg-v.jpg",
+    "credit": "BIGBANG 공식 유튜브 · YG엔터테인먼트",
+    "focus_y": 0.5
+   },
+   {
+    "title": "일본 4대 돔, 10일",
+    "sub": "오사카·나고야·도쿄·후쿠오카",
+    "en": "Japan's 4 big domes in 10 days",
+    "photo": "bb-title--yg-v.jpg",
+    "credit": "BIGBANG 공식 유튜브 · YG엔터테인먼트",
+    "focus_y": 0.5
+   },
+   {
+    "title": "신곡 1,198만 뷰",
+    "sub": "GiiiRIP 음원 영상 · 11/20 발매",
+    "en": "'GiiiRIP' hit 11.98M views since Nov 20",
+    "photo": "bb-trio--yg-v.jpg",
+    "credit": "BIGBANG 공식 유튜브 · YG엔터테인먼트",
+    "focus_y": 0.5
+   },
+   {
+    "title": "일본 '인생 바뀐 충격'",
+    "sub": "도쿄돔도 직접 예매 · X ♥501",
+    "en": "Japan: 4 newcomers were blown away, then booked Tokyo Dome",
+    "photo": "bb-down--yg-v.jpg",
+    "credit": "BIGBANG 공식 유튜브 · YG엔터테인먼트",
+    "focus_y": 0.5,
+    "no": "해외 반응"
+   },
+   {
+    "title": "영어권 '해외 VIP 출석'",
+    "sub": "음원 영상 댓글 공감 7,154",
+    "en": "EN: 'How many international VIPs are here?' (7.1K likes)",
+    "photo": "bb-title--yg-v.jpg",
+    "credit": "BIGBANG 공식 유튜브 · YG엔터테인먼트",
+    "focus_y": 0.5,
+    "no": "해외 반응"
+   },
+   {
+    "title": "대만 '들을수록 좋다'",
+    "sub": "PTT 신곡 글 추천 15",
+    "en": "Taiwan PTT: 'sounds better the more you listen'",
+    "photo": "bb-trio--yg-v.jpg",
+    "credit": "BIGBANG 공식 유튜브 · YG엔터테인먼트",
+    "focus_y": 0.5,
+    "no": "해외 반응"
+   },
+   {
+    "title": "한국은 방송 심의 이슈",
+    "sub": "KBS 부적격 → 재심 통과",
+    "en": "Korea: KBS ruled it unfit, then re-passed",
+    "photo": "bb-down--yg-v.jpg",
+    "credit": "BIGBANG 공식 유튜브 · YG엔터테인먼트",
+    "focus_y": 0.5,
+    "no": "해외 반응"
+   }
+  ],
+  "outro": [
+   "도쿄돔 가면 먼저 들을 곡은?",
+   "같이 갈 친구한테 보내기",
+   "팔로우하면 매일 K이슈 해외 반응"
+  ],
+  "outro_en": "First song you want at Tokyo Dome? Send to your BIGBANG friend",
+  "outro_photo": "bb-title--yg-v.jpg",
+  "outro_focus_y": 0.5,
+  "outro_credit": "BIGBANG 공식 유튜브 · YG엔터테인먼트"
+ }
+}

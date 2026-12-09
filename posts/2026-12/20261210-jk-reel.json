@@ -1,0 +1,84 @@
+{
+ "reel": {
+  "kicker": "코드쿤스트가 밝힌 정국 · 해외 반응은 끝에",
+  "hook": [
+   "녹음 6시간 가까이",
+   "정국은 안 앉았다"
+  ],
+  "hook_en": "Jung Kook stood for almost 6 hours of recording",
+  "hook_photo": "jk-paper--duover-v.jpg",
+  "hook_credit": "CODE KUNST 공식 유튜브(duover)",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "title": "6시간 가까이 서서 녹음",
+    "sub": "코드쿤스트 12/3 라이브 방송",
+    "en": "Code Kunst: he recorded standing, almost 6 hours",
+    "photo": "jk-profile--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5
+   },
+   {
+    "title": "쉰 건 딱 한 번",
+    "sub": "코쿤에게 먼저 쉬자고 한 정국",
+    "en": "One break only: Jung Kook asked Code Kunst if he needed rest",
+    "photo": "jk-codekunst--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5
+   },
+   {
+    "title": "공개 6일, 938만 뷰",
+    "sub": "음원 영상 좋아요 44만",
+    "en": "9.38M views in 6 days",
+    "photo": "jk-booth--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 '노력파 정국'",
+    "sub": "녹음 영상 댓글 공감 6,717",
+    "en": "EN fans: 'so hard working, that's why he's perfect'",
+    "photo": "jk-paper--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 오리콘 5위 진입",
+    "sub": "주간 디지털 싱글 · X 게시글 ♥599",
+    "en": "Japan: Oricon weekly digital #5 (X post)",
+    "photo": "jk-profile--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "멕시코·브라질도 보도",
+    "sub": "El Sol de México · Recreio",
+    "en": "Mexico & Brazil media cover the Spotify record",
+    "photo": "jk-art--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "해외는 '노력'에 감탄",
+    "sub": "국내는 '비하인드' 공감 3,958",
+    "en": "Korea cheers the behind-the-scenes; abroad it's the effort (6,717)",
+    "photo": "jk-codekunst--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "6시간 서서 녹음, 나라면?",
+   "아미 친구한테 보내기",
+   "팔로우하면 매일 K이슈 해외 반응"
+  ],
+  "outro_en": "Could you stand for 6 hours? Send it to your ARMY friend",
+  "outro_photo": "jk-profile--duover-v.jpg",
+  "outro_focus_y": 0.5,
+  "outro_credit": "CODE KUNST 공식 유튜브(duover)"
+ }
+}
