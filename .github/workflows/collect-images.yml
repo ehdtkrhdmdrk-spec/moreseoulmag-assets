@@ -1,0 +1,19 @@
+name: collect-images
+on:
+  workflow_dispatch:
+  push:
+    paths: ["data/images/requests.json"]
+permissions:
+  contents: write
+concurrency: collect-images
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/collect_images.py
+      - run: |
+          git config user.name moreseoulmag-bot
+          git config user.email noreply@moreseoul.local
+          git add photos/auto || true
+          git diff --cached --quiet || (git commit -m "auto images $(date -u +%F-%H%M)" && git pull --rebase && git push)
