@@ -31,14 +31,21 @@ def call(method, path, params):
         raise RuntimeError(f"{method} {path}: {e.code} {e.read().decode()[:500]}")
 
 
+ALLOWED_USERNAME = "moreseoulmag"  # rule: post ONLY to this account, never to any other linked Instagram account
+
+
 def user_id(token):
-    if os.environ.get("IG_USER_ID"):
-        return os.environ["IG_USER_ID"]
+    uid = os.environ.get("IG_USER_ID")
+    if uid:
+        name = call("GET", uid, {"fields": "username", "access_token": token}).get("username")
+        if name != ALLOWED_USERNAME:
+            raise SystemExit(f"IG_USER_ID is @{name}, not @{ALLOWED_USERNAME}: refusing to post")
+        return uid
     for page in call("GET", "me/accounts", {"fields": "instagram_business_account{id,username}", "access_token": token}).get("data", []):
         ig = page.get("instagram_business_account") or {}
-        if ig.get("id"):
+        if ig.get("id") and ig.get("username") == ALLOWED_USERNAME:
             return ig["id"]
-    raise SystemExit("Instagram account not found for this token")
+    raise SystemExit(f"Instagram account @{ALLOWED_USERNAME} not found for this token: refusing to post to another account")
 
 
 def search(token, uid, query=None):
