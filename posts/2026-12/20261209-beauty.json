@@ -264,5 +264,141 @@
    "photo": "oy-2026-bestof--oy.jpg",
    "photo_credit": "올리브영"
   }
+ },
+ "reel": {
+  "kicker": "일본 여행객 쇼핑 코스 · 해외 반응은 끝에",
+  "hook": [
+   "나만 몰랐던",
+   "일본 여행객 쇼핑 코스"
+  ],
+  "hook_en": "A Japanese solo traveler's Korea shopping route",
+  "hook_photo": "oy-2026-global--oy.jpg",
+  "hook_credit": "올리브영",
+  "hook_focus_y": 0.4,
+  "items": [
+   {
+    "title": "1코스 다이소",
+    "sub": "일본 X 인기글(♥299)의 첫 stop",
+    "en": "Stop 1: Daiso",
+    "photo": "oy-2026-bestof--oy.jpg",
+    "credit": "올리브영",
+    "focus_y": 0.7
+   },
+   {
+    "title": "2코스 올리브영",
+    "sub": "올영은 두 번째, 어워즈 팝업 25곳 12/30까지",
+    "en": "Stop 2: Olive Young",
+    "photo": "oy-2026-global--oy.jpg",
+    "credit": "올리브영",
+    "focus_y": 0.55
+   },
+   {
+    "title": "3·4코스 롯데마트",
+    "sub": "\"버터 김 중독성 미쳤다\"",
+    "en": "Stops 3-4: Lotte Mart (butter seaweed)",
+    "photo": "oy-2026-bestof--oy.jpg",
+    "credit": "올리브영",
+    "focus_y": 0.5
+   },
+   {
+    "title": "5·6코스 면세·약국·팝업",
+    "sub": "온라인 면세점 → 다이소·약국·성수 팝업",
+    "en": "Stops 5-6: duty free, pharmacy, pop-up",
+    "photo": "oy-2026-global--oy.jpg",
+    "credit": "올리브영",
+    "focus_y": 0.3
+   },
+   {
+    "title": "일본 '캐리어 딱 20kg'",
+    "sub": "약국은 강남 말고 종로 \"싸서\" (X 게시글)",
+    "en": "Japan: exactly 20kg of hauls, Jongno is cheaper",
+    "photo": "oy-2026-bestof--oy.jpg",
+    "credit": "올리브영",
+    "focus_y": 0.4,
+    "no": "해외 반응"
+   },
+   {
+    "title": "대만 '1위인데 비추' 3.2만 뷰",
+    "sub": "\"유행 따라 사지 마\" 솔직 혹평",
+    "en": "Taiwan: 'No.1 but I wouldn't buy it' (32K views)",
+    "photo": "oy-2026-global--oy.jpg",
+    "credit": "올리브영",
+    "focus_y": 0.5,
+    "no": "해외 반응"
+   },
+   {
+    "board": {
+     "topic": "2026 올리브영 어워즈",
+     "title": "나라별 반응 한눈에",
+     "labels": [
+      "사고싶다·만족",
+      "정보·중립",
+      "별로·의심"
+     ],
+     "rows": [
+      {
+       "cc": "KR",
+       "name": "한국 (비교)",
+       "heat": 5,
+       "pos": 8,
+       "neu": 2,
+       "neg": 11,
+       "basis": "댓글 21",
+       "line": "\"세일 전에 가격 올린다\" 의심 1,456 · 1위템 \"별로\" 팩폭 영상 52만 뷰"
+      },
+      {
+       "cc": "JP",
+       "name": "일본",
+       "heat": 4,
+       "pos": 9,
+       "neu": 3,
+       "neg": 0,
+       "basis": "댓글·X 12",
+       "line": "'올영 구매품' 인증 줄줄이, 글로벌몰 첫 주문 후기까지"
+      },
+      {
+       "cc": "TW·HK",
+       "name": "대만·홍콩",
+       "heat": 4,
+       "pos": 3,
+       "neu": 3,
+       "neg": 2,
+       "basis": "댓글 8",
+       "line": "'1위인데 비추' 영상까지, 토리든·헤어팩에 솔직 혹평"
+      },
+      {
+       "cc": "EN",
+       "name": "영어권",
+       "heat": 3,
+       "pos": 5,
+       "neu": 2,
+       "neg": 2,
+       "basis": "댓글 9",
+       "line": "\"한국 여행 최고 득템은 토리든 립밤\" vs \"유럽·미국은 구하기 어려워\""
+      },
+      {
+       "cc": "VI",
+       "name": "베트남",
+       "heat": 2,
+       "basis": "보도",
+       "line": "aFamily '올리브영 2026 핫템 10' 기사",
+       "nobar": "댓글 데이터 부족 · 베트남어 보도"
+      }
+     ],
+     "verdict": "한국은 '세일·1위 의심', 해외는 '여행 쇼핑 리스트'. 대만은 1위도 솔직하게 비추하는 분위기예요",
+     "note": "12/9 수집. 감도: 주제와 관련된 유튜브·X 인기 댓글만 직접 읽고 분류. 표본이 적은 나라는 참고용"
+    },
+    "beats": 8
+   }
+  ],
+  "outro": [
+   "일본 친구 오면 이 코스로",
+   "한국 올 친구한테 보내기",
+   "팔로우하면 매일 K이슈 해외 반응"
+  ],
+  "outro_en": "Send this to a friend visiting Korea",
+  "outro_photo": "oy-2026-bestof--oy.jpg",
+  "outro_focus_y": 0.5,
+  "outro_credit": "올리브영"
  }
 }
