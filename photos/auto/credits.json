@@ -1,0 +1,56 @@
+{
+ "test-oliveyoung-store-1--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/07072026_ILLIT_MINJU_Kerastase_PhotoCall_10.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "title": "07072026 ILLIT MINJU Kerastase PhotoCall 10",
+  "author": "K-POPIT 케이팝잇",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=202510352",
+  "source": "openverse",
+  "query": "Olive Young Seoul"
+ },
+ "test-oliveyoung-store-2--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Michael_Kilvane_%26_Oliver_Wright_2012.jpg",
+  "title": "Michael Kilvane & Oliver Wright 2012",
+  "author": "Eva Rinaldi",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=24792083",
+  "source": "openverse",
+  "query": "Olive Young Seoul"
+ },
+ "test-oliveyoung-store-3--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/07072026_ILLIT_MINJU_Kerastase_PhotoCall_8.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "title": "07072026 ILLIT MINJU Kerastase PhotoCall 8",
+  "author": "K-POPIT 케이팝잇",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=202510348",
+  "source": "openverse",
+  "query": "Olive Young Seoul"
+ },
+ "test-seongsu-1--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Camera_shop_seongsu_seoul.jpg/1920px-Camera_shop_seongsu_seoul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Camera shop seongsu seoul.jpg",
+  "author": "Sgroey",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camera_shop_seongsu_seoul.jpg",
+  "source": "commons",
+  "query": "Seongsu-dong Seoul street"
+ },
+ "test-seongsu-2--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Camera_shop_seongsu_seoul_2.jpg/1920px-Camera_shop_seongsu_seoul_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Camera shop seongsu seoul 2.jpg",
+  "author": "Sgroey",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camera_shop_seongsu_seoul_2.jpg",
+  "source": "commons",
+  "query": "Seongsu-dong Seoul street"
+ },
+ "test-seongsu-3--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Camera_shop_seongsu_seoul_3.jpg/1920px-Camera_shop_seongsu_seoul_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Camera shop seongsu seoul 3.jpg",
+  "author": "Sgroey",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camera_shop_seongsu_seoul_3.jpg",
+  "source": "commons",
+  "query": "Seongsu-dong Seoul street"
+ }
+}
