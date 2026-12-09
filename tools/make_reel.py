@@ -61,7 +61,7 @@ _shade = {}
 def shade(frame, strength=1.0):
     if strength not in _shade:
         y = np.arange(H)
-        a = np.clip(np.maximum(0, 1 - y / 480) * 0.6 + np.minimum(1, np.maximum(0, (y - 760) / 520)) * 0.88, 0, 1) * strength
+        a = np.clip(np.maximum(0, 1 - y / 480) * 0.6 + np.minimum(1, np.maximum(0, (y - 560) / 420)) * 0.92, 0, 1) * strength
         _shade[strength] = Image.fromarray(np.repeat((np.clip(a, 0, 1) * 255).astype(np.uint8)[:, None], W, 1), "L")
     return Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), frame, _shade[strength])
 
@@ -81,6 +81,26 @@ def fit(d, text, weight, size, max_w):
     while size > 40 and d.textlength(text, font=font(weight, size)) > max_w:
         size -= 4
     return size
+
+
+def wrap_lines(lines):
+    """Readability (운영자 12/9): never shrink a line below 85% of its size; wrap it onto more lines instead."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    out, max_w = [], SAFE_R - SAFE_L
+    for txt, sz, wt in lines:
+        floor = int(sz * 0.85)
+        if d.textlength(txt, font=font(wt, floor)) <= max_w:
+            out.append((txt, sz, wt)); continue
+        cur = ""
+        for w in txt.split(" "):
+            cand = (cur + " " + w).strip()
+            if cur and d.textlength(cand, font=font(wt, floor)) > max_w:
+                out.append((cur, floor, wt)); cur = w
+            else:
+                cur = cand
+        if cur:
+            out.append((cur, floor, wt))
+    return out
 
 
 def text_layer(lines, t, y0, kicker=None, number=None):
@@ -162,7 +182,10 @@ def build(spec_path, out, music=True):
                    credit=r.get("hook_credit"), lines=r["hook"], kicker=r.get("kicker"), en=r.get("hook_en"))]
     i = 0
     for it in r["items"]:
-        if it.get("board"):  # 나라별 반응 보드: 읽을 시간을 주려고 길게(기본 8박 = 4초)
+        if it.get("board") and not r.get("allow_board"):  # 보드는 릴스에서 안 읽힘(운영자 12/9) → 카드 전용
+            print("skip board scene: boards are for cards only (PLAYBOOK §20)", file=sys.stderr)
+            continue
+        if it.get("board"):
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             import make_board
             bp = os.path.join(tempfile.mkdtemp(), "board.png")
@@ -171,11 +194,21 @@ def build(spec_path, out, music=True):
             continue
         if "no" not in it:  # items with their own label (e.g. "해외 반응") don't take a number
             i += 1
-        scenes.append(dict(kind="item", dur=BEAT * 4, photo=it["photo"], fy=it.get("focus_y"),
+        scenes.append(dict(kind="item", dur=BEAT * (7 if it.get("no") == "해외 반응" else 6), photo=it["photo"], fy=it.get("focus_y"),
                            credit=it.get("credit"), title=it["title"], sub=it.get("sub", ""), no=it.get("no", f"{i:02d}"), en=it.get("en")))
     scenes.append(dict(kind="outro", dur=BEAT * 5, photo=r.get("outro_photo", r["hook_photo"]),
                        fy=r.get("outro_focus_y", r.get("hook_focus_y")),
                        credit=r.get("outro_credit", r.get("hook_credit")), lines=r["outro"], en=r.get("outro_en")))
+    # quality gate (PLAYBOOK §18·§20)
+    n_react = sum(1 for it in r["items"] if it.get("no") == "해외 반응")
+    photos = [r["hook_photo"]] + [it.get("photo") or "" for it in r["items"] if not it.get("board")]
+    problems = []
+    if n_react < 3:
+        problems.append(f"해외 반응 장면 {n_react}개 (최소 3개)")
+    if any(("plate" in p or not p) for p in photos):
+        problems.append("실제 사진이 아닌 장면이 있음(plate/빈 사진)")
+    if problems and not r.get("force"):
+        sys.exit("릴스 품질 기준 미달: " + "; ".join(problems))
     total = sum(s["dur"] for s in scenes)
     audio = os.path.join(tempfile.mkdtemp(), "beat.wav")
     if music:
@@ -206,7 +239,9 @@ def build(spec_path, out, music=True):
                 lines = [(s["lines"][0], 112, "black")] + [(x, 66, "bold") for x in s["lines"][1:]]
             if s.get("en"):  # English subtitle line for foreign viewers
                 lines = lines + [(s["en"], 46, "reg")]
-            y0 = {"hook": 1060, "item": 1000}.get(s["kind"], 1120) - (40 if s.get("en") else 0)
+            n_before = len(lines)
+            lines = wrap_lines(lines)
+            y0 = {"hook": 1060, "item": 1000}.get(s["kind"], 1120) - (40 if s.get("en") else 0) - 90 * (len(lines) - n_before)
             layer = text_layer(lines, t, y0, kicker=s.get("kicker") if s["kind"] == "hook" else None,
                                number=s.get("no") if s["kind"] == "item" else None)
             fr = fr.convert("RGBA"); fr.alpha_composite(layer)
