@@ -8,7 +8,10 @@ import datetime, json, os, sys, urllib.parse, urllib.request
 
 ACCOUNTS = ["eyesmag", "dailyfashion_news", "fastpapermag", "dailybeauty.drop", "moreseoulmag",
             "allkpop", "soompi", "koreaboo", "kbizoom",
-            "hypebeastkr", "millionhiphop"]  # 12/9 운영자 추가 레퍼런스  # overseas K-pop media: what the world picked up
+            "hypebeastkr", "millionhiphop",
+            # 카테고리 레퍼런스(12/9 운영자: 뷰티·패션은 정보성 필수) — 수집 실패 계정은 다음 날 정리
+            "hwahae_official", "glowpick_official", "allurekorea", "cosmopolitankorea", "beautyinside.kr",
+            "musinsa.official", "29cm.official", "wkorea", "vogue.korea", "highsnobietykr", "kream.co.kr"]  # 12/9 운영자 추가 레퍼런스  # overseas K-pop media: what the world picked up
 API = "https://graph.facebook.com/v25.0"
 FIELDS = "id,caption,media_type,media_product_type,timestamp,permalink,like_count,comments_count,view_count,reposts_count"
 
