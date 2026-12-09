@@ -70,7 +70,11 @@ def main():
         ins = insights(m["id"], REEL_METRICS if reel else FEED_METRICS, token)
         ts = datetime.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")).astimezone(KST)
         first = (m.get("caption") or "").strip().split("\n")[0]
-        rows.append({**m, "kst": ts.isoformat(), "format": "릴스" if reel else "카드", "slot": slot(ts),
+        try:
+            poll = get(f"{m['id']}/poll_attachment", {"access_token": token})
+        except RuntimeError:
+            poll = None
+        rows.append({**m, "poll": poll, "kst": ts.isoformat(), "format": "릴스" if reel else "카드", "slot": slot(ts),
                      "first_line": first, "first_len": len(first), "insights": ins})
     today = datetime.datetime.now(KST).strftime("%Y-%m-%d")
     os.makedirs("data/insights", exist_ok=True)

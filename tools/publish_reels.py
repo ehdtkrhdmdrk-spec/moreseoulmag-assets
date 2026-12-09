@@ -9,7 +9,8 @@ Queue file (queue/reels/<name>.json), written by Claude only after the operator 
   {"publish_at": "2026-12-08T08:00:00+09:00", "video_url": "<raw.githubusercontent commit-SHA url>",
    "caption": "...", "approved": true,
    "audio_id": "<id from search>"            # or "audio_search": "aespa Kiss N Tell" (first music hit is used)
-   "audio_volume": 100, "video_volume": 1}   # our videos are silent, so the music carries the reel
+   "audio_volume": 100, "video_volume": 1,   # our videos are silent, so the music carries the reel
+   "poll": {"option_a": "크러쉬", "option_b": "박재범"}}  # optional caption poll, 2~4 options, 25 chars each
 Needs IG_TOKEN with instagram_basic + instagram_content_publish (Facebook Login). IG_USER_ID optional.
 """
 import datetime, glob, json, os, shutil, sys, time, urllib.parse, urllib.request, urllib.error
@@ -66,7 +67,18 @@ def publish_one(token, uid, job):
         params["audio_configuration"] = json.dumps({"audio_id": audio_id,
                                                     "audio_volume": job.get("audio_volume", 100),
                                                     "video_volume": job.get("video_volume", 1)})
-    cid = call("POST", f"{uid}/media", params)["id"]
+    poll = job.get("poll")  # caption add-on poll (2026-09 API): {"option_a": "...", "option_b": "...", ...}
+    if poll:
+        params["poll_attachment"] = json.dumps({k: v[:25] for k, v in poll.items() if k.startswith("option_")},
+                                               ensure_ascii=False)
+    try:
+        cid = call("POST", f"{uid}/media", params)["id"]
+    except RuntimeError:
+        if not poll:
+            raise
+        params.pop("poll_attachment")  # never lose the post because of the poll
+        job["poll_error"] = "poll rejected, published without poll"
+        cid = call("POST", f"{uid}/media", params)["id"]
     for _ in range(60):  # wait for Instagram to process the video (up to ~10 min)
         st = call("GET", cid, {"fields": "status_code,status", "access_token": token})
         if st.get("status_code") == "FINISHED":
