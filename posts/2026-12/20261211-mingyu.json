@@ -1,0 +1,75 @@
+{
+ "slug": "20261211-mingyu",
+ "reel": {
+  "kicker": "30초 정리 · 해외 반응은 끝에",
+  "hook": [
+   "삭발한 민규",
+   "그동안 무슨 일이?"
+  ],
+  "hook_en": "Mingyu went bald. Here's what happened.",
+  "hook_photo": "mg-bald-wink--pledis-v.jpg",
+  "hook_credit": "PLEDIS",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "no": "12.10 18:00",
+    "title": "대체복무 중 깜짝 신곡",
+    "sub": "'헬렐레' 예고 없이 공개",
+    "en": "Surprise single 'Helelleh' during his alternative service",
+    "photo": "mg-profile--pledis-v.jpg",
+    "credit": "PLEDIS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "MV",
+    "title": "뮤비는 사우나에서",
+    "sub": "수건 한 장, 삭발 머리로",
+    "en": "The MV is set in a sauna — towel, shaved head",
+    "photo": "mg-sauna-sit--pledis-v.jpg",
+    "credit": "PLEDIS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "숫자",
+    "title": "공식 사진 좋아요 27만",
+    "sub": "리포스트 3.6만 · 공개 4시간",
+    "en": "Official photo: 274K likes, 36K reposts in 4 hours",
+    "photo": "mg-towel--pledis-v.jpg",
+    "credit": "PLEDIS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 \"아껴둔 거였네\"",
+    "sub": "삭발 영상 안 푼 이유 · 공감 539",
+    "en": "EN: 'So THAT's why we never got the head-shaving clip' (539)",
+    "photo": "mg-bald-back--pledis-v.jpg",
+    "credit": "PLEDIS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 \"남자다운 삭발\"",
+    "sub": "삭발 영상 보고 공감 1,019",
+    "en": "JP: 'So manly' — 1,019 likes on X",
+    "photo": "mg-red-side--pledis-v.jpg",
+    "credit": "PLEDIS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "인니 \"민규 어디 갔어?\"",
+    "sub": "확 바뀐 얼굴에 공감 301",
+    "en": "Indonesia: 'Where did Mingyu go??' (301)",
+    "photo": "mg-sauna-wide--pledis-v.jpg",
+    "credit": "PLEDIS",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "헬렐레 몇 번 들었어?",
+   "캐럿 친구한테 보내기"
+  ],
+  "outro_en": "Send this to a CARAT friend"
+ }
+}

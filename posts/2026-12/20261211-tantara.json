@@ -1,0 +1,75 @@
+{
+ "slug": "20261211-tantara",
+ "reel": {
+  "kicker": "오늘 공개 · 해외 반응은 끝에",
+  "hook": [
+   "송혜교×공유",
+   "오늘 5시 공개"
+  ],
+  "hook_en": "Song Hye-kyo x Gong Yoo — out today 5PM KST",
+  "hook_photo": "tt-street-two--netflixkr-v.jpg",
+  "hook_credit": "Netflix",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "no": "공개",
+    "title": "3주에 나눠 공개",
+    "sub": "12/11·18·25 금요일 오후 5시",
+    "en": "Three parts: Dec 11, 18, 25 at 5PM KST",
+    "photo": "tt-disco--netflixkr-v.jpg",
+    "credit": "Netflix",
+    "focus_y": 0.5
+   },
+   {
+    "no": "송혜교",
+    "title": "방민자: 머릿속엔 성공",
+    "sub": "넷플릭스 공식 캐릭터 소개",
+    "en": "Song Hye-kyo as Bang Min-ja: all about success",
+    "photo": "tt-minja-poster--netflixkr-v.jpg",
+    "credit": "Netflix",
+    "focus_y": 0.5
+   },
+   {
+    "no": "공유",
+    "title": "박동구: 머릿속엔 민자",
+    "sub": "넷플릭스 공식 캐릭터 소개",
+    "en": "Gong Yoo as Park Dong-gu: all about Min-ja",
+    "photo": "tt-donggu-poster--netflixkr-v.jpg",
+    "credit": "Netflix",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 \"이 조합 실화?\"",
+    "sub": "영어 예고편 131만 뷰 · 공감 955",
+    "en": "EN trailer 1.31M views: 'Song Hye-kyo AND Gong Yoo?!' (955)",
+    "photo": "tt-cabaret--netflixkr-v.jpg",
+    "credit": "Netflix",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본도 화제성 급등",
+    "sub": "공유 화제성 50위→3위",
+    "en": "Japan buzz: Gong Yoo jumped from #50 to #3",
+    "photo": "tt-donggu-poster--netflixkr-v.jpg",
+    "credit": "Netflix",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 \"관계도 예습\"",
+    "sub": "6인 관계도 해설 4.5만 뷰",
+    "en": "Taiwan: character-map explainer hits 45K views",
+    "photo": "tt-street-two--netflixkr-v.jpg",
+    "credit": "Netflix",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "오늘 바로 볼 거야?",
+   "드라마 메이트한테 보내기"
+  ],
+  "outro_en": "Send this to your K-drama buddy"
+ }
+}

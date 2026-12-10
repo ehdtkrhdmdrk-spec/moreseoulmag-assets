@@ -1,0 +1,75 @@
+{
+ "slug": "20261211-kuutemante",
+ "reel": {
+  "kicker": "성수 팝업 · 해외 반응은 끝에",
+  "hook": [
+   "500개 한정 피규어",
+   "해외 팬은 대행까지?"
+  ],
+  "hook_en": "Only 500 figures — overseas fans hire buyers",
+  "hook_photo": "km-drop-figure--musinsa-v.jpg",
+  "hook_credit": "MUSINSA",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "no": "정체",
+    "title": "세븐틴이 만든 캐릭터",
+    "sub": "에스쿱스·민규의 '쿠테만테'",
+    "en": "KUUTE MANTE: characters by S.Coups & Mingyu",
+    "photo": "km-sofa--musinsa-v.jpg",
+    "credit": "MUSINSA",
+    "focus_y": 0.5
+   },
+   {
+    "no": "팝업",
+    "title": "성수 12/10~16",
+    "sub": "무신사 엠프티 성수 · 사전 예약",
+    "en": "Pop-up: MUSINSA EMPTY Seongsu, Dec 10–16, booking only",
+    "photo": "km-jacket--kuutemante-v.jpg",
+    "credit": "MUSINSA",
+    "focus_y": 0.5
+   },
+   {
+    "no": "한정",
+    "title": "피규어 지구에 500개",
+    "sub": "공식 'ONLY 500 ON EARTH'",
+    "en": "Figures: 'Only 500 on Earth'",
+    "photo": "km-mante-figure--kuutemante-v.jpg",
+    "credit": "KUUTE MANTE",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 \"콘셉트 신선\"",
+    "sub": "공식 영상 8.7만 뷰 · 공감 123",
+    "en": "EN: 'Such a unique concept' — official clip 87K views",
+    "photo": "km-sofa--musinsa-v.jpg",
+    "credit": "KUUTE MANTE",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 \"대행 구해요\"",
+    "sub": "팝업 굿즈 대행 글 잇따라",
+    "en": "Japan: proxy-buying posts for pop-up goods",
+    "photo": "km-jacket--kuutemante-v.jpg",
+    "credit": "MUSINSA",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "한국만 '수량 논란'",
+    "sub": "해외 팬 \"화난 사람 없는데?\"",
+    "en": "Korea debates the 500 cap; overseas fans shrug",
+    "photo": "km-drop-figure--musinsa-v.jpg",
+    "credit": "MUSINSA",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "팝업 갈 거야?",
+   "캐럿 친구한테 보내기"
+  ],
+  "outro_en": "Tag a CARAT who needs this"
+ }
+}
