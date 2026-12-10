@@ -1,0 +1,298 @@
+{
+ "slug": "20261211-pharmacy",
+ "category": "K-BEAUTY",
+ "seed": 61,
+ "credit": "Source: 한국관광공사 외국인 카드소비 데이터(6월 보도)·이코노미스트(와우패스 9/10)·뉴시스(3/2)·국내 보도 현장 인터뷰·유튜브·X 공개 게시글(12/10 수집) · 사진: Wikimedia Commons (Choi Kwang-mo CC0, Izzatfikry99 CC BY 4.0 외)",
+ "cover": {
+  "ko": {
+   "headline": "올영 다음은\n약국이다",
+   "summary": "외국인 약국 소비, 1년 새 3배. 뭘 사 가는지 정리했어요 · 나라별 반응은 마지막 장에 →",
+   "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+   "photo_credit": "Choi Kwang-mo / CC0",
+   "focus_y": 0.5,
+   "reaction": true,
+   "reaction_label": "나라별 반응은 마지막 장에 →"
+  }
+ },
+ "details": [
+  {
+   "no": "01",
+   "title": "숫자로 본 'K약국' 붐",
+   "body": [
+    [
+     "+206%",
+     "5월 외국인 약국 카드 소비, 전년 대비 · 업종 중 증가율 1위 (한국관광공사)"
+    ],
+    [
+     "10배",
+     "외국인 약국 결제액, 2년 새 (와우패스 상반기 데이터)"
+    ],
+    [
+     "40%",
+     "그중 명동 비중 · 명동·홍대·강남·성수가 80%"
+    ],
+    [
+     "1,414억",
+     "2025년 외국인 약국 지출, 전년보다 142%↑ (뉴시스)"
+    ]
+   ],
+   "photo": "auto/myeongdong-night-1--commons.jpg",
+   "photo_credit": "Izzatfikry99 / CC BY 4.0",
+   "focus_y": 0.5,
+   "tip_label": "WHY",
+   "tip": "피부과 시술 받고 → 약국에서 회복템까지 사 가는 코스가 생겼어요"
+  },
+  {
+   "no": "02",
+   "title": "외국인 장바구니 TOP 4",
+   "body": [
+    [
+     "재생크림",
+     "PDRN·EGF 성분 · \"압도적 1위\"(성수 약사 인터뷰)"
+    ],
+    [
+     "트러블·흉터",
+     "여드름 치료제·흉터 연고 · 색소 관련 제품"
+    ],
+    [
+     "상비약",
+     "인공눈물·파스·감기약·소화제"
+    ],
+    [
+     "영양제",
+     "비타민·드링크류 · 방문 목적 72%가 뷰티·건강"
+    ]
+   ],
+   "photo": "auto/kskincare-4--commons.jpg",
+   "photo_credit": "Wikimedia Commons / CC BY-SA",
+   "focus_y": 0.5,
+   "tip_label": "TIP",
+   "tip": "의약품은 약사에게 성분·사용법을 꼭 물어보고 사기 (번역 앱 OK)"
+  },
+  {
+   "no": "03",
+   "title": "가기 전에 알아둘 것",
+   "body": [
+    [
+     "어디로",
+     "명동(약국 30여 곳)·홍대·성수·강남"
+    ],
+    [
+     "상담",
+     "약사 설명 듣고 사는 게 올영과 가장 큰 차이"
+    ],
+    [
+     "환급",
+     "택스리펀드 가능 여부는 약국마다 달라요 · 계산 전 확인"
+    ],
+    [
+     "예약",
+     "여행 앱에 'K약국' 쿠폰·예약 카테고리도 생겼어요"
+    ]
+   ],
+   "photo": "auto/myeongdong-night-3--commons.jpg",
+   "photo_credit": "Wikimedia Commons / CC BY",
+   "focus_y": 0.5,
+   "tip_label": "참고",
+   "tip": "가격은 약국마다 달라요 · 같은 제품도 2~3곳 비교 추천"
+  },
+  {
+   "no": "해외 반응",
+   "title": "나라별 한 줄 반응",
+   "body": [
+    {
+     "quote": "PDRN 크림은 하룻밤 만에 효과 봤어",
+     "cc": "EN",
+     "who": "한국 약사 유튜버 'BUY or NOT' 영상(21만 뷰) 댓글 · 좋아요 25"
+    },
+    {
+     "quote": "여드름약·흉터 연고는 일본보다 싸고 종류도 많아요",
+     "cc": "JP",
+     "who": "명동 약국 일본인 관광객 (국내 보도 인터뷰)"
+    },
+    {
+     "quote": "마츠키요에서 한국 약국 코스메를 살 수 있다니!",
+     "cc": "JP",
+     "who": "일본 X 게시글 · 좋아요 83 (#PR 표기 게시물)"
+    },
+    {
+     "quote": "5월 중국인 관광객 카드 지출 +214%, 재생크림 비교 구매",
+     "cc": "CN",
+     "who": "한국관광공사 데이터·국내 보도"
+    }
+   ],
+   "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+   "photo_credit": "Choi Kwang-mo / CC0",
+   "focus_y": 0.5,
+   "tip_label": "인사이트",
+   "tip": "해외는 '약사 설명 + 저렴한 가격', 한국은 '시술 후 회복템'으로 봐요"
+  },
+  {
+   "title": "너는 뭐 사 봤어?",
+   "body": [
+    [
+     "COMMENT",
+     "1 = 재생크림 / 2 = 상비약 / 3 = 영양제"
+    ],
+    [
+     "SEND",
+     "한국 여행 오는 친구한테 보내기"
+    ],
+    [
+     "SAVE",
+     "약국 가기 전에 저장"
+    ],
+    [
+     "FOLLOW",
+     "K이슈의 해외 반응까지, 팔로우하면 매일"
+    ]
+   ],
+   "photo": "auto/myeongdong-night-1--commons.jpg",
+   "photo_credit": "Izzatfikry99 / CC BY 4.0",
+   "focus_y": 0.5
+  }
+ ],
+ "global": {
+  "en": {
+   "title": "After Olive Young, foreigners head to Korean pharmacies",
+   "body": [
+    [
+     "+206%",
+     "foreign card spending at pharmacies (May, YoY)"
+    ],
+    [
+     "Top buys",
+     "PDRN/EGF repair creams, acne & scar care, eye drops"
+    ],
+    [
+     "Where",
+     "Myeongdong (40% of spend), Hongdae, Seongsu"
+    ]
+   ],
+   "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+   "photo_credit": "Choi Kwang-mo / CC0",
+   "focus_y": 0.5
+  },
+  "ja": {
+   "title": "オリヤンの次は韓国の薬局",
+   "body": [
+    [
+     "+206%",
+     "外国人の薬局カード消費(5月・前年比)"
+    ],
+    [
+     "人気",
+     "PDRN再生クリーム・ニキビ/傷跡ケア・目薬"
+    ],
+    [
+     "場所",
+     "明洞(40%)・弘大・聖水"
+    ]
+   ],
+   "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+   "photo_credit": "Choi Kwang-mo / CC0",
+   "focus_y": 0.5
+  },
+  "zh": {
+   "title": "逛完Olive Young，下一站是韓國藥局",
+   "body": [
+    [
+     "+206%",
+     "外國遊客藥局刷卡消費(5月年增)"
+    ],
+    [
+     "熱賣",
+     "PDRN修復霜・痘痘/疤痕藥膏・眼藥水"
+    ],
+    [
+     "地點",
+     "明洞(40%)・弘大・聖水"
+    ]
+   ],
+   "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+   "photo_credit": "Choi Kwang-mo / CC0",
+   "focus_y": 0.5
+  }
+ },
+ "reel": {
+  "kicker": "저장각 · 해외 반응은 끝에",
+  "hook": [
+   "외국인이 한국 약국에서",
+   "꼭 사는 3가지"
+  ],
+  "hook_en": "3 things tourists always buy at Korean pharmacies",
+  "hook_photo": "auto/myeongdong-night-2--commons.jpg",
+  "hook_credit": "Wikimedia Commons",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "no": "01",
+    "title": "재생크림",
+    "sub": "PDRN·EGF 성분이 압도적 1위",
+    "en": "1. Repair creams (PDRN, EGF)",
+    "photo": "auto/kskincare-4--commons-v.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "02",
+    "title": "여드름·흉터 연고",
+    "sub": "색소 케어 제품도 꾸준히",
+    "en": "2. Acne & scar ointments",
+    "photo": "auto/kskincare-1--commons-v.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "03",
+    "title": "인공눈물·파스",
+    "sub": "감기약·소화제까지 상비약 세트",
+    "en": "3. Eye drops, pain patches, cold meds",
+    "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+    "credit": "Choi Kwang-mo / CC0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "숫자",
+    "title": "약국 소비 +206%",
+    "sub": "5월 외국인 카드 소비 · 업종 1위",
+    "en": "Pharmacy spending by tourists +206% (May, YoY)",
+    "photo": "auto/myeongdong-night-1--commons.jpg",
+    "credit": "Izzatfikry99 / CC BY 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 \"하룻밤 효과\"",
+    "sub": "약사 유튜버 영상 21만 뷰 댓글",
+    "en": "EN: 'PDRN cream works overnight!'",
+    "photo": "auto/kskincare-4--commons-v.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.3
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 \"일본보다 싸요\"",
+    "sub": "명동 약국 일본인 관광객 인터뷰",
+    "en": "JP tourist: 'Cheaper and more choices than Japan'",
+    "photo": "auto/myeongdong-night-3--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "중국 카드 지출 +214%",
+    "sub": "한국은 '시술 후 회복템'으로 사요",
+    "en": "China: card spending +214%; Koreans buy for post-treatment care",
+    "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+    "credit": "Choi Kwang-mo / CC0",
+    "focus_y": 0.4
+   }
+  ],
+  "outro": [
+   "너는 뭐 사 봤어?",
+   "한국 여행 오는 친구한테 보내기"
+  ],
+  "outro_en": "Send this to a friend visiting Korea"
+ }
+}
