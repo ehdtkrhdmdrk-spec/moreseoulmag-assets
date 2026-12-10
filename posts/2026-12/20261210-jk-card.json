@@ -270,5 +270,87 @@
    "focus_y": 0.5,
    "photo_credit": "CODE KUNST 공식 유튜브(duover)"
   }
+ },
+ "reel": {
+  "kicker": "코쿤도 놀란 샤라웃 · 해외 반응은 끝에",
+  "hook": [
+   "린제이 로한 릴스에",
+   "정국 노래가 왜?"
+  ],
+  "hook_en": "Why is Jung Kook's song on Lindsay Lohan's Reel?",
+  "hook_photo": "auto/jk21-hollywood-2--commons-v.jpg",
+  "hook_credit": "Thomas Wolf · CC BY-SA 3.0 · Wikimedia",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "title": "코쿤은 여러 번 확인",
+    "sub": "실수로 올린 줄 알고",
+    "en": "Code Kunst checked again and again: was it a mistake?",
+    "photo": "jk-codekunst--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5
+   },
+   {
+    "title": "20시간 만에 빌보드",
+    "sub": "글로벌(미국 제외) 134위",
+    "en": "20 hours of tracking: No.134 Billboard Global Excl. US",
+    "photo": "auto/jk21-times-1--commons.jpg",
+    "credit": "chensiyuan · CC BY-SA 4.0 · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "title": "정국에게 밥 약속",
+    "sub": "코쿤 \"내년에 대접할게\"",
+    "en": "Code Kunst promised Jung Kook a good meal next year",
+    "photo": "auto/jk21-radio-3--commons.jpg",
+    "credit": "Galak76 · CC BY-SA 3.0 · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "title": "미국: 릴스 배경음",
+    "sub": "인스타 인기 음악 1위",
+    "en": "US: Lohan used it in a Reel. No.1 trending audio on IG",
+    "photo": "auto/jk21-phone-1--commons.jpg",
+    "credit": "david falkner · CC BY 2.0 · Wikimedia",
+    "focus_y": 0.5,
+    "no": "해외 반응"
+   },
+   {
+    "title": "일본: 같이 스밍하자",
+    "sub": "팬 모집글 X ♥156",
+    "en": "Japan: fans gather for a streaming party",
+    "photo": "auto/jk21-shibuya-3--commons.jpg",
+    "credit": "Rob Young · CC BY 2.0 · Wikimedia",
+    "focus_y": 0.5,
+    "no": "해외 반응"
+   },
+   {
+    "title": "영어권: 가사 속 나",
+    "sub": "말 몰라도 그는 알아 ♥458",
+    "en": "\"We don't speak his language, but we know who he is\"",
+    "photo": "jk-art--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5,
+    "no": "해외 반응"
+   },
+   {
+    "title": "한국 '목소리' 7.9천",
+    "sub": "해외는 '내 얘기'처럼",
+    "en": "Korea: \"what a voice\" (7.9K). Abroad: \"that girl is me\"",
+    "photo": "jk-booth--duover-v.jpg",
+    "credit": "CODE KUNST 공식 유튜브(duover)",
+    "focus_y": 0.5,
+    "no": "해외 반응"
+   }
+  ],
+  "outro": [
+   "이 소식 누구 줄래?",
+   "아미 친구한테 보내기",
+   "팔로우하면 매일 K이슈 해외 반응"
+  ],
+  "outro_en": "Send this to your ARMY friend",
+  "outro_photo": "jk-profile--duover-v.jpg",
+  "outro_focus_y": 0.5,
+  "outro_credit": "CODE KUNST 공식 유튜브(duover)"
  }
 }
