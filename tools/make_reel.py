@@ -83,6 +83,18 @@ def fit(d, text, weight, size, max_w):
     return size
 
 
+def video_reader(v):
+    """Stream 1080x1920 frames of a clip: crop the useful area, blurred cover background, whole clip near the top."""
+    x, y, w, h = v.get("crop") or (0, 0, -1, -1)
+    crop = f"crop={w}:{h}:{x}:{y}," if w > 0 else ""
+    fg_w = W
+    vf = (f"[0:v]{crop}split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+          f"boxblur=24:2,eq=brightness=-0.22[bg];[b]scale={fg_w}:-2[fg];[bg][fg]overlay=0:{v.get('top', 300)},fps={FPS}")
+    return subprocess.Popen(["ffmpeg", "-loglevel", "error", "-ss", str(v.get("start", 0)), "-t", str(v["dur"] + 0.5),
+                             "-i", v["src"], "-filter_complex", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                            stdout=subprocess.PIPE)
+
+
 def wrap_lines(lines):
     """Readability (운영자 12/9): never shrink a line below 85% of its size; wrap it onto more lines instead."""
     d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
@@ -178,7 +190,8 @@ def beat_track(seconds, path, sr=44100):
 def build(spec_path, out, music=True):
     spec = json.load(open(spec_path, encoding="utf-8"))
     r = spec["reel"]
-    scenes = [dict(kind="hook", dur=BEAT * 6, photo=r["hook_photo"], fy=r.get("hook_focus_y"),
+    hv = r.get("hook_video")  # {"src","start","dur","crop":[x,y,w,h]} — official clip saved by the operator
+    scenes = [dict(kind="hook", dur=(hv["dur"] if hv else BEAT * 6), video=hv, photo=r["hook_photo"], fy=r.get("hook_focus_y"),
                    credit=r.get("hook_credit"), lines=r["hook"], kicker=r.get("kicker"), en=r.get("hook_en"))]
     i = 0
     for it in r["items"]:
@@ -194,7 +207,7 @@ def build(spec_path, out, music=True):
             continue
         if "no" not in it:  # items with their own label (e.g. "해외 반응") don't take a number
             i += 1
-        scenes.append(dict(kind="item", dur=BEAT * (7 if it.get("no") == "해외 반응" else 6), photo=it["photo"], fy=it.get("focus_y"),
+        scenes.append(dict(kind="item", dur=(it["video"]["dur"] if it.get("video") else BEAT * (7 if it.get("no") == "해외 반응" else 6)), video=it.get("video"), photo=it["photo"], fy=it.get("focus_y"),
                            credit=it.get("credit"), title=it["title"], sub=it.get("sub", ""), no=it.get("no", f"{i:02d}"), en=it.get("en")))
     scenes.append(dict(kind="outro", dur=BEAT * 5, photo=r.get("outro_photo", r["hook_photo"]),
                        fy=r.get("outro_focus_y", r.get("hook_focus_y")),
@@ -225,12 +238,21 @@ def build(spec_path, out, music=True):
     elapsed = 0.0
     for s in scenes:
         img = load_photo(s["photo"])
+        vp = video_reader(s["video"]) if s.get("video") else None
         for f in range(int(round(s["dur"] * FPS))):
             t = f / FPS
+            if vp:  # real clip: blurred fill + full clip on top, light shade for text
+                raw = vp.stdout.read(W * H * 3)
+                if len(raw) == W * H * 3:
+                    vimg = Image.frombytes("RGB", (W, H), raw)
+                fr = shade(vimg, 0.9)
+            else:
+                fr = None
             if s["kind"] == "board":  # static, no zoom/shade/text overlay so the table stays readable
                 fr = chrome(img.copy(), (elapsed + t) / total, None, t)
                 ff.stdin.write(fr.tobytes()); continue
-            fr = shade(bg_frame(img, s.get("fy"), t, s["dur"]), 1.2 if s["kind"] == "outro" else 1.0)
+            if fr is None:
+                fr = shade(bg_frame(img, s.get("fy"), t, s["dur"]), 1.2 if s["kind"] == "outro" else 1.0)
             if s["kind"] == "hook":
                 lines = [(x, 116, "black") for x in s["lines"]]
             elif s["kind"] == "item":
@@ -247,6 +269,8 @@ def build(spec_path, out, music=True):
             fr = fr.convert("RGBA"); fr.alpha_composite(layer)
             fr = chrome(fr.convert("RGB"), (elapsed + t) / total, s.get("credit"), t)
             ff.stdin.write(fr.tobytes())
+        if vp:
+            vp.stdout.close(); vp.wait()
         elapsed += s["dur"]
     ff.stdin.close(); ff.wait()
     return out

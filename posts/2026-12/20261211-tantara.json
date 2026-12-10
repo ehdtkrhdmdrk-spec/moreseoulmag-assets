@@ -8,7 +8,7 @@
   ],
   "hook_en": "Song Hye-kyo x Gong Yoo — out today 5PM KST",
   "hook_photo": "tt-street-two--netflixkr-v.jpg",
-  "hook_credit": "Netflix",
+  "hook_credit": "Netflix Korea",
   "hook_focus_y": 0.5,
   "items": [
    {
@@ -70,6 +70,12 @@
    "오늘 바로 볼 거야?",
    "드라마 메이트한테 보내기"
   ],
-  "outro_en": "Send this to your K-drama buddy"
+  "outro_en": "Send this to your K-drama buddy",
+  "hook_video": {
+   "src": "clips/tt-car--netflixkr.mp4",
+   "start": 0.3,
+   "dur": 6.0,
+   "top": 330
+  }
  }
 }
