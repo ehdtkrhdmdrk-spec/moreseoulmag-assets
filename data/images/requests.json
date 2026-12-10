@@ -1,7 +1,5 @@
 [
- {"slug":"jk21-hollywood","queries":["Hollywood Sign","Hollywood Boulevard"],"count":3},
- {"slug":"jk21-radio","queries":["studio microphone","microphone","radio studio"],"count":3},
- {"slug":"jk21-times","queries":["Times Square"],"count":3},
- {"slug":"jk21-shibuya","queries":["Tower Records Shibuya","Shibuya crossing"],"count":3},
- {"slug":"jk21-phone","queries":["headphones","earphones"],"count":3}
+ {"slug":"pharmacy-myeongdong","queries":["Myeongdong pharmacy","pharmacy Seoul","Korean pharmacy"],"count":4},
+ {"slug":"pharmacy-shelf","queries":["pharmacy shelf","pharmacy interior","drugstore shelf"],"count":4},
+ {"slug":"myeongdong-street","queries":["Myeongdong street","Myeong-dong Seoul shopping street"],"count":3}
 ]
