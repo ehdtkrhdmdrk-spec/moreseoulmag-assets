@@ -1,5 +1,7 @@
 [
- {"slug":"jk-studio","queries":["recording studio microphone headphones","music studio mixing console night","vocal booth studio"],"count":4},
- {"slug":"bb-dome","queries":["Kyocera Dome Osaka","Tokyo Dome stadium exterior","Nagoya dome stadium"],"count":4},
- {"slug":"ls-winter","queries":["Seongsu-dong Seoul street winter","Seoul winter street bungeoppang","Seoul bicycle winter street"],"count":4}
+ {"slug":"jk21-hollywood","queries":["Hollywood Sign Los Angeles","Hollywood Boulevard night","Los Angeles skyline evening"],"count":3},
+ {"slug":"jk21-radio","queries":["radio studio microphone","on air sign radio studio","broadcast studio microphone dark"],"count":3},
+ {"slug":"jk21-times","queries":["Times Square billboards night","New York Times Square evening"],"count":3},
+ {"slug":"jk21-shibuya","queries":["Shibuya Tower Records building","Shibuya crossing night"],"count":3},
+ {"slug":"jk21-phone","queries":["earphones smartphone music dark","headphones on desk night"],"count":3}
 ]
