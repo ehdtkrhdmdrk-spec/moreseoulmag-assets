@@ -1,5 +1,5 @@
 [
- {"slug":"pharmacy-myeongdong","queries":["Myeongdong pharmacy","pharmacy Seoul","Korean pharmacy"],"count":4},
- {"slug":"pharmacy-shelf","queries":["pharmacy shelf","pharmacy interior","drugstore shelf"],"count":4},
- {"slug":"myeongdong-street","queries":["Myeongdong street","Myeong-dong Seoul shopping street"],"count":3}
+ {"slug":"kskincare","queries":["Korean skincare products","Korean cosmetics","skin care cream"],"count":4},
+ {"slug":"myeongdong-night","queries":["Myeongdong night","Myeong-dong Seoul"],"count":3},
+ {"slug":"seongsu","queries":["Seongsu-dong","Seongsu Seoul"],"count":3}
 ]
