@@ -74,6 +74,8 @@ def publish_one(token, uid, job):
         params["audio_configuration"] = json.dumps({"audio_id": audio_id,
                                                     "audio_volume": job.get("audio_volume", 100),
                                                     "video_volume": job.get("video_volume", 1)})
+    if job.get("trial"):  # trial reel: shown to non-followers first (API since 2025-12-03)
+        params["trial_params"] = json.dumps({"graduation_strategy": job["trial"]})
     poll = job.get("poll")  # caption add-on poll (2026-09 API): {"option_a": "...", "option_b": "...", ...}
     if poll:
         params["poll_attachment"] = json.dumps({k: v[:25] for k, v in poll.items() if k.startswith("option_")},
