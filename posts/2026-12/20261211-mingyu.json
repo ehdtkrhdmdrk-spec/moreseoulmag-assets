@@ -12,6 +12,24 @@
   "hook_focus_y": 0.5,
   "items": [
    {
+    "no": "BEFORE",
+    "title": "얼마 전까지 이 머리",
+    "sub": "올해 공식 사진 속 민규",
+    "en": "Before: Mingyu earlier this year",
+    "photo": "mg-before--pledis-v.jpg",
+    "credit": "PLEDIS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "AFTER",
+    "title": "헬렐레에선 삭발",
+    "sub": "뮤비·공식 사진 모두 삭발로",
+    "en": "After: shaved head in 'Helelleh'",
+    "photo": "mg-bald-back--pledis-v.jpg",
+    "credit": "PLEDIS",
+    "focus_y": 0.5
+   },
+   {
     "no": "12.10 18:00",
     "title": "대체복무 중 깜짝 신곡",
     "sub": "'헬렐레' 예고 없이 공개",
@@ -30,20 +48,11 @@
     "focus_y": 0.5
    },
    {
-    "no": "숫자",
-    "title": "공식 사진 좋아요 27만",
-    "sub": "리포스트 3.6만 · 공개 4시간",
-    "en": "Official photo: 274K likes, 36K reposts in 4 hours",
-    "photo": "mg-towel--pledis-v.jpg",
-    "credit": "PLEDIS",
-    "focus_y": 0.5
-   },
-   {
     "no": "해외 반응",
     "title": "영어권 \"아껴둔 거였네\"",
     "sub": "삭발 영상 안 푼 이유 · 공감 539",
     "en": "EN: 'So THAT's why we never got the head-shaving clip' (539)",
-    "photo": "mg-bald-back--pledis-v.jpg",
+    "photo": "mg-towel--pledis-v.jpg",
     "credit": "PLEDIS",
     "focus_y": 0.5
    },
