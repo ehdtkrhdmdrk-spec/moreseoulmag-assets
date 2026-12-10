@@ -275,8 +275,9 @@ def build_v2(spec, out_dir, photo=None):
                                  translations=bool(spec.get("global"))))]
     plan += [("detail", "ko", x) for x in spec.get("details", [])]
     for lang in ("en", "ja", "zh"):
-        if lang in spec.get("global", {}):
-            plan.append(("detail", lang, spec["global"][lang]))
+        g = spec.get("global", {}).get(lang)
+        if g:  # one slide (dict) or several (list) per language
+            plan += [("detail", lang, x) for x in (g if isinstance(g, list) else [g])]
     total, paths = len(plan), []
     photo_credits = []
     for kind, lang, s in plan:

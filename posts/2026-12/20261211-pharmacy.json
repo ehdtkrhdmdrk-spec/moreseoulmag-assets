@@ -153,66 +153,156 @@
   }
  ],
  "global": {
-  "en": {
-   "title": "After Olive Young, foreigners head to Korean pharmacies",
-   "body": [
-    [
-     "+206%",
-     "foreign card spending at pharmacies (May, YoY)"
+  "en": [
+   {
+    "title": "Why tourists now shop at Korean pharmacies",
+    "body": [
+     [
+      "What's new",
+      "After Olive Young, pharmacies are the next stop. Tourist card spending at pharmacies jumped 206% in May (year on year), the fastest of any category (Korea Tourism Organization)."
+     ],
+     [
+      "Why",
+      "Many visitors get skin treatments in Seoul, then buy recovery creams at a pharmacy. 72% say they go for beauty or health items, not medicine."
+     ],
+     [
+      "Where",
+      "Myeongdong alone takes 40%+ of spending; with Hongdae, Gangnam and Seongsu it's 80%."
+     ]
     ],
-    [
-     "Top buys",
-     "PDRN/EGF repair creams, acne & scar care, eye drops"
+    "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+    "photo_credit": "Choi Kwang-mo / CC0",
+    "focus_y": 0.5,
+    "tip_label": "IN KOREA",
+    "tip": "Koreans see it as 'post-treatment care'. Abroad, the draw is pharmacist advice + lower prices."
+   },
+   {
+    "title": "What to buy & how to shop",
+    "body": [
+     [
+      "Top 4",
+      "Repair creams (PDRN, EGF) · acne & scar ointments · eye drops, pain patches, cold medicine · vitamins"
+     ],
+     [
+      "Ask first",
+      "Medicines are sold after a pharmacist explains them. A translation app works fine."
+     ],
+     [
+      "Tax refund",
+      "Depends on the pharmacy. Ask before you pay."
+     ],
+     [
+      "Prices",
+      "Vary by store. Compare 2–3 pharmacies for the same product."
+     ]
     ],
-    [
-     "Where",
-     "Myeongdong (40% of spend), Hongdae, Seongsu"
-    ]
-   ],
-   "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
-   "photo_credit": "Choi Kwang-mo / CC0",
-   "focus_y": 0.5
-  },
-  "ja": {
-   "title": "オリヤンの次は韓国の薬局",
-   "body": [
-    [
-     "+206%",
-     "外国人の薬局カード消費(5月・前年比)"
+    "photo": "auto/kskincare-4--commons.jpg",
+    "photo_credit": "Wikimedia Commons / CC BY-SA",
+    "focus_y": 0.5,
+    "tip_label": "SAVE THIS",
+    "tip": "Send it to a friend who's visiting Korea"
+   }
+  ],
+  "ja": [
+   {
+    "title": "なぜ今、韓国の薬局なのか",
+    "body": [
+     [
+      "話題",
+      "オリーブヤングの次は薬局。5月の外国人による薬局でのカード消費は前年比206%増で、業種別の伸び率1位(韓国観光公社)。"
+     ],
+     [
+      "理由",
+      "ソウルで美容施術を受けた後、薬局で再生クリームを買う人が多い。来店目的の72%は美容・健康アイテム。"
+     ],
+     [
+      "場所",
+      "明洞だけで40%以上。弘大・江南・聖水を合わせると80%。"
+     ]
     ],
-    [
-     "人気",
-     "PDRN再生クリーム・ニキビ/傷跡ケア・目薬"
+    "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+    "photo_credit": "Choi Kwang-mo / CC0",
+    "focus_y": 0.5,
+    "tip_label": "韓国では",
+    "tip": "韓国では「施術後のケア用品」、海外では「薬剤師の説明+安さ」が魅力"
+   },
+   {
+    "title": "何を買う？買い方のコツ",
+    "body": [
+     [
+      "人気4つ",
+      "再生クリーム(PDRN・EGF)・ニキビ/傷跡ケア軟膏・目薬や湿布・ビタミン"
+     ],
+     [
+      "相談",
+      "医薬品は薬剤師の説明を受けて購入。翻訳アプリでOK"
+     ],
+     [
+      "免税",
+      "薬局によって異なるので会計前に確認"
+     ],
+     [
+      "価格",
+      "店ごとに違うので2〜3軒で比較がおすすめ"
+     ]
     ],
-    [
-     "場所",
-     "明洞(40%)・弘大・聖水"
-    ]
-   ],
-   "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
-   "photo_credit": "Choi Kwang-mo / CC0",
-   "focus_y": 0.5
-  },
-  "zh": {
-   "title": "逛完Olive Young，下一站是韓國藥局",
-   "body": [
-    [
-     "+206%",
-     "外國遊客藥局刷卡消費(5月年增)"
+    "photo": "auto/kskincare-4--commons.jpg",
+    "photo_credit": "Wikimedia Commons / CC BY-SA",
+    "focus_y": 0.5,
+    "tip_label": "保存",
+    "tip": "韓国旅行に行く友達に送ってね"
+   }
+  ],
+  "zh": [
+   {
+    "title": "為什麼現在都去韓國藥局？",
+    "body": [
+     [
+      "話題",
+      "逛完Olive Young，下一站是藥局。5月外國遊客在藥局的刷卡消費年增206%，成長率居各業種之冠(韓國觀光公社)。"
+     ],
+     [
+      "原因",
+      "許多人在首爾做完醫美後到藥局買修復霜。72%的人是為了美容或保健品而去。"
+     ],
+     [
+      "地點",
+      "光是明洞就佔40%以上，加上弘大・江南・聖水共80%。"
+     ]
     ],
-    [
-     "熱賣",
-     "PDRN修復霜・痘痘/疤痕藥膏・眼藥水"
+    "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
+    "photo_credit": "Choi Kwang-mo / CC0",
+    "focus_y": 0.5,
+    "tip_label": "在韓國",
+    "tip": "韓國人當作「醫美後保養」，外國人看重「藥師說明＋價格便宜」"
+   },
+   {
+    "title": "買什麼？怎麼買？",
+    "body": [
+     [
+      "熱賣4類",
+      "修復霜(PDRN・EGF)・痘痘/疤痕藥膏・眼藥水和貼布・維他命"
+     ],
+     [
+      "先諮詢",
+      "藥品需聽藥師說明後購買，用翻譯App就可以"
+     ],
+     [
+      "退稅",
+      "每家藥局不同，結帳前先問"
+     ],
+     [
+      "價格",
+      "各店不同，建議比較2～3家"
+     ]
     ],
-    [
-     "地點",
-     "明洞(40%)・弘大・聖水"
-    ]
-   ],
-   "photo": "auto/pharmacy-myeongdong-4--commons.jpg",
-   "photo_credit": "Choi Kwang-mo / CC0",
-   "focus_y": 0.5
-  }
+    "photo": "auto/kskincare-4--commons.jpg",
+    "photo_credit": "Wikimedia Commons / CC BY-SA",
+    "focus_y": 0.5,
+    "tip_label": "收藏",
+    "tip": "傳給要來韓國旅行的朋友"
+   }
+  ]
  },
  "reel": {
   "kicker": "저장각 · 해외 반응은 끝에",
