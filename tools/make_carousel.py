@@ -245,12 +245,26 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
             y += bh + 20
         return y
     y0 = 0
+    bottom = 130
+    if isinstance(credit, dict):  # last slide carries all sources: keep the text block clear of them
+        ff = font("reg", "ko", 17)
+        n = sum(len(wrap(d, ln, ff, W - 2 * M - 230, "en")) for ln in credit["lines"])
+        bottom = 130 + 26 * n + 16
     h = layout(False)
-    if h > H - 130 - 150 and scale > 0.88:  # floor 0.88: body text never below ~35px (운영자 12/11)  # too much text: shrink fonts slightly and re-render
+    if h > H - bottom - 150 and scale > 0.88:  # floor 0.88: body text never below ~35px (운영자 12/11)  # too much text: shrink fonts slightly and re-render
         return detail_slide(bg, dict(d_spec, _scale=round(scale - 0.06, 2)), lang, idx, total, category, credit)
-    if h > H - 130 - 150:
+    if h > H - bottom - 150:
         sys.exit(f"카드 글자량 초과({lang} {idx}/{total}): 글자를 줄이거나 장을 나누세요 (PLAYBOOK §30)")
-    y0 = max(150, H - 130 - h)  # anchor text block to the bottom, photo shows on top
+    y0 = max(150, H - bottom - h)  # anchor text block to the bottom, photo shows on top
+    if y0 < int(H * 0.30) + 60:  # tall text block: extend the dark panel up so no line sits on a busy photo
+        extra = Image.new("L", (W, H), 0); ed = ImageDraw.Draw(extra)
+        t0 = max(0, y0 - 140)
+        for yy in range(t0, H):
+            ed.line((0, yy, W, yy), fill=int(215 * min(1.0, (yy - t0) / 140)))
+        img.paste(Image.composite(Image.new("RGB", (W, H), (8, 8, 10)), img, extra))
+        d = ImageDraw.Draw(img)
+        d.text((M, 54), "MORE SEOUL", font=font("black", "en", 34), fill="white")
+        d.text((W - M, 60), f"{lang.upper()}  {idx}/{total}", font=font("bold", "en", 24), fill="white", anchor="ra")
     layout(True)
 
     footer(d, credit)
