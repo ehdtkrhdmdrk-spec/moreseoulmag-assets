@@ -70,6 +70,11 @@ def publish_one(token, uid, job):
             job["audio_used"] = {k: hits[0].get(k) for k in ("audio_id", "title", "display_artist")}
     params = {"media_type": "REELS", "video_url": job["video_url"], "caption": job.get("caption", ""),
               "share_to_feed": "true", "access_token": token}
+    # never an empty grid cover (운영자 12/11): explicit cover image, else a frame where the hook is on screen
+    if job.get("cover_url"):
+        params["cover_url"] = job["cover_url"]
+    else:
+        params["thumb_offset"] = str(job.get("thumb_offset", 1500))
     if audio_id:
         params["audio_configuration"] = json.dumps({"audio_id": audio_id,
                                                     "audio_volume": job.get("audio_volume", 100),

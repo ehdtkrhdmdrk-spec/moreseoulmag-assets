@@ -311,7 +311,8 @@ def build(spec_path, out, music=True):
             lines = scene_lines(s)
             n_before = 1 + (len(s.get("lines", [])) - 1 if s["kind"] != "item" else (1 if s.get("sub") else 0)) + (1 if s.get("en") else 0)
             y0 = {"hook": 1060, "item": 1000}.get(s["kind"], 1120) - (40 if s.get("en") else 0) - 90 * (len(lines) - n_before)
-            layer = text_layer(lines, t, y0, kicker=s.get("kicker") if s["kind"] == "hook" else None,
+            # hook text is fully on screen from frame 0: frame 0 is the grid cover (운영자 12/11 빈 커버)
+            layer = text_layer(lines, t + 2.0 if s["kind"] == "hook" else t, y0, kicker=s.get("kicker") if s["kind"] == "hook" else None,
                                number=s.get("no") if s["kind"] == "item" else None)
             fr = fr.convert("RGBA"); fr.alpha_composite(layer)
             fr = chrome(fr.convert("RGB"), (elapsed + t) / total, s.get("credit"), t)
@@ -320,6 +321,8 @@ def build(spec_path, out, music=True):
             vp.stdout.close(); vp.wait()
         elapsed += s["dur"]
     ff.stdin.close(); ff.wait()
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", "0.5", "-i", out, "-frames:v", "1", "-q:v", "2",
+                    out.rsplit(".", 1)[0] + "-cover.jpg"])
     return out
 
 
