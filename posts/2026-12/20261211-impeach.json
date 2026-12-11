@@ -1,0 +1,93 @@
+{
+ "slug": "20261211-impeach",
+ "reel": {
+  "kicker": "30초 정리 · 해외 반응은 끝에",
+  "hook": [
+   "대법원장 탄핵",
+   "헌정사 처음 가결"
+  ],
+  "hook_en": "Korea's parliament impeaches its Chief Justice — a first",
+  "hook_photo": "auto/national-assembly-3--commons.jpg",
+  "hook_credit": "Wikimedia Commons",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "no": "12.10",
+    "title": "찬성 169표로 통과",
+    "sub": "재석 180 · 반대 4 · 기권 3 · 무효 4",
+    "en": "Passed 169 to 4 (180 present)",
+    "photo": "auto/national-assembly-2--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "사유",
+    "title": "탄핵 사유 6가지",
+    "sub": "계엄 관련 재판·대선 직전 판결 논란 등",
+    "en": "Cited martial-law cases and a pre-election ruling",
+    "photo": "auto/supreme-court-korea-1--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "양측",
+    "title": "여 \"위헌·위법 책임\"",
+    "sub": "야 \"삼권분립 도전\" · 표결 불참",
+    "en": "Ruling bloc: accountability / Opposition: attack on separation of powers",
+    "photo": "auto/national-assembly-2--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.3
+   },
+   {
+    "no": "당사자",
+    "title": "조희대 \"사실과 달라\"",
+    "sub": "직무 정지 · 권한대행 천대엽 대법관",
+    "en": "Jo rejects all six grounds; duties suspended",
+    "photo": "auto/supreme-court-korea-1--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.3
+   },
+   {
+    "no": "다음",
+    "title": "공은 헌법재판소로",
+    "sub": "재판관 9명 중 6명 찬성해야 파면",
+    "en": "Constitutional Court decides: 6 of 9 justices needed",
+    "photo": "auto/constitutional-court-korea-2--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "로이터 \"계엄 재판 갈등\"",
+    "sub": "'계엄 관련 재판 둘러싼 극심한 분쟁 속 탄핵'",
+    "en": "Reuters: amid a bitter dispute over martial-law cases",
+    "photo": "auto/national-assembly-3--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.6
+   },
+   {
+    "no": "해외 반응",
+    "title": "알자지라 \"첫 탄핵\"",
+    "sub": "본회의장 '혼란' 장면을 함께 보도",
+    "en": "Al Jazeera: a first in modern history, chaos in parliament",
+    "photo": "auto/national-assembly-2--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.7
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본도 당일 속보",
+    "sub": "재팬타임스 \"1985년 군사정권 때는 부결\"",
+    "en": "Japan Times: a 1985 attempt under military rule failed",
+    "photo": "auto/constitutional-court-korea-1--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "헌재 결정까지",
+   "계속 정리해 드릴게요"
+  ],
+  "outro_en": "Follow for updates on the Constitutional Court ruling"
+ }
+}
