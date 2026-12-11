@@ -218,6 +218,9 @@ def build(spec_path, out, music=True):
     problems = []
     if n_react < 3:
         problems.append(f"해외 반응 장면 {n_react}개 (최소 3개)")
+    n_info = sum(1 for it in r["items"] if it.get("no") != "해외 반응" and not it.get("board"))
+    if n_info < 6:
+        problems.append(f"정보 장면 {n_info}개 (최소 6개, PLAYBOOK §29)")
     if any(("plate" in p or not p) for p in photos):
         problems.append("실제 사진이 아닌 장면이 있음(plate/빈 사진)")
     if problems and not r.get("force"):
