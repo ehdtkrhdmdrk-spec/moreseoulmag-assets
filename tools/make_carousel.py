@@ -1,3 +1,4 @@
+import sys
 """MORE SEOUL — Instagram magazine carousel generator.
 
 Style reference: Korean Instagram magazines (eyesmag, dailyfashion_news, fastpaper):
@@ -26,7 +27,9 @@ def font(weight, lang, size):
 
 def wrap(draw, text, fnt, width, lang):
     out = []
+    text = text.replace(" | ", "\n").replace("|", "\n")  # '|' = forced break, same as reels
     for para in text.split("\n"):
+        start = len(out)
         # CJK without spaces (ja/zh) wraps per character; ko/en per word
         units = re.findall(r"[A-Za-z0-9'\".,!?&%+-]+\s?|\s|.", para) if lang in ("ja", "zh") else para.split(" ")
         if lang in ("ja", "zh"):  # kinsoku: never start a line with closing punctuation
@@ -46,6 +49,11 @@ def wrap(draw, text, fnt, width, lang):
             else:
                 cur = trial
         out.append(cur)
+        # no orphans (운영자 12/11): a last line of 1 short word pulls the previous line's last word down
+        if lang not in ("ja", "zh") and len(out) - start >= 2 and len(out[-1]) <= 3 and " " in out[-2]:
+            head, tail = out[-2].rsplit(" ", 1)
+            if draw.textlength(tail + " " + out[-1], font=fnt) <= width:
+                out[-2], out[-1] = head, tail + " " + out[-1]
     return out
 
 
@@ -238,8 +246,10 @@ def detail_slide(bg, d_spec, lang, idx, total, category, credit):
         return y
     y0 = 0
     h = layout(False)
-    if h > H - 130 - 150 and scale > 0.75:  # too much text: shrink fonts slightly and re-render
+    if h > H - 130 - 150 and scale > 0.88:  # floor 0.88: body text never below ~35px (운영자 12/11)  # too much text: shrink fonts slightly and re-render
         return detail_slide(bg, dict(d_spec, _scale=round(scale - 0.06, 2)), lang, idx, total, category, credit)
+    if h > H - 130 - 150:
+        sys.exit(f"카드 글자량 초과({lang} {idx}/{total}): 글자를 줄이거나 장을 나누세요 (PLAYBOOK §30)")
     y0 = max(150, H - 130 - h)  # anchor text block to the bottom, photo shows on top
     layout(True)
 

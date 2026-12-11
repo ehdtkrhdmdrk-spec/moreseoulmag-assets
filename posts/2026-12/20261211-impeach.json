@@ -23,8 +23,8 @@
    {
     "no": "발단",
     "title": "한덕수 판결이 불씨",
-    "sub": "11.19 대법원 판결 다음 날 민주당 당론 채택",
-    "en": "Triggered by the Nov. 19 ruling on ex-PM Han",
+    "sub": "11.19 대법원 판결 | 다음 날 민주당 당론 채택",
+    "en": "Sparked by the Nov 19 ruling on ex-PM Han",
     "photo": "auto/supreme-court-korea-1--commons.jpg",
     "credit": "Wikimedia Commons",
     "focus_y": 0.5
@@ -32,7 +32,7 @@
    {
     "no": "사유 ①②③",
     "title": "계엄·선거법·제청",
-    "sub": "계엄 때 대응 부작위 · 李 선거법 재판 절차 · 대법관 제청 거부",
+    "sub": "계엄 때 대응 부작위 | 李 선거법 재판 · 대법관 제청 거부",
     "en": "Martial law, election-law case, nominations",
     "photo": "auto/supreme-court-korea-1--commons.jpg",
     "credit": "Wikimedia Commons",
@@ -41,7 +41,7 @@
    {
     "no": "사유 ④⑤⑥",
     "title": "재판·국감·예산",
-    "sub": "한덕수 재판 절차 · 국회 증언 거부 · 격려금·업추비",
+    "sub": "한덕수 재판 절차 | 국회 증언 거부 · 격려금·업추비",
     "en": "Han trial, refusing testimony, expense spending",
     "photo": "auto/national-assembly-3--commons.jpg",
     "credit": "Wikimedia Commons",
@@ -103,7 +103,7 @@
    },
    {
     "no": "해외 반응",
-    "title": "로이터 \"계엄 재판 갈등\"",
+    "title": "로이터 \"계엄 갈등\"",
     "sub": "'계엄 관련 재판 둘러싼 극심한 분쟁 속 탄핵'",
     "en": "Reuters: amid a bitter dispute over martial-law cases",
     "photo": "auto/national-assembly-3--commons.jpg",

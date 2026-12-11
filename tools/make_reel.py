@@ -95,24 +95,72 @@ def video_reader(v):
                             stdout=subprocess.PIPE)
 
 
-def wrap_lines(lines):
-    """Readability (운영자 12/9): never shrink a line below 85% of its size; wrap it onto more lines instead."""
+# Readability (운영자 12/9·12/11): text never gets small, and lines never break mid-phrase.
+# role -> (size, floor, max lines). A line that can't fit its role stops the render (fix the copy).
+ROLES = {"hook": (116, 100, 1), "title": (100, 88, 1), "sub": (64, 58, 2), "en": (50, 46, 2),
+         "outro": (112, 96, 1), "outro_sub": (66, 58, 2)}
+WEIGHT = {"hook": "black", "title": "black", "outro": "black", "sub": "bold", "outro_sub": "bold", "en": "reg"}
+LAYOUT_PROBLEMS = []
+
+
+def _candidates(words, k):
+    import itertools
+    n = len(words)
+    for cuts in itertools.combinations(range(1, n), k - 1):
+        segs, prev, cost = [], 0, 0
+        for c in list(cuts) + [n]:
+            seg = words[prev:c]
+            if prev and seg and seg[0] == "·": seg = seg[1:]
+            if seg and seg[-1] == "·": seg = seg[:-1]; cost -= 1  # breaking at "·" is the preferred spot
+            elif c < n and words[c] != "·": cost += 1
+            if not seg: break
+            segs.append(" ".join(seg)); prev = c
+        else:
+            yield segs, cost
+
+
+def fit_role(txt, role):
+    """'|' in copy = forced line break (each part must fit one line)."""
+    if "|" in txt:
+        out = []
+        for part in txt.split("|"):
+            out += fit_role(part.strip(), role)
+        if len(out) > ROLES[role][2]:
+            LAYOUT_PROBLEMS.append(f"'{txt}' 줄 수 초과({ROLES[role][2]}줄)")
+        return out
+    return _fit_role(txt, role)
+
+
+def _fit_role(txt, role):
+    """Return [(line, size, weight)] for one text block, balanced and broken at natural points."""
     d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
-    out, max_w = [], SAFE_R - SAFE_L
-    for txt, sz, wt in lines:
-        floor = int(sz * 0.85)
-        if d.textlength(txt, font=font(wt, floor)) <= max_w:
-            out.append((txt, sz, wt)); continue
-        cur = ""
-        for w in txt.split(" "):
-            cand = (cur + " " + w).strip()
-            if cur and d.textlength(cand, font=font(wt, floor)) > max_w:
-                out.append((cur, floor, wt)); cur = w
-            else:
-                cur = cand
-        if cur:
-            out.append((cur, floor, wt))
-    return out
+    sz, floor, maxl = ROLES[role]; wt = WEIGHT[role]; max_w = SAFE_R - SAFE_L
+    words = txt.replace("\n", " ").split()
+    for k in range(1, maxl + 1):
+        for size in range(sz, floor - 1, -2):
+            best = None
+            for segs, cost in _candidates(words, k):
+                ws = [d.textlength(x, font=font(wt, size)) for x in segs]
+                if max(ws) > max_w: continue
+                orphan = sum(1 for x in segs if len(x) <= 3) if k > 1 else 0
+                score = cost * 700 + orphan * 400 + (max(ws) - min(ws))
+                if best is None or score < best[0]: best = (score, segs)
+            if best:
+                return [(x, size, wt) for x in best[1]]
+    LAYOUT_PROBLEMS.append(f"'{txt}' 이(가) {role} 기준({maxl}줄, {floor}px 이상)에 안 들어감 → 문구 줄이기")
+    return [(txt, floor, wt)]
+
+
+def scene_lines(s):
+    if s["kind"] == "hook":
+        lines = [l for x in s["lines"] for l in fit_role(x, "hook")]
+    elif s["kind"] == "item":
+        lines = fit_role(s["title"], "title") + (fit_role(s["sub"], "sub") if s.get("sub") else [])
+    else:
+        lines = fit_role(s["lines"][0], "outro") + [l for x in s["lines"][1:] for l in fit_role(x, "outro_sub")]
+    if s.get("en"):
+        lines += fit_role(s["en"], "en")
+    return lines
 
 
 def text_layer(lines, t, y0, kicker=None, number=None):
@@ -223,6 +271,10 @@ def build(spec_path, out, music=True):
         problems.append(f"정보 장면 {n_info}개 (최소 6개, PLAYBOOK §29)")
     if any(("plate" in p or not p) for p in photos):
         problems.append("실제 사진이 아닌 장면이 있음(plate/빈 사진)")
+    for sc in scenes:
+        if sc["kind"] in ("hook", "item", "outro"):
+            scene_lines(sc)
+    problems += LAYOUT_PROBLEMS
     if problems and not r.get("force"):
         sys.exit("릴스 품질 기준 미달: " + "; ".join(problems))
     total = sum(s["dur"] for s in scenes)
@@ -256,16 +308,8 @@ def build(spec_path, out, music=True):
                 ff.stdin.write(fr.tobytes()); continue
             if fr is None:
                 fr = shade(bg_frame(img, s.get("fy"), t, s["dur"]), 1.2 if s["kind"] == "outro" else 1.0)
-            if s["kind"] == "hook":
-                lines = [(x, 116, "black") for x in s["lines"]]
-            elif s["kind"] == "item":
-                lines = [(s["title"], 100, "black")] + ([(s["sub"], 62, "bold")] if s["sub"] else [])
-            else:
-                lines = [(s["lines"][0], 112, "black")] + [(x, 66, "bold") for x in s["lines"][1:]]
-            if s.get("en"):  # English subtitle line for foreign viewers
-                lines = lines + [(s["en"], 46, "reg")]
-            n_before = len(lines)
-            lines = wrap_lines(lines)
+            lines = scene_lines(s)
+            n_before = 1 + (len(s.get("lines", [])) - 1 if s["kind"] != "item" else (1 if s.get("sub") else 0)) + (1 if s.get("en") else 0)
             y0 = {"hook": 1060, "item": 1000}.get(s["kind"], 1120) - (40 if s.get("en") else 0) - 90 * (len(lines) - n_before)
             layer = text_layer(lines, t, y0, kicker=s.get("kicker") if s["kind"] == "hook" else None,
                                number=s.get("no") if s["kind"] == "item" else None)
