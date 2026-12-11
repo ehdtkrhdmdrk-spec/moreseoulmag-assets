@@ -1,3 +1,7 @@
 [
- {"slug":"kuutemante","en":"KUUTE MANTE SEVENTEEN","ja":"KUUTE MANTE セブチ","zh":"KUUTE MANTE SEVENTEEN","ko":"쿠테만테","published_after_days":7,"ja_social":"クテマンテ","ptt_q":"SEVENTEEN","ptt_boards":["KoreaStar"]}
+ {"slug":"jimin-santa","en":"Jimin little fan Santa wish","ja":"ジミン 8歳 ファン サンタ","zh":"智旻 小粉絲 聖誕願望","ko":"지민 8살 팬 소원","published_after_days":7,"ja_social":"ジミン サンタ"},
+ {"slug":"avengers-korea-trailer","en":"Avengers Doomsday Korea special trailer","ja":"ドゥームズデイ 韓国 特別予告","zh":"復仇者聯盟 末日 韓國 預告","ko":"어벤져스 둠스데이 코리아 스페셜 예고편","published_after_days":3,"ptt_q":"末日","ptt_boards":["movie"]},
+ {"slug":"mbank-japan","en":"Music Bank Global Festival in Japan 2026","ja":"ミュージックバンク グローバルフェスティバル","zh":"Music Bank 日本 2026","ko":"뮤직뱅크 글로벌 페스티벌 인 재팬","published_after_days":7,"ja_social":"ミューバン 国立"},
+ {"slug":"tga-korea-games","en":"Korean games The Game Awards 2026 trailer","ja":"TGA2026 韓国 ゲーム","zh":"TGA 2026 韓國遊戲","ko":"TGA 2026 한국 게임","published_after_days":3},
+ {"slug":"kfashion-japan","en":"Korean fashion brands haul Seoul","ja":"韓国ファッションブランド ムシンサ","zh":"韓國服飾品牌 聖水 必買","ko":"외국인 K패션 브랜드","published_after_days":45,"ja_social":"ムシンサ ポップアップ"}
 ]
