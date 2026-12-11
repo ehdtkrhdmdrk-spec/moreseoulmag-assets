@@ -11,5 +11,13 @@
   "option_a": "오늘 바로 본다",
   "option_b": "몰아볼 거다"
  },
- "has_video": true
+ "has_video": true,
+ "result": {
+  "media_id": "17921660874508773",
+  "audio_id": "459301646335931",
+  "id": "17921660874508773",
+  "media_audio_type": "MUSIC",
+  "permalink": "https://www.instagram.com/reel/DgyxTXaO89t/"
+ },
+ "published_at": "2026-12-11T12:32:46.792582+09:00"
 }
