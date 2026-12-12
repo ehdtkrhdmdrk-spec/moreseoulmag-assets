@@ -1,5 +1,4 @@
 [
- {"slug":"national-assembly","queries":["National Assembly Proceeding Hall","National Assembly of South Korea","Korean National Assembly building"],"count":3},
- {"slug":"supreme-court-korea","queries":["Supreme Court of Korea","Supreme Court of Korea building"],"count":3},
- {"slug":"constitutional-court-korea","queries":["Constitutional Court of Korea","Constitutional Court Korea building"],"count":2}
+ {"slug":"tokyo-dome","queries":["Tokyo Dome night exterior","Tokyo Dome stadium concert"],"count":3},
+ {"slug":"japan-national-stadium","queries":["Japan National Stadium Tokyo","Japan National Stadium night"],"count":3}
 ]
