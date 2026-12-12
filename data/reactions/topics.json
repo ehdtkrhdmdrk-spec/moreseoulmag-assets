@@ -1,6 +1,4 @@
 [
- {"slug":"jay-avengers","en":"ENHYPEN Jay Chris Evans Chris Hemsworth","ja":"ENHYPEN ジェイ アベンジャーズ","zh":"ENHYPEN JAY 復仇者聯盟 雷神","ko":"엔하이픈 제이 토르 캡틴 아메리카","published_after_days":6,"ja_social":"ジェイ クリヘム"},
- {"slug":"slowly-intensely","en":"Slowly Intensely Netflix Song Hye Kyo","ja":"ソン・ヘギョ コン・ユ Netflix 配信","zh":"宋慧喬 孔劉 Netflix","ko":"천천히 강렬하게 해외 반응","published_after_days":5,"ptt_q":"宋慧喬","ptt_boards":["KoreaDrama"],"ja_social":"ソンヘギョ コンユ"},
- {"slug":"bigbang-tokyodome","en":"BIGBANG 2026 world tour Japan dome","ja":"BIGBANG 東京ドーム","zh":"BIGBANG 日本 巨蛋 演唱會","ko":"빅뱅 도쿄돔 일본 반응","published_after_days":20,"ja_social":"BIGBANG 東京ドーム","ptt_q":"BIGBANG","ptt_boards":["KoreaStar"]},
- {"slug":"mbank-japan-day1","en":"Music Bank in Japan 2026 National Stadium","ja":"ミューバン 国立競技場","zh":"Music Bank 日本 國立競技場","ko":"뮤직뱅크 인 재팬 국립경기장","published_after_days":2,"ja_social":"ミューバン"}
+ {"slug":"tantara-local","en":"Tantara kdrama episode review","ja":"タンタラの詩","zh":"夢響年代","ko":"천천히 강렬하게 일본 반응","published_after_days":3,"ja_social":"タンタラの詩 面白い","ptt_q":"夢響年代","ptt_boards":["KoreaDrama"]},
+ {"slug":"jay-avengers-zh","en":"Jay interview Thor Captain America reaction","ja":"エンハイフン ジェイ インタビュー ソー","zh":"ENHYPEN JAY 雷神索爾 美隊 訪問","ko":"제이 어벤져스 인터뷰","published_after_days":6,"ja_social":"ジェイ アベンジャーズ インタビュー"}
 ]
