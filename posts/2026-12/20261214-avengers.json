@@ -1,0 +1,153 @@
+{
+ "slug": "20261214-avengers",
+ "reel": {
+  "kicker": "개봉 D-2 · 해외 반응은 끝에",
+  "hook": [
+   "미국보다",
+   "이틀 먼저 본다"
+  ],
+  "hook_en": "Korea gets Avengers: Doomsday two days before the US",
+  "hook_photo": "av-poster--marvelkorea.png",
+  "hook_credit": "Marvel Korea",
+  "hook_focus_y": 0.5,
+  "hook_video": {
+   "src": "clips/av-trailer--marvelkorea.mp4",
+   "start": 34.6,
+   "dur": 6.0,
+   "top": 330
+  },
+  "items": [
+   {
+    "no": "12.16",
+    "title": "전 세계 최초 개봉",
+    "sub": "미국은 12.18 · 한국이 이틀 먼저",
+    "en": "World premiere in Korea on Dec 16, US on Dec 18",
+    "photo": "av-poster--marvelkorea.png",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45,
+    "video": {
+     "src": "clips/av-trailer--marvelkorea.mp4",
+     "start": 12.5,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "125만",
+    "title": "개봉 전 예매 125만 장",
+    "sub": "14일 0시 30분 기준 · 예매율 74.4%",
+    "en": "1.25M presale tickets, 74.4% share",
+    "photo": "av-poster--marvelkorea.png",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "역대",
+    "title": "인피니티 워도 넘었다",
+    "sub": "엔드게임(약 230만) 다음 2위 | 인피니티 워 약 122만 제쳐",
+    "en": "Now behind only Endgame in Korean presales",
+    "photo": "av-poster--marvelkorea.png",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45,
+    "video": {
+     "src": "clips/av-trailer--marvelkorea.mp4",
+     "start": 4.0,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "7년 만",
+    "title": "엔드게임 이후 7년",
+    "sub": "루소 형제 연출 · 로다주는 닥터 둠",
+    "en": "First Avengers film in 7 years, RDJ as Doctor Doom",
+    "photo": "av-poster--marvelkorea.png",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45,
+    "video": {
+     "src": "clips/av-trailer--marvelkorea.mp4",
+     "start": 19.0,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "내한",
+    "title": "에반스·헴스워스 왔다",
+    "sub": "12.7 내한 · 마블 수장 케빈 파이기도 함께",
+    "en": "Evans, Hemsworth and Feige visited Seoul on Dec 7",
+    "photo": "av-premiere-arena--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "알고 보기",
+    "title": "150분 · 12세 이상",
+    "sub": "아이맥스 없이 4DX·스크린X·돌비",
+    "en": "150 min, rated 12, no IMAX in Korea",
+    "photo": "av-poster--marvelkorea.png",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45,
+    "video": {
+     "src": "clips/av-trailer--marvelkorea.mp4",
+     "start": 25.0,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "반전",
+    "title": "작년엔 59만 명",
+    "sub": "'마블 위기론' 1년 만에 뒤집기",
+    "en": "Last year a Marvel film stalled at 590K in Korea",
+    "photo": "av-premiere-stage--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "싱가포르 \"왜 한국?\"",
+    "sub": "스트레이츠타임스, 세계 최초 개봉 배경 분석",
+    "en": "Straits Times asks why Korea goes first",
+    "photo": "av-poster--marvelkorea.png",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45,
+    "video": {
+     "src": "clips/av-trailer--marvelkorea.mp4",
+     "start": 28.0,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 \"세계 최속 서울\"",
+    "sub": "오리콘, 개봉 앞둔 서울 열기 보도",
+    "en": "Oricon: Seoul gets the world's fastest release",
+    "photo": "av-poster--marvelkorea.png",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45,
+    "video": {
+     "src": "clips/av-trailer--marvelkorea.mp4",
+     "start": 37.5,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 \"또 역대 최고래\"",
+    "sub": "PTT 게시판 · 기대 반 냉소 반",
+    "en": "Taiwan's PTT: hype mixed with eye-rolls",
+    "photo": "av-hemsworth--marvelkorea.png",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   }
+  ],
+  "outro": [
+   "개봉일에 볼 거야?",
+   "같이 예매할 친구한테 보내기"
+  ],
+  "outro_en": "Send this to your movie buddy"
+ }
+}
