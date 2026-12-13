@@ -1,0 +1,132 @@
+{
+ "slug": "20261214-mbank-tokyo",
+ "reel": {
+  "kicker": "도쿄 이틀 정리 · 해외 반응은 끝에",
+  "hook": [
+   "BTS 상남자를",
+   "도쿄에서 누가?"
+  ],
+  "hook_en": "Who covered BTS 'Boy In Luv' in Tokyo?",
+  "hook_photo": "cortis-2--cortis.jpg",
+  "hook_credit": "CORTIS",
+  "hook_focus_y": 0.3,
+  "items": [
+   {
+    "no": "정답",
+    "title": "코르티스 '상남자'",
+    "sub": "2일차 BTS 커버 무대 · 작년엔 'Mic Drop'",
+    "en": "CORTIS covered BTS 'Boy In Luv' on Day 2",
+    "photo": "cortis-1--cortis.jpg",
+    "credit": "CORTIS",
+    "focus_y": 0.3
+   },
+   {
+    "no": "12.12~13",
+    "title": "도쿄 국립경기장",
+    "sub": "뮤직뱅크 글로벌 페스티벌 인 재팬",
+    "en": "Music Bank Global Festival at Japan National Stadium",
+    "photo": "auto/japan-national-stadium-1--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "25팀",
+    "title": "이틀간 25팀 출연",
+    "sub": "1일차 12팀 · 2일차 13팀",
+    "en": "25 acts over two days",
+    "photo": "mb-aespa-1--aespa.png",
+    "credit": "aespa",
+    "focus_y": 0.3
+   },
+   {
+    "no": "1일차",
+    "title": "에스파 등 12팀",
+    "sub": "에이티즈·라이즈·투어스 | NCT WISH·하츠투하츠 등",
+    "en": "Day 1: aespa, ATEEZ, RIIZE and more",
+    "photo": "mb-aespa-2--aespa.png",
+    "credit": "aespa",
+    "focus_y": 0.35
+   },
+   {
+    "no": "2일차",
+    "title": "스키즈 등 13팀",
+    "sub": "아이브·르세라핌·코르티스 | 보넥도·제베원 등",
+    "en": "Day 2: Stray Kids, IVE, LE SSERAFIM and more",
+    "photo": "cortis-3--cortis.jpg",
+    "credit": "CORTIS",
+    "focus_y": 0.4
+   },
+   {
+    "no": "MC",
+    "title": "김재원 + 사나·장원영",
+    "sub": "12일 사나 · 13일 장원영",
+    "en": "MCs: Kim Jae-won with Sana and Jang Won-young",
+    "photo": "ive-cover--ivestarship.png",
+    "credit": "KBS Kpop",
+    "focus_y": 0.3,
+    "video": {
+     "src": "clips/mb-teaser--kbskpop.mp4",
+     "start": 5.0,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "티켓",
+    "title": "하루 22,000엔",
+    "sub": "이틀권 40,000엔",
+    "en": "Tickets: ¥22,000 a day, ¥40,000 for both",
+    "photo": "auto/japan-national-stadium-1--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.6
+   },
+   {
+    "no": "방송",
+    "title": "KBS2 12.29·30 방송",
+    "sub": "이틀 공연 녹화 중계",
+    "en": "Airs on KBS2 Dec 29–30",
+    "photo": "mb-aespa-1--aespa.png",
+    "credit": "KBS Kpop",
+    "focus_y": 0.35,
+    "video": {
+     "src": "clips/mb-teaser--kbskpop.mp4",
+     "start": 13.0,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 \"또 BTS 커버\"",
+    "sub": "\"Mic Drop 다음 상남자라니\" 유튜브 댓글",
+    "en": "Fans: 'First Mic Drop, now Boy In Luv!'",
+    "photo": "cortis-1--cortis.jpg",
+    "credit": "CORTIS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 \"속속 출국\"",
+    "sub": "Kstyle, 출연진 출국·무대 기대 보도",
+    "en": "Japan: Kstyle covered the stars' arrivals",
+    "photo": "mb-aespa-2--aespa.png",
+    "credit": "aespa",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "홍콩 중계 총정리",
+    "sub": "香港01, MC·출연진·생중계 안내",
+    "en": "Hong Kong: HK01 guide to the lineup and stream",
+    "photo": "cortis-2--cortis.jpg",
+    "credit": "CORTIS",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "갔다면 며칠?",
+   "같은 팀 파는 친구한테 보내기"
+  ],
+  "outro_en": "Send this to your K-pop buddy"
+ }
+}
