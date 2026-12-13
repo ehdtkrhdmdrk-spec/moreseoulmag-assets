@@ -19,6 +19,9 @@ PEOPLE = re.compile(r"(person|people|portrait|face|woman|women|\bman\b|\bmen\b|g
 STOP = {"seoul", "korea", "korean", "the", "and", "store", "shop"}
 
 
+OK_LICENSE = ["cc0", "pdm", "by", "by-sa"]  # commercial reuse + modification allowed
+
+
 def relevant(q, title, tags=()):
     """The query (minus generic place words) must appear as one phrase in the title or in a single tag."""
     words = [w for w in re.findall(r"[a-z0-9]+", q.lower()) if len(w) > 2 and w not in STOP]
