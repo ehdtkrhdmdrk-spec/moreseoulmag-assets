@@ -1,0 +1,99 @@
+{
+ "query": "LNGSHOT",
+ "at": "2026-12-13T20:51:12.722621+09:00",
+ "results": {
+  "music": [
+   {
+    "audio_id": "972903690283729",
+    "duration_in_ms": 168050,
+    "title": "Doll",
+    "cover_artwork_thumbnail_uri": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-1/304856203_3228283880716895_704447749641659814_n.jpg?stp=dst-jpg_s130x130_tt6&_nc_cat=1&ccb=1-7&_nc_sid=68a4df&_nc_ohc=jKsRbErNQOYQ7kNvwHUTVZs&_nc_oc=AdozWN6ejiukkIZYxxMLJNj3iTG3EgPKuL5hZnUfY7cDdRmEPPpNTOFLXinCZi-BB2A&_nc_zt=24&_nc_ht=scontent-iad6-1.xx&edm=AOP_XFkEAAAA&_nc_gid=JnG9J4rhWyHttgQHDdomUw&oh=00_AQVkmUeMXyM7YQdTdcm5DYtZc-8CUW0dMBIKP-3YfKSpGw&oe=6B246B57",
+    "display_artist": "Black Box",
+    "audio_type": "music",
+    "download_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQN_VP9jd-wXoKmH5DOgcEzVrcUsm1oUNRoX105CEXkY4zjLZT36wD2iLjJ9hU2oyAyOHR1_hblBQpB8PuklrgJ6.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=dXQAleA5EY0Q7kNvwHSgWkT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpb19hYWNwXzQ4X2ZyYWdfMl9hdWRpbyIsInhwdl9hc3NldF9pZCI6NzIyMzU2OTY2NzcxNDQwLCJhc3NldF9hZ2VfZGF5cyI6MTc3NSwidmlfdXNlY2FzZV9pZCI6MTA1NjgsImR1cmF0aW9uX3MiOjE2OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_3ahrInEWj-iVCFS7-oHQMX8Iaj-Hpin54jIFuvhC1DN-2cPaRAXSZQTkTywV1falAoOg8Ge0gPmTEkEsH3XDTF-H9Q-UKGchHZ&oh=00_AQWcCNTt8u6MA1RhN9o4YIG3wCOpUMfdNqDg6UCmY-vczQ&oe=6B245990&dl=1"
+   }
+  ],
+  "original_sound": [
+   {
+    "audio_id": "1269587538192219",
+    "duration_in_ms": 19327,
+    "title": "Longshot Podcast-اپیزود سی و دوم -پیرپسر",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQPrOCRcAYoq0AMgxn36Q9BsCobO4mEzzCbmRhSqiWzcgH9R3-0U62FP56KKGlWn9LlvgtGLJuTftcAmtsCd1e5S.mp4?strext=1&_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=5bignqo57gwQ7kNvwGoWtCU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTk3NTQ1NDA3NjUzNDE2NSwiYXNzZXRfYWdlX2RheXMiOjUxMCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uyw4QEikCmu-3sm-cWyOWPdZZ7p2_94fWL3AVsY0IyYukgmYZN48Vqrx_P0SMUgqKLJsNxb_kZ-0S_r9Q1-bp139Ao7dUIdMRoE-nddDZHG5jLiAvhlj-1HpLkNA9JnEmhV-&oh=00_AQUYXkxQzSJgm3CDsuPaJxbDwe59UWgGhfpvrq0Ay2r3oA&oe=6B245625",
+    "ig_username": "longshotpodcast"
+   },
+   {
+    "audio_id": "1532691187981093",
+    "duration_in_ms": 212166,
+    "title": "LongShot “FCOF” full clip of faith",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQMzNJ3LCv1JrRXcgBgh6vyCkAouYEgaXd1zcxjEnk-X9Rwhm2uE02Nn2x8lyYq0_zS7zA7eNYNuL6lqp2ZT3yk-.mp4?strext=1&_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=N5uiQ5d_b1AQ7kNvwF4yWV7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTE2MTI1ODUzOTQ4NDMzNiwiYXNzZXRfYWdlX2RheXMiOjM5NCwidmlfdXNlY2FzZV9pZCI6MTA4MjcsImR1cmF0aW9uX3MiOjIxMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2DUHvYKA-nz1iwvI_VXY8BnfIWaHdzXv14zuQD6Vam0wCS7ssomVv7yrhVu3kM6Tth886CZbYSSREUev4HRjNcBBaYDGZhrCj6M2IA33tWEeU02F91x4D6io-2P6RHmhkxA&oh=00_AQUuQZxjn112461Rie0Xy-YJWZvKXB60Z1BWUFpji_dZfw&oe=6B244EA1",
+    "ig_username": "long.shot602"
+   },
+   {
+    "audio_id": "24803887349286920",
+    "duration_in_ms": 24366,
+    "title": "never let go - lngshot",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m86/AQOrjSn8slrI6BP94-6o8LbtET409b1BIysnf4gbHho3wnX9ASdLgWMM6mGMQhpMZ079K2DdNv5UPWFIwtqAJHhw.mp4?_nc_cat=107&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=zDDigOXRsyAQ7kNvwHI4S8d&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTc5MjAxMjY0NTgyNDk0NDYsImFzc2V0X2FnZV9kYXlzIjozMTksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux3I-6pnuMwNEypJcNzA_RT7DRwTD_50onxN6Mnn0JHcSlGFe77HZn3CaXk834_KqnO2O-Z1SXBDvNFaKJFkVrB-jtfEdVvFX8gzNhGPj6bV8ktLGY4J_N3hvy6HoLtcpcjm&oh=00_AQVgzNO-w5eBwZn55-ybCZhHkhs50SJCZKR3EXyxmwQAnA&oe=6B204FB7",
+    "ig_username": "jjeonginflimz"
+   },
+   {
+    "audio_id": "24942891645388065",
+    "duration_in_ms": 20617,
+    "title": "LNGSHOT weverse live 251226",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQMdqFuuI5n1MARPFYvXPiI-_TMvlau1CFHjMzpYafkz5ECpFgbzyyDPfTNfJo6urAyapxJ2HLbD8DpEn6k93eVF.mp4?strext=1&_nc_cat=102&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=ptkL3re6OTsQ7kNvwFGZ1yy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTM3ODExMDQwMDUzNTI1NywiYXNzZXRfYWdlX2RheXMiOjM1MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9c1deFzowQtMZ7S_uz6Rwh0uEpm-GRQ5WS2mCWIaKSFD0dBS17BC72YE7aW3q_8im-cKyoCsbJwHtyawO6o4X7g0S4ZfvcYgyyYtWgETJ1xewlkrK1w7kebl2XG3wcNVlPj&oh=00_AQUIcmZhN7n35yxMHXCumZ89cRI6xGA8cuYfTDfVioPgVA&oe=6B244654",
+    "ig_username": "khoolofficial"
+   },
+   {
+    "audio_id": "25078513918516513",
+    "duration_in_ms": 131017,
+    "title": "My WOOJIN from LNGSHOT",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQOgfgucpVMvIpVGOxA8q5J3dAaxSOKDYp6HnGf9mCgujck6S2QGnkIq2oiZjfVVpHJIIbrYCPZa3i7Kv1JyqfkF.mp4?strext=1&_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=kDARfJ8kQ6sQ7kNvwFVLFE-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6ODg2OTM3NzMzODc2NjU2LCJhc3NldF9hZ2VfZGF5cyI6MzUxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_0pZt-2iOXISgED3Exr_2yL0dXcurp8cwO4ivongPVI3V-MmdoYYBA0hiyHZxCNiv7xXikd0MCnFF8YW3ePPUZErYv1Qmd5TS4gI2Wqa-zcFArsEosoic1loAS5Xz9-oh9d&oh=00_AQUF9MxsCyalGTW3RnJNgCm2F7cAL01wRtK6KPlpn4BGYw&oe=6B24529D",
+    "ig_username": "khoolofficial"
+   },
+   {
+    "audio_id": "25145130091826958",
+    "duration_in_ms": 122283,
+    "title": "JAY PARK x LNGSHOT",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m86/AQMTNKMlLekouqi-M54no_f0TD-DAq6Pu82Ko5VEcjlo4ez1Chl9V0zSNNamrsvDHibUKTslmTndEaxb8CN7wins.mp4?_nc_cat=101&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=vDPI5i0i1pUQ7kNvwFuji2d&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTc5MDk2MTk3NzEyOTgyNTMsImFzc2V0X2FnZV9kYXlzIjozMjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMjIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9dXMoEMIv1HhMn108g28kGZAXEGs-lwmpeD2XqiKA2JSKPB3uK4jazse_AmQxvi8GoQHDR63peaWIxoPiZuDPD_TFGL9EgqjOTxuntnFdfEQXDhaJ3DNGU5DQEB_Er6hsrW&oh=00_AQXMbMCojPUKwUXBG1u-EdHlYrLxEuPump8OllKSiNiydw&oe=6B205A6D",
+    "ig_username": "khoolofficial"
+   },
+   {
+    "audio_id": "25230730979919592",
+    "duration_in_ms": 13913,
+    "title": "Longshot Podcast-بامداد خمار-قسمت دهم",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQOb-b_8Z-A2zjaVTJQQ7p24AP00Wq1vC_d0pBSlAqUGjxF5a4mjc7VJZ3UrD4wQa1oQKRG5tYVEZQCB5s_HIsy6.mp4?strext=1&_nc_cat=100&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=mjuSSjHVmxYQ7kNvwF24SBV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6NjM3ODE1NzI2MDE5NTU1LCJhc3NldF9hZ2VfZGF5cyI6MzYyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2l7mDeaKTCip-lYzAFZxH15Z6XiBZF4LypZNL_lFpsqND23e1u8a7cLexsuO5-vwIWQD0DYtL7A3FyuJuSyvuYi3H-47YULY7wUaiD7e7n9rHDHtuY59kFJxOSuMe013Csj&oh=00_AQU12RhC6H89NIJXYlrFaFcOGEPa6cH6M0-FsbJDltPJWw&oe=6B24751E",
+    "ig_username": "longshotpodcast"
+   },
+   {
+    "audio_id": "25244170311920946",
+    "duration_in_ms": 131666,
+    "title": "LNGSHOT LOUIS",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQP4Z6ROjhUwEAo3EnIG12yk4GrQXTNjzxP7dAs-2Gj4a7qyovBEEk_IdpNRhDwfBtai-um_E762Z2SReywofXgp.mp4?strext=1&_nc_cat=110&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=DcqTLRSS5iwQ7kNvwF9scnC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTM5OTI3NDc2ODI2Mzk2OCwiYXNzZXRfYWdlX2RheXMiOjM0OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEzMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7odiyB9nejtYWRmnViVFK_WDrCj9opYXh-SVA2cixBwRM1dt9Np5qHyn2yGg5EgYNbB4jvmaPL_8ZCsO4iTWU0lFtIL_JAyTjdilf1zqGArEugynYHD21jbguM8iU1SiYvy&oh=00_AQUUM4x3JyyW-7FZfN6whNHQNLPJnKv7V_6MMirIU8ZCAA&oe=6B2459FC",
+    "ig_username": "khoolofficial"
+   },
+   {
+    "audio_id": "25340096435640056",
+    "duration_in_ms": 15400,
+    "title": "Saucin - lngshot",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad6-1.xx.fbcdn.net/o1/v/t2/f2/m86/AQN1MS6aITCcPern9hor8S6qEq2b_x1cwFQ7zEFacEFGBWGPYtYJ_TSjV-6TGLsWOD2nI6oOc14xzDcDtZrB878.mp4?_nc_cat=109&_nc_sid=ef5aa3&_nc_ht=video-iad6-1.xx.fbcdn.net&_nc_ohc=E10eky9OSvcQ7kNvwEGU_uK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTcwNjQyODQxNDA5NTcwMSwiYXNzZXRfYWdlX2RheXMiOjM1OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7zdi5k2hkcE65rlWlDrwTt-ktdIosnx0uS3BbXIKtmxQXISR6xHQcK_x8v941JLC9fbQBo6-pPPFLilgrVSGcfQyDeh7LNiQyOtzI_pD6n0vq_C9cBdHwLlt_-lHa_4n9h2&oh=00_AQV8bEqzWi9gvzVcbahW7ZgPusLF-uf7MeX80BGbdJ304Q&oe=6B204B3F",
+    "ig_username": "lacoreepourlesboomers"
+   },
+   {
+    "audio_id": "25527924563492899",
+    "duration_in_ms": 14866,
+    "title": "Longshot Podcast-محکوم-قسمت نهم",
+    "audio_type": "original_sound",
+    "download_url": "https://video-iad3-1.xx.fbcdn.net/o1/v/t2/f2/m69/AQMdO-zfA0uj09aF3CGU6tD63m7UJWOmezlw59rybec97q6E4dACd2JVrhpEjmDPsSLg30Ijwe-ka7Mrs2vM6oWi.mp4?strext=1&_nc_cat=104&_nc_sid=ef5aa3&_nc_ht=video-iad3-1.xx.fbcdn.net&_nc_ohc=jfDTraPMEK0Q7kNvwFCUdOw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5WSV9VU0VDQVNFX1BST0RVQ1RfVFlQRS4uQzMuMC5wcm9ncmVzc2l2ZV9hdWRpbyIsInhwdl9hc3NldF9pZCI6MTUyMTQ3MjAwMjQyMTAzOSwiYXNzZXRfYWdlX2RheXMiOjQwOSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=1WwE89QHWFjQs9RdiAe8hg&edm=AOP_XFkEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2QX5IwtQOaTNAkhYRG1FtDOfUhJ9IqeOx5SsIZowezHSL82cORXTCO6sTW9DuRgETxv9CaayJWS8QRKtOqvNo1Y4AMQQhq0egpFC4wpBtC4Hfgaog9BjTWjEWOHaEE7WgL5&oh=00_AQXfz4sQvcbgJSEcidYQ4OenhsiRRgsnpyDSMqbIunpchw&oe=6B246D8E",
+    "ig_username": "longshotpodcast"
+   }
+  ]
+ }
+}
