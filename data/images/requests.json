@@ -1,4 +1,7 @@
 [
  {"slug":"tokyo-dome","queries":["Tokyo Dome night exterior","Tokyo Dome stadium concert"],"count":3},
- {"slug":"japan-national-stadium","queries":["Japan National Stadium Tokyo","Japan National Stadium night"],"count":3}
+ {"slug":"japan-national-stadium","queries":["Japan National Stadium Tokyo","Japan National Stadium night"],"count":3},
+ {"slug":"wedding-flowers","queries":["wedding bouquet white flowers","wedding ceremony hall flowers"],"count":4},
+ {"slug":"movie-theater","queries":["cinema auditorium red seats","movie theater screen"],"count":3},
+ {"slug":"concert-lights","queries":["concert stage lights crowd","concert light show arena"],"count":4}
 ]
