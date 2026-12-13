@@ -1,0 +1,129 @@
+{
+ "slug": "20261214-bigbang",
+ "reel": {
+  "kicker": "도쿄돔 첫날 · 해외 반응은 끝에",
+  "hook": [
+   "9년 만의 일본 돔",
+   "뭐가 달라졌나"
+  ],
+  "hook_en": "BIGBANG back at Tokyo Dome after 9 years",
+  "hook_photo": "bb-gd--bigbang.png",
+  "hook_credit": "BIGBANG",
+  "hook_focus_y": 0.4,
+  "items": [
+   {
+    "no": "12.13",
+    "title": "도쿄돔 사흘 공연",
+    "sub": "13·14·15일 · 20주년 월드투어",
+    "en": "Tokyo Dome Dec 13–15, 20th anniversary tour",
+    "photo": "bb-giiirip--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4,
+    "video": {
+     "src": "clips/bb-station--avex.mp4",
+     "start": 6.0,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "9년 만",
+    "title": "2017년 이후 첫 돔",
+    "sub": "'LAST DANCE' 투어 이후 약 9년",
+    "en": "First Japan dome tour in about 9 years",
+    "photo": "bb-daesung--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4
+   },
+   {
+    "no": "15만",
+    "title": "오사카 3회 매진",
+    "sub": "11.27~29 교세라 돔 · 투어 시작",
+    "en": "Osaka: 3 shows, 150K, sold out",
+    "photo": "bb-taeyang--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4
+   },
+   {
+    "no": "일정",
+    "title": "4개 도시 10회",
+    "sub": "오사카 → 나고야 → 도쿄 | 후쿠오카 12.26~27로 마무리",
+    "en": "Osaka, Nagoya, Tokyo, Fukuoka — 10 shows",
+    "photo": "bb-daesung--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4
+   },
+   {
+    "no": "세트",
+    "title": "절반이 일본어 곡",
+    "sub": "일본 곡 '声をきかせて'도 넣어",
+    "en": "Half the setlist in Japanese",
+    "photo": "bb-gd--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4,
+    "video": {
+     "src": "clips/bb-station--avex.mp4",
+     "start": 14.5,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "신곡",
+    "title": "'GiiiRIP' 첫 공개",
+    "sub": "11.25 필름 공개 → 투어서 첫 무대",
+    "en": "New song 'GiiiRIP' debuted on tour",
+    "photo": "bb-giiirip--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4
+   },
+   {
+    "no": "20주년",
+    "title": "\"끝 아닌 새 시작\"",
+    "sub": "20주년 투어 무대 멤버 소감 (번역)",
+    "en": "\"20 years is a new start, not the end\"",
+    "photo": "bb-taeyang--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4,
+    "video": {
+     "src": "clips/bb-station--avex.mp4",
+     "start": 2.0,
+     "dur": 4.0,
+     "top": 330
+    }
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 \"도쿄돔 Day1\"",
+    "sub": "X 현장 후기 ♥783 · RT 61",
+    "en": "Japan: Day 1 posts flood X",
+    "photo": "bb-daesung--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 4회 편성",
+    "sub": "COOL-STYLE 보도 · 20주년 투어 대만 공연",
+    "en": "Taiwan: 4 shows on the 20th anniversary tour",
+    "photo": "bb-gd--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "미국 LA 추가",
+    "sub": "TicketNews · 소파이 스타디움 공연 추가",
+    "en": "US: LA SoFi Stadium date added",
+    "photo": "bb-taeyang--bigbang.png",
+    "credit": "BIGBANG",
+    "focus_y": 0.4
+   }
+  ],
+  "outro": [
+   "다시 듣고 싶은 곡은?",
+   "빅뱅 시절 친구한테 보내기"
+  ],
+  "outro_en": "Send this to your BIGBANG-era friend"
+ }
+}
