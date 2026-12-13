@@ -1,0 +1,295 @@
+{
+ "slug": "20261214-yearend-stages",
+ "category": "K-POP",
+ "seed": 14,
+ "credit": "Source: KBS 공식 홈페이지(톱스타뉴스 인용)·SBS 공식 발표(조이뉴스24·텐아시아·스페셜타임스)·music-bank.jp · 해외: 香港01·Goal.com 재팬·Soompi·KKday · 사진: IVE·aespa·CORTIS 공식 SNS, Wikimedia Commons",
+ "cover": {
+  "ko": {
+   "headline": "연말 무대 볼 거면\n저장",
+   "summary": "12월 남은 K-POP 무대, 날짜·MC·출연진 한 장 정리 · 해외 반응은 마지막 장에 →",
+   "photo": "ive-cover--ivestarship.png",
+   "photo_credit": "IVE 공식 SNS",
+   "focus_y": 0.3,
+   "reaction": true,
+   "reaction_label": "해외 반응은 마지막 장에 →"
+  }
+ },
+ "details": [
+  {
+   "no": "01",
+   "title": "12/18(금) KBS 가요대축제",
+   "body": [
+    [
+     "언제",
+     "12/18(금) 오후 7시 · KBS2 생방송"
+    ],
+    [
+     "어디",
+     "서울 강서구 KBS아레나"
+    ],
+    [
+     "MC",
+     "추영우·이즈나 방지민 · 두 사람 스페셜 무대도"
+    ],
+    [
+     "출연",
+     "KBS 공식 홈페이지 기준 28팀"
+    ]
+   ],
+   "photo": "auto/japan-national-stadium-1--commons.jpg",
+   "photo_credit": "Wikimedia Commons",
+   "focus_y": 0.5,
+   "tip_label": "참고",
+   "tip": "뮤뱅 도쿄 공연(12/12~13)은 12/29·30 KBS2에서 따로 방송"
+  },
+  {
+   "no": "02",
+   "title": "12/24~25 SBS 가요대전",
+   "body": [
+    [
+     "언제",
+     "12/24(목)·25(금) · 30주년, 처음으로 이틀 개최"
+    ],
+    [
+     "어디",
+     "경기 고양 일산 킨텍스"
+    ],
+    [
+     "MC",
+     "24일 연준·안유진·성찬 | 25일 지수·운학·신유"
+    ],
+    [
+     "출연",
+     "이틀 합쳐 44팀"
+    ]
+   ],
+   "photo": "ive-cover--ivestarship.png",
+   "photo_credit": "IVE 공식 SNS",
+   "focus_y": 0.35,
+   "tip_label": "포인트",
+   "tip": "안유진은 5년 연속 MC · 지수는 연말 가요 축제 MC가 처음"
+  },
+  {
+   "no": "03",
+   "title": "날짜별 누가 나와?",
+   "body": [
+    [
+     "12/24",
+     "보아·유노윤호·나연·NCT 127·아이브 등"
+    ],
+    [
+     "12/25",
+     "샤이니·씨엘·티아라·스키즈·에이티즈·베이비몬스터 등"
+    ],
+    [
+     "12/29~30",
+     "KBS2 뮤뱅 도쿄 녹화 방송 (25팀)"
+    ],
+    [
+     "12/31",
+     "MBC 가요대제전 · 올해 일정·출연진은 발표 전"
+    ]
+   ],
+   "photo": "cortis-1--cortis.jpg",
+   "photo_credit": "CORTIS 공식 SNS",
+   "focus_y": 0.35,
+   "tip_label": "한 줄 요약",
+   "tip": "18일 KBS → 24·25일 SBS → 29·30일 뮤뱅 도쿄 → 31일 MBC"
+  },
+  {
+   "no": "해외 반응",
+   "title": "해외는 이렇게 봤어요",
+   "body": [
+    {
+     "quote": "가요대축제 출연진·MC·중계 시간 총정리",
+     "cc": "HK",
+     "who": "香港01 보도"
+    },
+    {
+     "quote": "뮤직뱅크 도쿄, 일본에서는 언제 어디서 볼 수 있나",
+     "cc": "JP",
+     "who": "Goal.com 재팬 안내 기사"
+    },
+    {
+     "quote": "30주년 가요대전, 사상 처음 이틀 동안 열린다",
+     "cc": "EN",
+     "who": "Soompi 보도"
+    },
+    {
+     "quote": "크리스마스에 가요대전 보러 서울 가는 법",
+     "cc": "EN",
+     "who": "KKday 여행 가이드"
+    }
+   ],
+   "photo": "mb-aespa-1--aespa.png",
+   "photo_credit": "aespa 공식 SNS",
+   "focus_y": 0.35,
+   "tip_label": "인사이트",
+   "tip": "해외 매체는 출연진보다 '어디서·어떻게 보나' 안내가 많아요"
+  },
+  {
+   "title": "제일 기다리는 날은?",
+   "body": [
+    [
+     "COMMENT",
+     "1 = 18일 KBS / 2 = 24일 SBS / 3 = 25일 SBS"
+    ],
+    [
+     "SEND",
+     "연말에 같이 볼 덕메한테 보내기"
+    ],
+    [
+     "SAVE",
+     "무대 날 헷갈리지 않게 저장"
+    ],
+    [
+     "FOLLOW",
+     "K이슈의 해외 반응까지, 팔로우하면 매일"
+    ]
+   ],
+   "photo": "cortis-2--cortis.jpg",
+   "photo_credit": "CORTIS 공식 SNS",
+   "focus_y": 0.35
+  }
+ ],
+ "global": {
+  "en": [
+   {
+    "title": "K-pop year-end stages in December",
+    "body": [
+     [
+      "Dec 18",
+      "KBS Song Festival, 7PM KST, KBS Arena, live on KBS2. MCs Chu Young-woo & Bang Ji-min. 28 acts."
+     ],
+     [
+      "Dec 24–25",
+      "SBS Gayo Daejeon at KINTEX, two days for the first time (30th edition). 44 acts."
+     ],
+     [
+      "MCs",
+      "Dec 24: Yeonjun, An Yu-jin, Sungchan | Dec 25: Jisoo, Woonhak, Shinyu"
+     ]
+    ],
+    "photo": "ive-cover--ivestarship.png",
+    "photo_credit": "IVE official",
+    "focus_y": 0.35,
+    "tip_label": "SAVE THIS",
+    "tip": "Dec 18 KBS → Dec 24–25 SBS → Dec 29–30 Music Bank Tokyo on KBS2"
+   },
+   {
+    "title": "Who's on which day",
+    "body": [
+     [
+      "Dec 24",
+      "BoA, U-Know Yunho, Nayeon, NCT 127, IVE and more"
+     ],
+     [
+      "Dec 25",
+      "SHINee, CL, T-ara, Stray Kids, ATEEZ, BABYMONSTER and more"
+     ],
+     [
+      "Dec 31",
+      "MBC Gayo Daejejeon | date and lineup not announced yet"
+     ]
+    ],
+    "photo": "cortis-1--cortis.jpg",
+    "photo_credit": "CORTIS official",
+    "focus_y": 0.35,
+    "tip_label": "SEND",
+    "tip": "Send this to the friend you'll watch with"
+   }
+  ],
+  "ja": [
+   {
+    "title": "12月の年末K-POPステージ",
+    "body": [
+     [
+      "12/18",
+      "KBS歌謡祭 | 19時・KBSアリーナ・KBS2生放送 | MC チュ・ヨンウ、パン・ジミン"
+     ],
+     [
+      "12/24〜25",
+      "SBS歌謡大典 | 一山KINTEX・30周年で初の2日開催 | 計44組"
+     ],
+     [
+      "MC",
+      "24日 ヨンジュン・アン・ユジン・ソンチャン | 25日 ジス・ウナク・シンユ"
+     ]
+    ],
+    "photo": "ive-cover--ivestarship.png",
+    "photo_credit": "IVE 公式",
+    "focus_y": 0.35,
+    "tip_label": "保存",
+    "tip": "18日KBS → 24・25日SBS → 29・30日ミュバン東京放送"
+   },
+   {
+    "title": "日付別の出演者",
+    "body": [
+     [
+      "12/24",
+      "BoA・ユンホ・ナヨン | NCT 127・IVE など"
+     ],
+     [
+      "12/25",
+      "SHINee・CL・T-ARA | Stray Kids・ATEEZ・BABYMONSTER など"
+     ],
+     [
+      "12/31",
+      "MBC歌謡大祭典 | 日程・出演者は未発表"
+     ]
+    ],
+    "photo": "cortis-1--cortis.jpg",
+    "photo_credit": "CORTIS 公式",
+    "focus_y": 0.35,
+    "tip_label": "送る",
+    "tip": "一緒に見る友達に送ってね"
+   }
+  ],
+  "zh": [
+   {
+    "title": "12月韓國年末打歌舞台",
+    "body": [
+     [
+      "12/18",
+      "KBS歌謠大祝祭 | 晚上7點・KBS Arena・KBS2直播 | MC 秋泳宇、方智旼"
+     ],
+     [
+      "12/24〜25",
+      "SBS歌謠大戰 | 一山KINTEX・30週年首度連辦兩天 | 共44組"
+     ],
+     [
+      "MC",
+      "24日 然竣・安俞真・成燦 | 25日 智秀・雲鶴・信宥"
+     ]
+    ],
+    "photo": "ive-cover--ivestarship.png",
+    "photo_credit": "IVE 官方",
+    "focus_y": 0.35,
+    "tip_label": "收藏",
+    "tip": "18日KBS → 24・25日SBS → 29・30日音銀東京播出"
+   },
+   {
+    "title": "每天有誰出演",
+    "body": [
+     [
+      "12/24",
+      "BoA・允浩・娜璉 | NCT 127・IVE 等"
+     ],
+     [
+      "12/25",
+      "SHINee・CL・T-ARA | Stray Kids・ATEEZ・BABYMONSTER 等"
+     ],
+     [
+      "12/31",
+      "MBC歌謠大祭典 | 日期與陣容尚未公布"
+     ]
+    ],
+    "photo": "cortis-1--cortis.jpg",
+    "photo_credit": "CORTIS 官方",
+    "focus_y": 0.35,
+    "tip_label": "分享",
+    "tip": "傳給要一起看的朋友"
+   }
+  ]
+ }
+}
