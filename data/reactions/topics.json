@@ -1,8 +1,5 @@
 [
- {"slug":"hajungwoo-wedding","en":"Ha Jung-woo Cha Jung-won wedding","ja":"ハ・ジョンウ チャ・ジョンウォン 結婚","zh":"河正宇 車貞媛 婚禮","ko":"하정우 차정원 결혼 해외반응","published_after_days":7,"ja_social":"ハジョンウ 結婚"},
- {"slug":"cortis-mbank-day2","en":"CORTIS Boy In Luv cover Music Bank Japan","ja":"CORTIS 상남자 カバー ミュージックバンク","zh":"CORTIS 音樂銀行 日本 翻跳","ko":"코르티스 상남자 커버","published_after_days":3,"ja_social":"CORTIS 상남자 ミュバン"},
- {"slug":"bigbang-dome-day1","en":"BIGBANG Tokyo Dome 2026 concert","ja":"BIGBANG 東京ドーム 2026","zh":"BIGBANG 東京巨蛋 2026","ko":"빅뱅 도쿄돔 직캠","published_after_days":7,"ja_social":"BIGBANG 東京ドーム"},
- {"slug":"lngshot-popup","en":"LNGSHOT winter pop-up Musinsa","ja":"LNGSHOT ポップアップ 無信社","zh":"LNGSHOT 快閃店","ko":"롱샷 팝업","published_after_days":7,"ja_social":"LNGSHOT ポップアップ"},
- {"slug":"slowly-intensely-weekend","en":"Slowly Intensely Netflix kdrama review","ja":"ゆっくり強烈に ソン・ヘギョ コン・ユ 感想","zh":"慢慢地 強烈地 宋慧喬 孔劉","ko":"천천히 강렬하게 해외반응","published_after_days":4,"ja_social":"タンタラの詩","ptt_q":"夢響年代","ptt_boards":["KoreaDrama"]},
- {"slug":"avengers-kr-early","en":"Avengers Doomsday Korea early release Robert Downey Evans Seoul","ja":"アベンジャーズ ドゥームズデイ 韓国 先行公開","zh":"復仇者聯盟 末日 南韓 搶先上映","ko":"어벤져스 둠스데이 해외반응","published_after_days":6}
+ {"slug":"cortis-mbank-day2b","en":"CORTIS Music Bank Japan 2026","ja":"コルティス ミュバン 国立","zh":"CORTIS 音樂銀行 東京","ko":"코르티스 뮤뱅 도쿄","published_after_days":2,"ja_social":"CORTIS ミュバン"},
+ {"slug":"bigbang-dome-day1b","en":"BIGBANG Tokyo Dome day 1 fancam","ja":"ビッグバン 東京ドーム 初日","zh":"BIGBANG 大蛋 東京","ko":"빅뱅 도쿄돔 첫날","published_after_days":2,"ja_social":"ビッグバン ドーム 最高"},
+ {"slug":"mbank-day2-all","en":"Music Bank Global Festival Japan day 2 2026","ja":"ミュージックバンク 国立競技場 2日目","zh":"音樂銀行 日本 2026","ko":"뮤직뱅크 일본 2일차","published_after_days":2,"ja_social":"ミュバン 国立"}
 ]
