@@ -12,5 +12,13 @@
  "poll": {
   "option_a": "1일차",
   "option_b": "2일차"
- }
+ },
+ "result": {
+  "media_id": "17980369194171615",
+  "audio_id": "2370628820359785",
+  "id": "17980369194171615",
+  "media_audio_type": "MUSIC",
+  "permalink": "https://www.instagram.com/reel/Dg7dgIshl0D/"
+ },
+ "published_at": "2026-12-14T21:33:05.107781+09:00"
 }
