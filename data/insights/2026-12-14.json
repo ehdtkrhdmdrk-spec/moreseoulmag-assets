@@ -1,6 +1,63 @@
 {
- "collected_at": "2026-12-14T11:29:14.150392+09:00",
+ "collected_at": "2026-12-14T20:33:42.654068+09:00",
  "posts": [
+  {
+   "id": "18081179015758159",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "FEED",
+   "media_type": "CAROUSEL_ALBUM",
+   "permalink": "https://www.instagram.com/p/Dg7TVVUE8ay/",
+   "timestamp": "2026-12-14T11:03:26+0000",
+   "poll": {
+    "poll_attachment": null
+   },
+   "kst": "2026-12-14T20:03:26+09:00",
+   "format": "카드",
+   "slot": "20시",
+   "first_line": "",
+   "first_len": 0,
+   "insights": {
+    "reach": 3,
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "follows": 0,
+    "profile_visits": 0
+   }
+  },
+  {
+   "id": "18087730190717540",
+   "caption": "열 번째 겨울에 결혼한 두 사람💍\n\n배우 하정우와 차정원이 13일 서울의 한 호텔에서 비공개로 결혼식을 올렸습니다. 청첩장에는 '열 번째 함께 맞이하는 겨울'이라는 문구가 적혀 화제가 됐는데요. 사회는 김남길·주지훈이 함께 맡았어요.\n\n일본·대만 매체도 당일 웨딩 화보와 하객 라인업을 빠르게 전했어요.\n\n▪️ 2020년 인연 → 2월 열애 공개 → 10월 결혼 발표\n▪️ 사회: 김남길·주지훈 · 축가: 성시경·잔나비\n▪️ 하객에게 사진·영상 SNS 게시 자제 요청\n▪️ 청첩장 본명: 김성훈·차미영\n\nHa Jung-woo and Cha Jung-won tie the knot on their 10th winter together\n📷 하정우·차정원 SNS\n#하정우 #차정원 #ハジョンウ #河正宇",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/Dg6fsbvsECC/",
+   "timestamp": "2026-12-14T03:32:53+0000",
+   "poll": {
+    "poll_attachment": null
+   },
+   "kst": "2026-12-14T12:32:53+09:00",
+   "format": "릴스",
+   "slot": "12시",
+   "first_line": "열 번째 겨울에 결혼한 두 사람💍",
+   "first_len": 18,
+   "insights": {
+    "reach": 206,
+    "views": 226,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 5073,
+    "ig_reels_video_view_total_time": 1065386
+   }
+  },
   {
    "id": "18096318542678125",
    "caption": "9년 만에 일본 돔에 선 빅뱅\n\n빅뱅이 13일부터 사흘간 도쿄돔에서 20주년 월드투어 공연을 열고 있습니다. 2017년 'LAST DANCE' 이후 약 9년 만의 일본 돔 투어인데요. 먼저 열린 오사카 3회 공연은 15만 석이 모두 팔렸어요.\n\n일본 X에는 'Day1' 후기가 쏟아졌고, 대만·미국 LA 공연 소식도 이어지고 있어요.\n\n▪️ 도쿄돔: 12/13~15\n▪️ 일정: 오사카 → 나고야 → 도쿄 → 후쿠오카(12/26~27), 4개 도시 10회\n▪️ 오사카 교세라돔 3회 15만 명 매진\n▪️ 신곡 'GiiiRIP' 투어에서 첫 공개\n\nBIGBANG back at Tokyo Dome after 9 years\n📷🎥 BIGBANG · avex\n#빅뱅 #BIGBANG #東京ドーム #ビッグバン",
@@ -26,15 +83,15 @@
    "first_line": "9년 만에 일본 돔에 선 빅뱅",
    "first_len": 16,
    "insights": {
-    "reach": 135,
-    "views": 141,
+    "reach": 182,
+    "views": 191,
     "likes": 1,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 6571,
-    "ig_reels_video_view_total_time": 887118
+    "ig_reels_avg_watch_time": 6814,
+    "ig_reels_video_view_total_time": 1219744
    }
   },
   {
