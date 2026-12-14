@@ -12,5 +12,13 @@
  "poll": {
   "option_a": "하루하루",
   "option_b": "뱅뱅뱅"
- }
+ },
+ "result": {
+  "media_id": "18096318542678125",
+  "audio_id": "2387834618643651",
+  "id": "18096318542678125",
+  "media_audio_type": "MUSIC",
+  "permalink": "https://www.instagram.com/reel/Dg6M1eCqN_-/"
+ },
+ "published_at": "2026-12-14T09:48:22.553730+09:00"
 }
