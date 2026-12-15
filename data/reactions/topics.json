@@ -1,9 +1,61 @@
 [
- {"slug":"iu-stranger","en":"IU Stranger trailer comeback","ja":"IU Stranger カムバック アルバム","zh":"IU Stranger 回歸 專輯","ko":"아이유 Stranger 컴백","published_after_days":5,"ja_social":"IU カムバ","ptt_q":"IU","ptt_boards":["KoreaStar"]},
- {"slug":"bts-japan-stadium","en":"BTS Japan National Stadium 7 shows ARIRANG","ja":"BTS 国立競技場 7公演","zh":"BTS 國立競技場 7場","ko":"방탄 일본 국립경기장","published_after_days":2,"ja_social":"BTS 国立 当たりますように","ptt_q":"BTS","ptt_boards":["KoreaStar"]},
- {"slug":"lisa-bape","en":"BAPE LISA collection","ja":"BAPE LISA コラボ","zh":"BAPE LISA 聯名","ko":"베이프 리사","published_after_days":5,"ja_social":"BAPE LISA"},
- {"slug":"musinsa-tokyo","en":"Musinsa Tokyo Shibuya popup K-fashion","ja":"ムシンサ 渋谷 ポップアップ","zh":"Musinsa 東京 快閃店 韓國時尚","ko":"무신사 도쿄 팝업","published_after_days":21,"ja_social":"MUSINSA 渋谷"},
- {"slug":"tantara-part2","en":"Slowly but Intensely Netflix kdrama review","ja":"タンタラの詩 感想","zh":"夢響年代 宋慧喬 孔劉","ko":"천천히 강렬하게 파트2","published_after_days":5,"ja_social":"タンタラの詩","ptt_q":"夢響年代","ptt_boards":["KoreaDrama"]},
- {"slug":"avengers-first-reactions","en":"Avengers Doomsday first reactions","ja":"アベンジャーズ ドゥームズデイ 感想 最速","zh":"復仇者聯盟 末日 首波評價","ko":"어벤져스 둠스데이 첫 반응","published_after_days":2,"ja_social":"ドゥームズデイ 感想"},
- {"slug":"crimecity5","en":"The Roundup 5 trailer Ma Dong-seok","ja":"犯罪都市5 マ・ドンソク 予告","zh":"犯罪都市5 馬東石 預告","ko":"범죄도시5 예고편","published_after_days":3}
+ {
+  "slug": "jeonghan-yamada",
+  "en": "Jeonghan Yamada Ryosuke Afterglow",
+  "ja": "ジョンハン 山田涼介 Afterglow",
+  "zh": "淨漢 山田涼介 Afterglow",
+  "ko": "정한 야마다 료스케 Afterglow",
+  "published_after_days": 3,
+  "ja_social": "山田涼介 ジョンハン",
+  "ptt_q": "淨漢",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "avengers-doomsday-kr",
+  "en": "Avengers Doomsday Korea advance ticket record",
+  "ja": "アベンジャーズ ドゥームズデイ 韓国 前売り",
+  "zh": "復仇者聯盟 毀滅博士 韓國 預售",
+  "ko": "어벤져스 둠스데이 예매",
+  "published_after_days": 4,
+  "ja_social": "アベンジャーズ ドゥームズデイ",
+  "ptt_q": "復仇者聯盟",
+  "ptt_boards": [
+   "movie"
+  ]
+ },
+ {
+  "slug": "hybe-lightstick-popup",
+  "en": "HYBE light stick pop-up store Seoul",
+  "ja": "HYBE ペンライト ポップアップ ソウル",
+  "zh": "HYBE 應援棒 快閃 首爾",
+  "ko": "하이브 응원봉 팝업",
+  "published_after_days": 14
+ },
+ {
+  "slug": "goding-cop",
+  "en": "High School Cop Yoon Kyung-ho Kim Hye-yoon trailer",
+  "ja": "ユン・ギョンホ キム・ヘユン 高校刑事",
+  "zh": "尹景鎬 金惠奫 高中刑警",
+  "ko": "고딩형사 윤경호 김혜윤",
+  "published_after_days": 14
+ },
+ {
+  "slug": "cortis-martin-ysl",
+  "en": "CORTIS Martin Saint Laurent Beijing",
+  "ja": "CORTIS マーティン サンローラン 北京",
+  "zh": "CORTIS Martin 聖羅蘭 北京",
+  "ko": "코르티스 마틴 생로랑",
+  "published_after_days": 4,
+  "ja_social": "CORTIS マーティン"
+ },
+ {
+  "slug": "oliveyoung-sephora",
+  "en": "Olive Young Sephora advent calendar K-beauty",
+  "ja": "オリーブヤング セフォラ 韓国コスメ",
+  "zh": "Olive Young 韓國美妝 聖誕",
+  "ko": "올리브영 세포라",
+  "published_after_days": 30
+ }
 ]
