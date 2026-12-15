@@ -1,0 +1,111 @@
+{
+ "slug": "20261215-iu",
+ "reel": {
+  "kicker": "컴백 타임라인 · 해외 반응은 끝에",
+  "hook": [
+   "3300만 인스타",
+   "왜 비웠을까"
+  ],
+  "hook_en": "Why did IU wipe her 33M-follower Instagram?",
+  "hook_photo": "iu-apple--dlwlrma-v.jpg",
+  "hook_credit": "아이유 공식 SNS",
+  "hook_focus_y": 0.4,
+  "items": [
+   {
+    "no": "12.11",
+    "title": "게시물 전부 삭제",
+    "sub": "팔로잉도 0 · 팔로워는 3,300만 명+",
+    "en": "She deleted every post and unfollowed all",
+    "photo": "iu-2--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "12.12",
+    "title": "말없는 라이브",
+    "sub": "예고 없이 켜고 음악만 틀었다",
+    "en": "A silent live with music only",
+    "photo": "iu-1--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "12.14",
+    "title": "'stranger' 트레일러",
+    "sub": "공식 유튜브에 공개 · 하루 만에 50만 뷰+",
+    "en": "'stranger' trailer drops",
+    "photo": "iu-3--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "1.4",
+    "title": "정규 6집 발매",
+    "sub": "2027년 1월 4일 오후 6시",
+    "en": "Full album out Jan 4, 2027",
+    "photo": "iu-apple--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "약 6년",
+    "title": "'라일락' 이후 첫 정규",
+    "sub": "5집 LILAC(2021.3) → 6집",
+    "en": "First full album since LILAC (2021)",
+    "photo": "iu-2--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "올해",
+    "title": "한 번 미뤄진 컴백",
+    "sub": "건강 문제로 투어·정규 연기 | 9월 '이 별로부터' 선공개",
+    "en": "Delayed by health issues, singles out in Sept",
+    "photo": "iu-1--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "투어",
+    "title": "1.16 월드투어 시작",
+    "sub": "방콕부터 10개 도시 | 4.7~8 국내 여성 솔로 첫 도쿄돔",
+    "en": "World tour from Bangkok, Tokyo Dome in April",
+    "photo": "iu-3--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 \"스포가 새롭다\"",
+    "sub": "X 팬 반응 ♥471 · 말없이 신곡만 틀어서",
+    "en": "Japan: 'What a new way to tease'",
+    "photo": "iu-apple--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 \"8분간의 침묵\"",
+    "sub": "自由娛樂, IG 비우고 라이브한 과정 보도",
+    "en": "Taiwan media on the 8-minute silent live",
+    "photo": "iu-2--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 트레일러 보도",
+    "sub": "Soompi 등 'stranger' 트레일러 기사",
+    "en": "English K-pop media covered the trailer",
+    "photo": "iu-1--dlwlrma-v.jpg",
+    "credit": "아이유 공식 SNS",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "발라드? 신나는 곡?",
+   "아이유 노래로 버틴 친구한테 보내기"
+  ],
+  "outro_en": "Send this to a friend who lives on IU songs"
+ }
+}
