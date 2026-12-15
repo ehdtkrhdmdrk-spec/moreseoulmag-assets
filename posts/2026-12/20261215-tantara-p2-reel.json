@@ -1,0 +1,147 @@
+{
+ "slug": "20261215-tantara-p2-reel",
+ "reel": {
+  "kicker": "파트2 예고 · 해외 반응은 끝에",
+  "hook": [
+   "\"야, 너 노래해?\"",
+   "파트2 주인공은"
+  ],
+  "hook_en": "'Hey, do you sing?' Who's the star of Part 2?",
+  "hook_photo": "tt2-bar--netflixkr-v.jpg",
+  "hook_credit": "Netflix Korea",
+  "hook_focus_y": 0.5,
+  "hook_video": {
+   "src": "clips/tt2-trailer--netflixkr.mp4",
+   "start": 12.2,
+   "dur": 4.0,
+   "top": 330
+  },
+  "items": [
+   {
+    "no": "12.18",
+    "title": "파트2 오후 5시 공개",
+    "sub": "9~15화 · 금요일 넷플릭스",
+    "en": "Part 2 (Ep 9–15) drops Dec 18, 5PM KST",
+    "photo": "tt2-car--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5,
+    "video": {
+     "src": "clips/tt2-trailer--netflixkr.mp4",
+     "start": 0.5,
+     "dur": 3.5,
+     "top": 330
+    }
+   },
+   {
+    "no": "포인트",
+    "title": "민희의 새 도전",
+    "sub": "공식 소개 \"파트2에서 민희(김설현) 새 도전\"",
+    "en": "Min-hee (Kim Seol-hyun) takes a new path",
+    "photo": "tt2-bar--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5,
+    "video": {
+     "src": "clips/tt2-trailer--netflixkr.mp4",
+     "start": 14.4,
+     "dur": 1.9,
+     "top": 330
+    }
+   },
+   {
+    "no": "무대",
+    "title": "본격 연예계 이야기",
+    "sub": "어린 시절 끝 · 레코드 가게와 밤무대로",
+    "en": "Part 2 moves into the music business",
+    "photo": "tt2-car--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5,
+    "video": {
+     "src": "clips/tt2-trailer--netflixkr.mp4",
+     "start": 6.0,
+     "dur": 3.5,
+     "top": 330
+    }
+   },
+   {
+    "no": "돈가방",
+    "title": "\"여기에 담아 와\"",
+    "sub": "예고편 속 행사비 돈가방 장면",
+    "en": "The cash-bag scene from the trailer",
+    "photo": "tt2-bar--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5,
+    "video": {
+     "src": "clips/tt2-trailer--netflixkr.mp4",
+     "start": 9.5,
+     "dur": 3.5,
+     "top": 330
+    }
+   },
+   {
+    "no": "작곡가",
+    "title": "석길여(차승원) 등장",
+    "sub": "손 거친 가수마다 성공시킨 작곡가",
+    "en": "Cha Seung-won as a hit-making composer",
+    "photo": "tt2-car--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5
+   },
+   {
+    "no": "관계",
+    "title": "민자와 민희, 애증",
+    "sub": "어릴 때부터 좋아하면서도 미워한 사이",
+    "en": "Min-ja and Min-hee: love and rivalry",
+    "photo": "tt2-gate--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5
+   },
+   {
+    "no": "12.25",
+    "title": "파트3로 완결",
+    "sub": "16~22화 · 총 22부작",
+    "en": "Part 3 (Ep 16–22) on Dec 25",
+    "photo": "tt2-car--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5,
+    "video": {
+     "src": "clips/tt2-trailer--netflixkr.mp4",
+     "start": 2.5,
+     "dur": 3.5,
+     "top": 330
+    }
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 \"아역 연기 대단\"",
+    "sub": "PTT 실시간 글 추천 52",
+    "en": "Taiwan PTT: 'The child actors are amazing'",
+    "photo": "tt2-bar--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 파트2 안내 확산",
+    "sub": "파트2 안내 글 ♥218 · RT 55",
+    "en": "Japan: Part 2 notice shared widely",
+    "photo": "tt2-car--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "중화권 \"7화나 유년기\"",
+    "sub": "요약 영상 10.9만 뷰 댓글",
+    "en": "Chinese-language fans on the long childhood arc",
+    "photo": "tt2-bar--netflixkr-v.jpg",
+    "credit": "Netflix Korea",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "정주행? 몰아보기?",
+   "같이 볼 친구한테 보내기"
+  ],
+  "outro_en": "Send this to your binge buddy"
+ }
+}
