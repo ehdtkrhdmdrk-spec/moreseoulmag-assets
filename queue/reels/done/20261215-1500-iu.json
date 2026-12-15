@@ -12,5 +12,13 @@
  "poll": {
   "option_a": "발라드",
   "option_b": "신나는 곡"
- }
+ },
+ "result": {
+  "media_id": "18003016190828249",
+  "audio_id": "1520664276584158",
+  "id": "18003016190828249",
+  "media_audio_type": "MUSIC",
+  "permalink": "https://www.instagram.com/reel/Dg9VdBQsCv4/"
+ },
+ "published_at": "2026-12-15T15:01:03.829126+09:00"
 }
