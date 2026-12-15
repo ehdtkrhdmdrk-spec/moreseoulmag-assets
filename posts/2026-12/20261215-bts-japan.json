@@ -1,0 +1,111 @@
+{
+ "slug": "20261215-bts-japan",
+ "reel": {
+  "kicker": "일본 추가 공연 · 해외 반응은 끝에",
+  "hook": [
+   "국립경기장",
+   "7번 선다"
+  ],
+  "hook_en": "BTS will play Japan National Stadium 7 times",
+  "hook_photo": "bts-3--bighit.jpg",
+  "hook_credit": "BTS 공식 SNS",
+  "hook_focus_y": 0.3,
+  "items": [
+   {
+    "no": "12.14",
+    "title": "일본 9회 추가 발표",
+    "sub": "'ARIRANG' 월드투어 일본 공연",
+    "en": "9 more Japan shows announced",
+    "photo": "bts-stage--bighit-v.jpg",
+    "credit": "BTS 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "국립경기장",
+    "title": "4월에만 7회",
+    "sub": "4.8·10·11 | 4.24·25·27·28",
+    "en": "7 nights at Japan National Stadium in April",
+    "photo": "auto/japan-national-stadium-1--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "삿포로",
+    "title": "3.27~28 삿포로돔",
+    "sub": "2017년 이후 약 10년 만",
+    "en": "Sapporo Dome Mar 27–28, first in ~10 years",
+    "photo": "bts-1--bighit.jpg",
+    "credit": "BTS 공식 SNS",
+    "focus_y": 0.3
+   },
+   {
+    "no": "66만",
+    "title": "예상 관객 약 66만 명",
+    "sub": "9회 합산 · 일본 보도 기준",
+    "en": "About 660,000 fans expected",
+    "photo": "bts-stage--bighit-v.jpg",
+    "credit": "BTS 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "티켓",
+    "title": "2만~6만5000엔",
+    "sub": "좌석 등급별 · 일본 공식 사이트",
+    "en": "Tickets ¥20,000–65,000",
+    "photo": "bts-2--bighit.jpg",
+    "credit": "BTS 공식 SNS",
+    "focus_y": 0.3
+   },
+   {
+    "no": "추첨",
+    "title": "1.7~14 첫 추첨",
+    "sub": "CD 구매자 선행 신청부터",
+    "en": "First lottery Jan 7–14 for CD buyers",
+    "photo": "bts-3--bighit.jpg",
+    "credit": "BTS 공식 SNS",
+    "focus_y": 0.3
+   },
+   {
+    "no": "지난 4월",
+    "title": "도쿄돔 2회 11만 명",
+    "sub": "약 7년 만의 도쿄 공연이었다",
+    "en": "Tokyo Dome drew 110,000 in April",
+    "photo": "bts-1--bighit.jpg",
+    "credit": "BTS 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 \"교통비 걱정\"",
+    "sub": "\"서일본은 숙박비가… 그래도 다 당첨되길\" X",
+    "en": "Japan: 'Travel costs! But good luck everyone'",
+    "photo": "auto/japan-national-stadium-1--commons.jpg",
+    "credit": "Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 \"무조건 매진\"",
+    "sub": "PTT 추천 14 · \"7번은 진짜 대단\"",
+    "en": "Taiwan PTT: '7 shows is insane, sold out for sure'",
+    "photo": "bts-2--bighit.jpg",
+    "credit": "BTS 공식 SNS",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 \"비행기값!\"",
+    "sub": "\"티켓은 괜찮은데…\" 유튜브 댓글",
+    "en": "Global fans: 'Tickets OK, flights are the problem'",
+    "photo": "bts-3--bighit.jpg",
+    "credit": "BTS 공식 SNS",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "원정 갈 거야?",
+   "같이 갈 아미 친구한테 보내기"
+  ],
+  "outro_en": "Send this to your ARMY travel buddy"
+ }
+}

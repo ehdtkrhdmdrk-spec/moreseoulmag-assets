@@ -1,0 +1,129 @@
+{
+ "slug": "20261215-lisa-bape",
+ "reel": {
+  "kicker": "발매 정보 · 해외 반응은 끝에",
+  "hook": [
+   "베이프 카모가",
+   "분홍이 됐다"
+  ],
+  "hook_en": "LISA turns BAPE camo pink",
+  "hook_photo": "ls-camo--bape.jpg",
+  "hook_credit": "BAPE",
+  "hook_focus_y": 0.3,
+  "items": [
+   {
+    "no": "12.19",
+    "title": "토요일 발매",
+    "sub": "BAPE STORE · BAPE.COM",
+    "en": "Drops Saturday, Dec 19",
+    "photo": "ls-camo--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3,
+    "video": {
+     "src": "clips/ls-campaign--bapekorea.mp4",
+     "start": 0.5,
+     "dur": 4.0,
+     "top": 250
+    }
+   },
+   {
+    "no": "핑크 카모",
+    "title": "후디·팬츠·헤드피스",
+    "sub": "베이프 카모를 리사 핑크로",
+    "en": "Pink camo hoodie, pants and headpiece",
+    "photo": "ls-camo--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3
+   },
+   {
+    "no": "라인업",
+    "title": "크롭 티부터 데님까지",
+    "sub": "크루넥 · 니트 · 데님",
+    "en": "Crop tees, crewnecks, knits, denim",
+    "photo": "ls-tee--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3
+   },
+   {
+    "no": "굿즈",
+    "title": "인형 참·키링·미니백",
+    "sub": "BABY LISA 캐릭터 소품",
+    "en": "BABY LISA charms, keyrings, mini bags",
+    "photo": "ls-sofa--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3
+   },
+   {
+    "no": "세계관",
+    "title": "'키키'가 옷으로",
+    "sub": "'Alter Ego' 속 자아가 모티프",
+    "en": "Inspired by 'Kiki' from Alter Ego",
+    "photo": "ls-tee--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3,
+    "video": {
+     "src": "clips/ls-campaign--bapekorea.mp4",
+     "start": 6.0,
+     "dur": 4.0,
+     "top": 250
+    }
+   },
+   {
+    "no": "지난 3월",
+    "title": "네일 액세서리가 먼저",
+    "sub": "BABY LISA 액세서리 → 이번엔 의류",
+    "en": "Nail accessories in March, now apparel",
+    "photo": "ls-sofa--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3
+   },
+   {
+    "no": "가격",
+    "title": "아직 미공개",
+    "sub": "발매 전 공식 채널 공지 확인",
+    "en": "Prices not announced yet",
+    "photo": "ls-camo--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3,
+    "video": {
+     "src": "clips/ls-campaign--bapekorea.mp4",
+     "start": 9.0,
+     "dur": 4.0,
+     "top": 250
+    }
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 공지 ♥7,461",
+    "sub": "베이프 재팬 발매 공지 · RT 4,020",
+    "en": "Japan: BAPE's post hit 7,461 likes",
+    "photo": "ls-tee--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3
+   },
+   {
+    "no": "해외 반응",
+    "title": "태국 \"진짜 예쁘다\"",
+    "sub": "유튜브 팬 댓글",
+    "en": "Thai fans: 'Lisa is so pretty'",
+    "photo": "ls-sofa--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 \"리사 귀환\"",
+    "sub": "해외 팬 X 게시글 ♥29",
+    "en": "Fans: 'The old Lisa is back'",
+    "photo": "ls-camo--bape.jpg",
+    "credit": "BAPE",
+    "focus_y": 0.3
+   }
+  ],
+  "outro": [
+   "살 거야?",
+   "옷 같이 살 친구한테 보내기"
+  ],
+  "outro_en": "Send this to your shopping buddy"
+ }
+}
