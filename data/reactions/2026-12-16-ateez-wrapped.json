@@ -1,0 +1,115 @@
+{
+ "collected_at": "2026-12-16T20:50:12.817758+09:00",
+ "topic": {
+  "slug": "ateez-wrapped",
+  "en": "ATEEZ Spotify Wrapped fan night Seoul",
+  "ja": "ATEEZ Spotify まとめ ソウル",
+  "zh": "ATEEZ Spotify Wrapped 首爾",
+  "ko": "에이티즈 스포티파이 랩드",
+  "published_after_days": 3,
+  "ja_social": "ATEEZ Spotify Wrapped"
+ },
+ "youtube": {
+  "en": [],
+  "ja": [],
+  "zh": [],
+  "ko": [
+   {
+    "id": "7TqlRnlAviE",
+    "url": "https://www.youtube.com/watch?v=7TqlRnlAviE",
+    "title": "[ CELEBRITY ] 에이티즈가 랩드 팬 나잇에 올랐다 | PAP MAGAZINE",
+    "channel": "PAP MAGAZINE",
+    "published": "2026-12-16T10:04:17Z",
+    "views": 749,
+    "likes": 24,
+    "comment_count": 0,
+    "top_comments": []
+   },
+   {
+    "id": "uG2C-t2c4Uw",
+    "url": "https://www.youtube.com/watch?v=uG2C-t2c4Uw",
+    "title": "【2026 K팝 결산】 구글·스포티파이·빌보드·애플뮤직 1위가 다 다른 이유｜방탄소년단·코르티스·리센느, 구글 검색 1위는? | 연희",
+    "channel": "MeloVoce 멜로보체",
+    "published": "2026-12-13T19:19:17Z",
+    "views": 648,
+    "likes": 1,
+    "comment_count": 1,
+    "top_comments": [
+     {
+      "likes": 0,
+      "text": "여러분이 올해 가장 많이 들은 K팝은 뭐였나요? 👇 댓글로 알려 주세요!\n매주 순위, 구독하면 제일 먼저 받아 보세요 🔔 구독자 200명 함께 이뤄주세요 💛"
+     }
+    ]
+   },
+   {
+    "id": "xT3jPgT9jWU",
+    "url": "https://www.youtube.com/watch?v=xT3jPgT9jWU",
+    "title": "[ CELEBRITY ] 에이티즈가 팬에게 건넨 고백 | PAP MAGAZINE",
+    "channel": "PAP MAGAZINE",
+    "published": "2026-12-16T10:34:26Z",
+    "views": 169,
+    "likes": 9,
+    "comment_count": 0,
+    "top_comments": []
+   }
+  ]
+ },
+ "news": {
+  "en": [
+   {
+    "title": "ATEEZ Takes the Stage at Spotify Wrapped Fan Night - PAP Magazine",
+    "source": "PAP Magazine",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcjFUSjBTMEF6V25sZFZ4STRhSXVrWmdJYnRGXzhJek5JOGNpczBpaUdNeFlwUHRUM0VvUTJENE4tbXVwOEFPdEZMdlZnbEVmX3JqMHlvd244UFA3REx2YmxoRXMtdkJYb1dWX3htdDd3T0tfaGVzYXVfMC11Wi15Z2hSbkFZQ0tpUzZJZlN2Q3c?oc=5"
+   },
+   {
+    "title": "ATEEZ Goes Back to the Confession - PAP Magazine",
+    "source": "PAP Magazine",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYzVJY0tGNG5hTnlyN0tlU05zbW5DcXFwU1BKUDdXV1c0Z0IwVWxTQmRxZUh3MjNfZDY2cEtvZ3lyRHF2dkEyUkVYZUtuc2xiNEtWS2hmRmk5QWUyZE5QM3lsUHFQdlFSZEpkQlVYcW5VNE15QjZlbE1jNjBhcVVWeGZpSm9PMDJZVTlkbXRNUHJsSlZJ?oc=5"
+   },
+   {
+    "title": "Timothée Chalamet in TOM FORD by Haider Ackermann at the Dune Photocall - PAP Magazine",
+    "source": "PAP Magazine",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVy14dXlNVVhWQ2l6NzNZTWkyZ3ZYXy1DcW9GS2xrRjl6R2dzVVBFSjRXV1RTZS1ITUFLMEM1aVFXbFZuUU1XQ3B3cVlRR0R0Y1BsT2l4UDlhMjk2ZUl4a2ZpVlJJVzJGeTAyQlhtLUJFSkl0aXdNWWpCMHl3cUJIOW9Ea0xRSVZlSkpMdDNvVjlPU1NRUEc4aU9vMTJzWXc5VUc5Q0ZpaDNrVDg?oc=5"
+   },
+   {
+    "title": "Sorana Releases 'chiLL piLL' Single and Self-Directed Music Video - PAP Magazine",
+    "source": "PAP Magazine",
+    "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHlDYkI4cUhwcDFjdzdIMDVGcXRFVWFNSFdvY3E0OEhoaDE5RS1COFc4ZHRRdFViOVdkVXM3VjJLUG1EUG9qWGNDSDJaSnUxb2g1alF5MU1BQnFfRFh6QktlQjJ6OGlwTng0V3IyWDRjSnBOYmRRQUhsY3UzaUxuaEJ3?oc=5"
+   }
+  ],
+  "ja": [],
+  "zh": [],
+  "ko": []
+ },
+ "reddit": {
+  "error": "HTTP Error 403: Blocked"
+ },
+ "yahoo_realtime_jp": [
+  {
+   "text": "[🎬] ATEEZ singing 'Be With You' at 2026 Spotify Wrapped Fan Night  #ATEEZ #에이티즈 @ATEEZofficial https://t.co/rmLpW7dPfk",
+   "likes": 4976,
+   "rt": 1590,
+   "at": 1797410341
+  },
+  {
+   "text": "ATEEZ日本デビュー7周年おめでとうございます🎉✨😆✨🎊  #ATEEZ #에이티즈 #エイティーズ  そしてわたしの今年のSpotify Wrapped もATEEZずくしだったよ❣️ https://t.co/VGDX0wHaqb",
+   "likes": 0,
+   "rt": 0,
+   "at": 1796349023
+  }
+ ],
+ "ptt_tw": {
+  "KoreaDrama": [],
+  "KoreaStar": []
+ },
+ "filmarks_jp": {
+  "skipped": true
+ },
+ "tudum_kr": {
+  "skipped": true
+ }
+}
