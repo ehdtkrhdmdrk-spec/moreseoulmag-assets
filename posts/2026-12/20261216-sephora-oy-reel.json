@@ -1,0 +1,113 @@
+{
+ "slug": "20261216-sephora-oy-reel",
+ "reel": {
+  "kicker": "세포라×올영 · 해외 반응은 끝에",
+  "hook": [
+   "한국 떠난 세포라",
+   "올영을 들였다"
+  ],
+  "hook_en": "Sephora left Korea. Now it sells Olive Young",
+  "hook_photo": "sr-cover--sephora-v.jpg",
+  "hook_credit": "Mike Mozart / CC BY 2.0",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "no": "2024",
+    "title": "한국에서 철수",
+    "sub": "진출 5년 만에 접었다",
+    "en": "2024: Sephora quit Korea after five years",
+    "photo": "sr-kr--sephora-v.jpg",
+    "credit": "Kolforn / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "2026.1",
+    "title": "올영과 손잡다",
+    "sub": "세포라 안에 K뷰티 코너",
+    "en": "Jan 2026: a deal with Olive Young",
+    "photo": "sr-oy--commons-v.jpg",
+    "credit": "Sgroey / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "8월",
+    "title": "미국 500곳+",
+    "sub": "올영이 고른 19개 브랜드",
+    "en": "Aug: 19 brands in 500+ US Sephora stores",
+    "photo": "sr-us--sephora-v.jpg",
+    "credit": "Dwight Burdette / CC BY 3.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "아시아",
+    "title": "48개 매장",
+    "sub": "말레이·태국·싱가포르·홍콩",
+    "en": "48 stores in MY, TH, SG and HK",
+    "photo": "sr-mall--sephora-v.jpg",
+    "credit": "Kolforn / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "랭킹",
+    "title": "1위 아렌시아",
+    "sub": "19개 중 10월 온라인 매출",
+    "en": "Arencia topped the 19 brands online in Oct",
+    "photo": "sr-box5--sephora-v.jpg",
+    "credit": "Sephora",
+    "focus_y": 0.5
+   },
+   {
+    "no": "속도",
+    "title": "판매 약 2배",
+    "sub": "리쥬란·아렌시아·토리든",
+    "en": "US daily sales about doubled, Aug to Sep",
+    "photo": "sr-box6--sephora-v.jpg",
+    "credit": "Sephora",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "미국 6천 명",
+    "sub": "손님 \"피부에 순해요\"",
+    "en": "US: 6,000 in 3 days. 'Gentle on skin'",
+    "photo": "sr-box3--sephora-v.jpg",
+    "credit": "Sephora",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "싱가포르 3.6만",
+    "sub": "올영 팝업 7일 방문객",
+    "en": "Singapore: 36,000+ at a 7-day pop-up",
+    "photo": "sr-ion--commons-v.jpg",
+    "credit": "Diego Delso / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 \"호조\"",
+    "sub": "WWD재팬이 1호점 조명",
+    "en": "Japan: WWDJAPAN calls the US debut strong",
+    "photo": "sr-us--sephora-v.jpg",
+    "credit": "Dwight Burdette / CC BY 3.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "한국과 다른 점",
+    "sub": "한국선 \"직구가 낫다\" ♥21",
+    "en": "Korea on its old Sephora: 'ordering was better'",
+    "photo": "sr-kr--sephora-v.jpg",
+    "credit": "Kolforn / CC BY-SA 4.0",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "너라면 갈래?",
+   "K뷰티 친구한테 보내기"
+  ],
+  "outro_en": "Send this to a K-beauty friend",
+  "outro_photo": "sr-box6--sephora-v.jpg",
+  "outro_credit": "Sephora"
+ }
+}
