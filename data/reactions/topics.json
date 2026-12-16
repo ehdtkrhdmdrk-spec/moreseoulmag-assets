@@ -1,24 +1,29 @@
 [
  {
-  "slug": "jiyeeun-bata-wedding",
-  "en": "Ji Ye-eun Bata wedding Running Man",
-  "ja": "チ・イェウン 結婚 ランニングマン",
-  "zh": "智藝恩 Bata 婚禮",
-  "ko": "지예은 바타 결혼",
+  "slug": "loveisblind-billboard",
+  "en": "Code Kunst Jungkook Love is Blind reaction",
+  "ja": "コードクンスト ジョングク Love is Blind ビルボード",
+  "zh": "田柾國 Love is Blind 告示牌",
+  "ko": "러브 이즈 블라인드 정국 빌보드",
   "published_after_days": 10,
-  "ja_social": "チ・イェウン 結婚",
-  "ptt_q": "智藝恩",
+  "ja_social": "ジョングク Love is Blind",
+  "ptt_q": "Love is Blind",
   "ptt_boards": [
-   "KoreaStar",
-   "KR_Entertain"
+   "KoreaStar"
   ]
  },
  {
-  "slug": "enhypen-hot100-2",
-  "en": "ENHYPEN first Billboard Hot 100",
-  "ja": "ENHYPEN HOT100 初",
-  "zh": "ENHYPEN 首次進榜 Billboard Hot 100",
-  "ko": "엔하이픈 핫100",
-  "published_after_days": 4
+  "slug": "hyunhok-trailer",
+  "en": "Portraits of Delusion Disney+ trailer Suzy Kim Seon-ho",
+  "ja": "惑い キム・ソンホ スジ ディズニープラス 予告",
+  "zh": "眩惑 秀智 金宣虎 預告",
+  "ko": "현혹 디즈니 예고편 수지 김선호",
+  "published_after_days": 6,
+  "ja_social": "キム・ソンホ スジ 予告",
+  "ptt_q": "金宣虎",
+  "ptt_boards": [
+   "KoreaDrama",
+   "KoreaStar"
+  ]
  }
 ]
