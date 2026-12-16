@@ -1,73 +1,24 @@
 [
  {
-  "slug": "avengers-doomsday-korea-first",
-  "en": "Avengers Doomsday review reaction",
-  "ja": "アベンジャーズ ドゥームズデイ 韓国 評価",
-  "zh": "復仇者聯盟 末日降臨 評價",
-  "ko": "어벤져스 둠스데이 후기",
-  "published_after_days": 3,
-  "ptt_q": "末日",
+  "slug": "jiyeeun-bata-wedding",
+  "en": "Ji Ye-eun Bata wedding Running Man",
+  "ja": "チ・イェウン 結婚 ランニングマン",
+  "zh": "智藝恩 Bata 婚禮",
+  "ko": "지예은 바타 결혼",
+  "published_after_days": 10,
+  "ja_social": "チ・イェウン 結婚",
+  "ptt_q": "智藝恩",
   "ptt_boards": [
-   "movie",
-   "Marvel"
-  ],
-  "ja_social": "アベンジャーズ ドゥームズデイ 韓国"
- },
- {
-  "slug": "enhypen-hot100",
-  "en": "ENHYPEN I Want You Hot 100",
-  "ja": "ENHYPEN I Want You ビルボード",
-  "zh": "ENHYPEN I Want You 告示牌",
-  "ko": "엔하이픈 I Want You 빌보드",
-  "published_after_days": 30,
-  "ja_social": "ENHYPEN ビルボード Hot100",
-  "ptt_q": "ENHYPEN",
-  "ptt_boards": [
-   "KoreaStar"
+   "KoreaStar",
+   "KR_Entertain"
   ]
  },
  {
-  "slug": "straykids-replay",
-  "en": "Stray Kids Irreplaceable teaser reaction",
-  "ja": "Stray Kids Irreplaceable ティザー",
-  "zh": "Stray Kids Irreplaceable 預告",
-  "ko": "스트레이키즈 Irreplaceable",
-  "published_after_days": 5,
-  "ja_social": "スキズ Irreplaceable",
-  "ptt_q": "Stray Kids",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "ive-popmart",
-  "en": "IVE Rei Leeseo Pop Mart Gangnam",
-  "ja": "IVE レイ イソ ポップマート 江南",
-  "zh": "IVE Rei 李瑞 POP MART 江南",
-  "ko": "아이브 레이 이서 팝마트",
-  "published_after_days": 4,
-  "ja_social": "レイ イソ ポップマート"
- },
- {
-  "slug": "bts-kualalumpur",
-  "en": "BTS Kuala Lumpur Bukit Jalil concert",
-  "ja": "BTS クアラルンプール 公演",
-  "zh": "BTS 吉隆坡 演唱會",
-  "ko": "방탄 쿠알라룸푸르",
-  "published_after_days": 6,
-  "ja_social": "BTS クアラルンプール",
-  "ptt_q": "BTS 吉隆坡",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "ateez-wrapped",
-  "en": "ATEEZ Spotify Wrapped fan night Seoul",
-  "ja": "ATEEZ Spotify まとめ ソウル",
-  "zh": "ATEEZ Spotify Wrapped 首爾",
-  "ko": "에이티즈 스포티파이 랩드",
-  "published_after_days": 3,
-  "ja_social": "ATEEZ Spotify Wrapped"
+  "slug": "enhypen-hot100-2",
+  "en": "ENHYPEN first Billboard Hot 100",
+  "ja": "ENHYPEN HOT100 初",
+  "zh": "ENHYPEN 首次進榜 Billboard Hot 100",
+  "ko": "엔하이픈 핫100",
+  "published_after_days": 4
  }
 ]
