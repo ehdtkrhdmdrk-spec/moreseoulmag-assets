@@ -1,6 +1,6 @@
 [
- {"slug":"concert-lights","queries":["concert stage lights crowd","concert light show arena","lightstick concert crowd"],"count":4},
- {"slug":"kintex","queries":["KINTEX Goyang exhibition center","KINTEX Ilsan"],"count":2},
- {"slug":"kbs-arena","queries":["KBS Arena Seoul","KBS Hall Yeouido"],"count":2},
- {"slug":"christmas-seoul","queries":["Seoul Christmas lights night","Christmas tree Seoul night"],"count":3}
+ {"slug":"sephora-store","queries":["Sephora store","Sephora storefront","Sephora shop"],"count":6},
+ {"slug":"ion-orchard","queries":["ION Orchard","ION Orchard Singapore night"],"count":3},
+ {"slug":"pasadena","queries":["Old Pasadena Colorado Boulevard","Pasadena Colorado Boulevard"],"count":3},
+ {"slug":"oliveyoung","queries":["Olive Young store","Olive Young Myeongdong","Olive Young"],"count":4}
 ]
