@@ -1,0 +1,137 @@
+{
+ "slug": "20261216-afterglow",
+ "reel": {
+  "kicker": "한일 콜라보 · 해외 반응은 끝에",
+  "hook": [
+   "JUMP 팬이",
+   "정한을 알았다"
+  ],
+  "hook_en": "Japanese JUMP fans meet SEVENTEEN's Jeonghan",
+  "hook_photo": "ag-still-8.5--hsj-v.jpg",
+  "hook_credit": "Hey! Say! JUMP",
+  "hook_focus_y": 0.5,
+  "hook_video": {
+   "src": "clips/ag-mv--hsj.mp4",
+   "start": 0.5,
+   "dur": 4.0,
+   "top": 250
+  },
+  "items": [
+   {
+    "no": "12.9",
+    "title": "일본 첫 무대",
+    "sub": "후지TV FNS 가요제",
+    "en": "Live debut on Japan's FNS Music Festival",
+    "photo": "ag-still-8.5--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5,
+    "video": {
+     "src": "clips/ag-mv--hsj.mp4",
+     "start": 8.0,
+     "dur": 3.5,
+     "top": 250
+    }
+   },
+   {
+    "no": "12.14",
+    "title": "MV·음원 공개",
+    "sub": "밤 9시 디지털 싱글",
+    "en": "MV and digital single out Dec 14, 9PM KST",
+    "photo": "ag-still-2--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5
+   },
+   {
+    "no": "곡",
+    "title": "겨울 발라드",
+    "sub": "잊지 못한 사람 이야기",
+    "en": "A winter ballad about someone unforgettable",
+    "photo": "ag-still-13--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5,
+    "video": {
+     "src": "clips/ag-mv--hsj.mp4",
+     "start": 12.5,
+     "dur": 3.5,
+     "top": 250
+    }
+   },
+   {
+    "no": "11.24",
+    "title": "공연장 투샷",
+    "sub": "야마다가 정한 공연 관람",
+    "en": "Yamada attended Jeonghan's Japan show Nov 24",
+    "photo": "ag-still-16.5--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5
+   },
+   {
+    "no": "야마다",
+    "title": "귀여운 동생",
+    "sub": "\"귀여운 동생이 생겼다\"",
+    "en": "Yamada: 'I gained a cute little brother'",
+    "photo": "ag-still-8.5--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5
+   },
+   {
+    "no": "조회",
+    "title": "MV 31만 뷰",
+    "sub": "JUMP 공식 유튜브 ♥2.1만",
+    "en": "MV: 312K views, 21.7K likes on JUMP's channel",
+    "photo": "ag-still-2--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5,
+    "video": {
+     "src": "clips/ag-mv--hsj.mp4",
+     "start": 1.0,
+     "dur": 3.5,
+     "top": 250
+    }
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 팬 ♥409",
+    "sub": "\"몰랐는데 목소리까지 달달\"",
+    "en": "JP fan: 'Didn't know him, his voice is so sweet'",
+    "photo": "ag-still-13--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 X ♥2,875",
+    "sub": "한국 촬영장에 놀랐다는 글",
+    "en": "JP X: Yamada surprised by Korean shoot hours",
+    "photo": "ag-still-16.5--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "말레이시아 보도",
+    "sub": "BusinessToday \"K팝×J팝\"",
+    "en": "Malaysia: BusinessToday, 'K-Pop meets J-Pop'",
+    "photo": "ag-still-8.5--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "한국과 다른 점",
+    "sub": "한국 '꽃미남' / 일본 '영화 같다'",
+    "en": "Korea: 'pretty boys'. Japan: 'like a film'",
+    "photo": "ag-still-2--hsj-v.jpg",
+    "credit": "Hey! Say! JUMP",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "이 조합, 어때?",
+   "한일 팬 친구한테 보내기"
+  ],
+  "outro_en": "Send this to a K-pop or J-pop friend",
+  "outro_photo": "ag-still-13--hsj-v.jpg",
+  "outro_credit": "Hey! Say! JUMP"
+ }
+}

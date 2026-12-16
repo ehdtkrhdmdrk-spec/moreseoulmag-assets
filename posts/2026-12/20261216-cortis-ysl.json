@@ -1,0 +1,113 @@
+{
+ "slug": "20261216-cortis-ysl",
+ "reel": {
+  "kicker": "생로랑 베이징 · 해외 반응은 끝에",
+  "hook": [
+   "마틴이 입자",
+   "해외가 몰렸다"
+  ],
+  "hook_en": "Martin in Saint Laurent, and the world noticed",
+  "hook_photo": "cortis-ysl-1--cortis.jpg",
+  "hook_credit": "cortis",
+  "hook_focus_y": 0.35,
+  "items": [
+   {
+    "no": "행사",
+    "title": "생로랑 베이징",
+    "sub": "르 스모킹 60주년 행사",
+    "en": "Saint Laurent Beijing, Le Smoking 60th event",
+    "photo": "cortis-ysl-2--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.4
+   },
+   {
+    "no": "룩",
+    "title": "오렌지 레더",
+    "sub": "2027 남성 SS 컬렉션",
+    "en": "Orange leather, SS27 menswear",
+    "photo": "cortis-ysl-3--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.45
+   },
+   {
+    "no": "구두",
+    "title": "투명한 구두",
+    "sub": "오렌지 재킷에 매치",
+    "en": "Clear shoes with the orange jacket",
+    "photo": "cortis-ysl-3--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.7
+   },
+   {
+    "no": "헤어",
+    "title": "슬릭 헤어",
+    "sub": "뒤로 넘긴 스타일",
+    "en": "Slicked-back hair",
+    "photo": "cortis-ysl-1--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.35
+   },
+   {
+    "no": "그 주말",
+    "title": "이틀 뒤 도쿄",
+    "sub": "13일 뮤뱅 인 재팬 무대",
+    "en": "Next: Music Bank in Japan, Dec 13",
+    "photo": "cortis-1--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.4
+   },
+   {
+    "no": "국내 반응",
+    "title": "♥ 4,989",
+    "sub": "국내 매체 게시물 · 공유 1,569",
+    "en": "Korea: one media post, 4,989 likes, 1,569 shares",
+    "photo": "cortis-ysl-2--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 35.7만 뷰",
+    "sub": "\"팬을 지켜야 했네 ㅋㅋ\" ♥770",
+    "en": "EN: 357K views, top comment 770 likes",
+    "photo": "cortis-ysl-1--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "베트남 5.1만 뷰",
+    "sub": "\"가는 곳마다 아우라\" ♥94",
+    "en": "VN: 51K views, 'aura follows him'",
+    "photo": "cortis-ysl-3--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 매체 보도",
+    "sub": "마담피가로 '최신 룩' 12/15",
+    "en": "JP: madameFIGARO.jp covers the look",
+    "photo": "cortis-ysl-2--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "한국과 다른 점",
+    "sub": "한국은 룩, 해외는 팬 서비스",
+    "en": "Korea: the look. Abroad: the fan moment",
+    "photo": "cortis-ysl-1--cortis.jpg",
+    "credit": "cortis",
+    "focus_y": 0.4
+   }
+  ],
+  "outro": [
+   "이 룩, 어때?",
+   "마틴 팬한테 보내기"
+  ],
+  "outro_en": "Send this to a Martin fan",
+  "outro_photo": "cortis-ysl-2--cortis.jpg",
+  "outro_credit": "cortis"
+ }
+}
