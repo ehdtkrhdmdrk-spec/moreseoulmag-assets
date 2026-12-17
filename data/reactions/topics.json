@@ -1,77 +1,42 @@
 [
  {
-  "slug": "avengers-doomsday-reaction",
-  "en": "Avengers Doomsday audience reaction",
-  "ja": "アベンジャーズ ドゥームズデイ 感想",
-  "zh": "復仇者聯盟 末日降臨 心得",
-  "ko": "어벤져스 둠스데이 해외반응",
-  "published_after_days": 3,
-  "ptt_q": "末日降臨",
+  "slug": "kbeauty-reviews2",
+  "en": "Anua PDRN serum Medicube review",
+  "ja": "rom&nd 眉マスカラ アヌア PDRN レビュー",
+  "zh": "Anua PDRN 精華 心得",
+  "ko": "큐텐 뷰티어워즈 롬앤 일본반응",
+  "published_after_days": 60,
+  "ja_social": "ロムアンド 眉マスカラ",
+  "ptt_q": "Anua",
+  "ptt_boards": [
+   "MakeUp",
+   "BeautySalon"
+  ]
+ },
+ {
+  "slug": "avengers-zh-ja2",
+  "en": "Avengers Doomsday audience score China Korea",
+  "ja": "ドゥームズデイ 韓国 評価",
+  "zh": "復仇者聯盟5 影評 爛番茄",
+  "ko": "둠스데이 해외 관객 평가",
+  "published_after_days": 4,
+  "ja_social": "ドゥームズデイ 評価",
+  "ptt_q": "復仇者聯盟5",
   "ptt_boards": [
    "movie"
-  ],
-  "ja_social": "アベンジャーズ ドゥームズデイ 韓国"
- },
- {
-  "slug": "skz-irreplaceable",
-  "en": "Stray Kids Irreplaceable reaction",
-  "ja": "Stray Kids Irreplaceable",
-  "zh": "Stray Kids Irreplaceable 新歌",
-  "ko": "스트레이키즈 Irreplaceable 해외반응",
-  "published_after_days": 2,
-  "ja_social": "スキズ Irreplaceable",
-  "ptt_q": "Stray Kids",
-  "ptt_boards": [
-   "KoreaStar"
   ]
  },
  {
-  "slug": "tantara-part2b",
-  "en": "The Slow and the Furious Netflix Korean drama Song Hye-kyo Gong Yoo part 2 review",
-  "ja": "ソン・ヘギョ コン・ユ Netflix ドラマ パート2",
-  "zh": "宋慧喬 孔劉 Netflix 第二部",
-  "ko": "천천히 강렬하게 해외반응",
-  "published_after_days": 7,
-  "ptt_q": "孔劉",
+  "slug": "tantara-part2c",
+  "en": "Tantara Netflix review Song Hye Kyo",
+  "ja": "タンタラの詩 感想",
+  "zh": "夢響年代 心得",
+  "ko": "천천히 강렬하게 대만반응",
+  "published_after_days": 8,
+  "ja_social": "タンタラの詩",
+  "ptt_q": "夢響年代",
   "ptt_boards": [
    "KoreaDrama"
-  ],
-  "ja_social": "ソン・ヘギョ コン・ユ ドラマ"
- },
- {
-  "slug": "bogum-suzy",
-  "en": "Park Bo Gum Suzy new drama",
-  "ja": "パク・ボゴム スジ ドラマ",
-  "zh": "朴寶劍 秀智 新劇",
-  "ko": "박보검 수지 해외반응",
-  "published_after_days": 2,
-  "ja_social": "パク・ボゴム スジ",
-  "ptt_q": "朴寶劍",
-  "ptt_boards": [
-   "KoreaDrama",
-   "KoreaStar"
   ]
- },
- {
-  "slug": "kbeauty-qoo10-bf",
-  "en": "Korean skincare Black Friday Amazon Medicube Anua haul",
-  "ja": "Qoo10 メガビューティーアワード 2026 韓国コスメ",
-  "zh": "韓國美妝 黑色星期五 Anua Medicube",
-  "ko": "K뷰티 블랙프라이데이 해외반응",
-  "published_after_days": 30,
-  "ja_social": "Qoo10 ビューティーアワード 韓国コスメ",
-  "ptt_q": "韓國 保養",
-  "ptt_boards": [
-   "MakeUp"
-  ]
- },
- {
-  "slug": "chris-korea-visit",
-  "en": "Chris Hemsworth Chris Evans Korea visit",
-  "ja": "クリス・ヘムズワース クリス・エヴァンス 韓国",
-  "zh": "雷神 美國隊長 韓國 棒球",
-  "ko": "크리스 헴스워스 에반스 내한 해외반응",
-  "published_after_days": 9,
-  "ja_social": "クリスヘムズワース 韓国"
  }
 ]
