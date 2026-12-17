@@ -97,8 +97,10 @@ def video_reader(v):
 
 # Readability (운영자 12/9·12/11): text never gets small, and lines never break mid-phrase.
 # role -> (size, floor, max lines). A line that can't fit its role stops the render (fix the copy).
-ROLES = {"hook": (116, 100, 1), "title": (100, 88, 1), "sub": (64, 58, 2), "en": (50, 46, 2),
+ROLES = {"hook": (116, 100, 1), "title": (100, 88, 1), "sub": (66, 60, 1), "en": (50, 46, 1),
          "outro": (112, 96, 1), "outro_sub": (66, 58, 2)}
+# §32 (운영자 12/17: 경쟁사 대비 글이 많고 읽기 불편) - 화면 1장 = 사실 1개, 글자 수 상한 (공백 제외)
+MAX_CHARS = {"hook": 12, "title": 12, "sub": 20, "en": 34, "outro": 12, "outro_sub": 18}
 WEIGHT = {"hook": "black", "title": "black", "outro": "black", "sub": "bold", "outro_sub": "bold", "en": "reg"}
 LAYOUT_PROBLEMS = []
 
@@ -133,6 +135,8 @@ def fit_role(txt, role):
 
 def _fit_role(txt, role):
     """Return [(line, size, weight)] for one text block, balanced and broken at natural points."""
+    if len(txt.replace(" ", "")) > MAX_CHARS[role]:
+        LAYOUT_PROBLEMS.append(f"'{txt}' {role} 글자 수 초과(최대 {MAX_CHARS[role]}자, PLAYBOOK §32) → 자세한 건 캡션으로")
     d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
     sz, floor, maxl = ROLES[role]; wt = WEIGHT[role]; max_w = SAFE_R - SAFE_L
     words = txt.replace("\n", " ").split()
