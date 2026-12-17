@@ -1,29 +1,77 @@
 [
  {
-  "slug": "loveisblind-billboard",
-  "en": "Code Kunst Jungkook Love is Blind reaction",
-  "ja": "コードクンスト ジョングク Love is Blind ビルボード",
-  "zh": "田柾國 Love is Blind 告示牌",
-  "ko": "러브 이즈 블라인드 정국 빌보드",
-  "published_after_days": 10,
-  "ja_social": "ジョングク Love is Blind",
-  "ptt_q": "Love is Blind",
+  "slug": "avengers-doomsday-reaction",
+  "en": "Avengers Doomsday audience reaction",
+  "ja": "アベンジャーズ ドゥームズデイ 感想",
+  "zh": "復仇者聯盟 末日降臨 心得",
+  "ko": "어벤져스 둠스데이 해외반응",
+  "published_after_days": 3,
+  "ptt_q": "末日降臨",
+  "ptt_boards": [
+   "movie"
+  ],
+  "ja_social": "アベンジャーズ ドゥームズデイ 韓国"
+ },
+ {
+  "slug": "skz-irreplaceable",
+  "en": "Stray Kids Irreplaceable reaction",
+  "ja": "Stray Kids Irreplaceable",
+  "zh": "Stray Kids Irreplaceable 新歌",
+  "ko": "스트레이키즈 Irreplaceable 해외반응",
+  "published_after_days": 2,
+  "ja_social": "スキズ Irreplaceable",
+  "ptt_q": "Stray Kids",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "hyunhok-trailer",
-  "en": "Portraits of Delusion Disney+ trailer Suzy Kim Seon-ho",
-  "ja": "惑い キム・ソンホ スジ ディズニープラス 予告",
-  "zh": "眩惑 秀智 金宣虎 預告",
-  "ko": "현혹 디즈니 예고편 수지 김선호",
-  "published_after_days": 6,
-  "ja_social": "キム・ソンホ スジ 予告",
-  "ptt_q": "金宣虎",
+  "slug": "tantara-part2b",
+  "en": "The Slow and the Furious Netflix Korean drama Song Hye-kyo Gong Yoo part 2 review",
+  "ja": "ソン・ヘギョ コン・ユ Netflix ドラマ パート2",
+  "zh": "宋慧喬 孔劉 Netflix 第二部",
+  "ko": "천천히 강렬하게 해외반응",
+  "published_after_days": 7,
+  "ptt_q": "孔劉",
+  "ptt_boards": [
+   "KoreaDrama"
+  ],
+  "ja_social": "ソン・ヘギョ コン・ユ ドラマ"
+ },
+ {
+  "slug": "bogum-suzy",
+  "en": "Park Bo Gum Suzy new drama",
+  "ja": "パク・ボゴム スジ ドラマ",
+  "zh": "朴寶劍 秀智 新劇",
+  "ko": "박보검 수지 해외반응",
+  "published_after_days": 2,
+  "ja_social": "パク・ボゴム スジ",
+  "ptt_q": "朴寶劍",
   "ptt_boards": [
    "KoreaDrama",
    "KoreaStar"
   ]
+ },
+ {
+  "slug": "kbeauty-qoo10-bf",
+  "en": "Korean skincare Black Friday Amazon Medicube Anua haul",
+  "ja": "Qoo10 メガビューティーアワード 2026 韓国コスメ",
+  "zh": "韓國美妝 黑色星期五 Anua Medicube",
+  "ko": "K뷰티 블랙프라이데이 해외반응",
+  "published_after_days": 30,
+  "ja_social": "Qoo10 ビューティーアワード 韓国コスメ",
+  "ptt_q": "韓國 保養",
+  "ptt_boards": [
+   "MakeUp"
+  ]
+ },
+ {
+  "slug": "chris-korea-visit",
+  "en": "Chris Hemsworth Chris Evans Korea visit",
+  "ja": "クリス・ヘムズワース クリス・エヴァンス 韓国",
+  "zh": "雷神 美國隊長 韓國 棒球",
+  "ko": "크리스 헴스워스 에반스 내한 해외반응",
+  "published_after_days": 9,
+  "ja_social": "クリスヘムズワース 韓国"
  }
 ]
