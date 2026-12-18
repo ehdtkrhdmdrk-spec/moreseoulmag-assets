@@ -1,42 +1,68 @@
 [
  {
-  "slug": "kbeauty-reviews2",
-  "en": "Anua PDRN serum Medicube review",
-  "ja": "rom&nd 眉マスカラ アヌア PDRN レビュー",
-  "zh": "Anua PDRN 精華 心得",
-  "ko": "큐텐 뷰티어워즈 롬앤 일본반응",
-  "published_after_days": 60,
-  "ja_social": "ロムアンド 眉マスカラ",
-  "ptt_q": "Anua",
+  "slug": "cortis-variety",
+  "en": "CORTIS Variety Breakout Stars 2026 reaction",
+  "ja": "CORTIS バラエティ ブレイクアウト スター 反応",
+  "zh": "CORTIS Variety 2026 新星 反應",
+  "ko": "코르티스 버라이어티 해외 반응",
+  "published_after_days": 7,
+  "ptt_q": "CORTIS",
   "ptt_boards": [
-   "MakeUp",
-   "BeautySalon"
+   "KoreaStar"
   ]
  },
  {
-  "slug": "avengers-zh-ja2",
-  "en": "Avengers Doomsday audience score China Korea",
-  "ja": "ドゥームズデイ 韓国 評価",
-  "zh": "復仇者聯盟5 影評 爛番茄",
-  "ko": "둠스데이 해외 관객 평가",
-  "published_after_days": 4,
-  "ja_social": "ドゥームズデイ 評価",
-  "ptt_q": "復仇者聯盟5",
+  "slug": "lisa-bape",
+  "en": "BAPE x LISA collection reaction",
+  "ja": "BAPE リサ コラボ 反応",
+  "zh": "BAPE LISA 聯名 反應",
+  "ko": "리사 베이프 해외 반응",
+  "published_after_days": 7,
+  "ja_social": "BAPE LISA",
+  "ptt_q": "LISA BAPE",
   "ptt_boards": [
-   "movie"
+   "KoreaStar"
   ]
  },
  {
-  "slug": "tantara-part2c",
-  "en": "Tantara Netflix review Song Hye Kyo",
-  "ja": "タンタラの詩 感想",
-  "zh": "夢響年代 心得",
-  "ko": "천천히 강렬하게 대만반응",
-  "published_after_days": 8,
-  "ja_social": "タンタラの詩",
-  "ptt_q": "夢響年代",
+  "slug": "tzuyu-johnny",
+  "en": "Tzuyu Johnny W Korea I CAN'T STOP ME challenge",
+  "ja": "ツウィ ジャニー チャレンジ",
+  "zh": "子瑜 Johnny W Korea 挑戰",
+  "ko": "쯔위 쟈니 챌린지 반응",
+  "published_after_days": 5,
+  "ptt_q": "子瑜 Johnny",
   "ptt_boards": [
-   "KoreaDrama"
+   "KoreaStar"
   ]
+ },
+ {
+  "slug": "rescene-dias",
+  "en": "RESCENE DIAS perfume pop-up Seoul",
+  "ja": "リセネ DIAS 香水 ポップアップ",
+  "zh": "RESCENE DIAS 香水 快閃",
+  "ko": "리센느 디아스 향수 팝업",
+  "published_after_days": 7
+ },
+ {
+  "slug": "crime-city5",
+  "en": "The Roundup 5 Ma Dong-seok 2027 trailer reaction",
+  "ja": "犯罪都市5 予告 マ・ドンソク 2027",
+  "zh": "犯罪都市5 預告 馬東石 2027",
+  "ko": "범죄도시5 해외 반응",
+  "published_after_days": 7,
+  "ptt_q": "犯罪都市",
+  "ptt_boards": [
+   "movie",
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "jaebeom-lngshot",
+  "en": "Jay Park LNGSHOT Breakdance surprise stage",
+  "ja": "ジェイパーク LNGSHOT ブレイクダンス",
+  "zh": "朴載範 LNGSHOT 霹靂舞",
+  "ko": "박재범 롱샷 비보잉",
+  "published_after_days": 5
  }
 ]
