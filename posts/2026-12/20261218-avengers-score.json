@@ -1,0 +1,122 @@
+{
+ "slug": "20261218-avengers-score",
+ "reel": {
+  "kicker": "어벤져스 · 해외 반응은 끝에",
+  "hook": [
+   "100만 봤는데",
+   "평점은 왜?"
+  ],
+  "hook_en": "1M in 2 days. So why the low scores?",
+  "hook_photo": "avg-doom-poster--marvelkorea-v.jpg",
+  "hook_credit": "Marvel Korea",
+  "hook_focus_y": 0.4,
+  "items": [
+   {
+    "no": "2일",
+    "title": "100만 돌파",
+    "sub": "17일 오후, 개봉 이틀 만",
+    "en": "1M viewers in two days",
+    "photo": "av-premiere-arena--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "첫날",
+    "title": "67만 명",
+    "sub": "개봉일 하루 관객",
+    "en": "670K on opening day",
+    "photo": "avg-main-poster--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "CGV",
+    "title": "에그 67%",
+    "sub": "같은 날 개봉 듄3는 95%",
+    "en": "CGV egg 67%, Dune 3 at 95%",
+    "photo": "avg-doom-still--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "로튼",
+    "title": "44%",
+    "sub": "어벤져스 시리즈 최저",
+    "en": "Rotten Tomatoes 44%, series low",
+    "photo": "avg-trio--marvelkorea.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "혹평",
+    "title": "인물이 너무 많다",
+    "sub": "산만하다는 평이 많음",
+    "en": "Critics: too many heroes",
+    "photo": "avg-presscon--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "호평",
+    "title": "RDJ 닥터 둠",
+    "sub": "빌런 연기는 칭찬",
+    "en": "Praise: RDJ as Doctor Doom",
+    "photo": "avg-doom-poster--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "관람 팁",
+    "title": "149분·쿠키",
+    "sub": "쿠키 일반관 1개·특별관 2개",
+    "en": "149 min, 1-2 post-credit scenes",
+    "photo": "av-premiere-stage--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "오늘",
+    "title": "미국·일본 개봉",
+    "sub": "12월 18일 동시 개봉",
+    "en": "US and Japan open today",
+    "photo": "avj-poster--marveljapan-v.jpg",
+    "credit": "Marvel Japan",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 ♥1만",
+    "sub": "\"캐릭터 몰라서 저평가\"",
+    "en": "JP: low scores = didn't know them",
+    "photo": "avj-stage--marveljapan-v.jpg",
+    "credit": "Marvel Japan",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "미국 ♥2,438",
+    "sub": "\"4편 건너뛰고 5편 본 느낌\"",
+    "en": "US: like skipping to part 5",
+    "photo": "avj-audience--marveljapan-v.jpg",
+    "credit": "Marvel Japan",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "중국 6.3점",
+    "sub": "더우반 데뷔 점수, 시리즈 최저",
+    "en": "China: Douban 6.3, series low",
+    "photo": "avg-trio--marvelkorea.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   }
+  ],
+  "outro": [
+   "너는 극장 가?",
+   "같이 볼 친구 태그"
+  ],
+  "outro_en": "Tag who you're watching with",
+  "outro_photo": "avj-poster--marveljapan-v.jpg",
+  "outro_credit": "Marvel Japan"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "slug": "20261218-hyeonhok",
+ "reel": {
+  "kicker": "디즈니+ 현혹 · 해외 반응은 끝에",
+  "hook": [
+   "나만 벌써",
+   "홀렸어?"
+  ],
+  "hook_en": "Am I the only one already hooked?",
+  "hook_photo": "hh-two--disneypluskr-v.jpg",
+  "hook_credit": "Disney+ Korea",
+  "hook_focus_y": 0.4,
+  "items": [
+   {
+    "no": "1월 6일",
+    "title": "디즈니+ 공개",
+    "sub": "4·3·2화씩 나눠 공개",
+    "en": "Disney+ from Jan 6, 2027",
+    "photo": "hh-poster--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "배경",
+    "title": "1935년 경성",
+    "sub": "수지·김선호 주연",
+    "en": "Gyeongseong, 1935",
+    "photo": "hh-jh-land--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "수지",
+    "title": "송정화 역",
+    "sub": "50년 넘게 숨어 산 여인",
+    "en": "Suzy: a woman hidden 50+ years",
+    "photo": "hh-jh-sit--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "김선호",
+    "title": "윤이호 역",
+    "sub": "그녀를 그리는 화가",
+    "en": "Kim Seon-ho: the painter",
+    "photo": "hh-yih--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "원작",
+    "title": "평점 9.97",
+    "sub": "네이버웹툰, 조회 7,700만",
+    "en": "Webtoon rated 9.97, 77M views",
+    "photo": "hh-bayar--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "연출",
+    "title": "한재림 감독",
+    "sub": "'관상'·'더 킹' 감독 첫 시리즈",
+    "en": "Director Han Jae-rim's first series",
+    "photo": "hh-bayar-land--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "재회",
+    "title": "6년 만에",
+    "sub": "'스타트업' 이후 다시 만남",
+    "en": "Reunited 6 years after Start-Up",
+    "photo": "hh-two--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "인니 ♥31",
+    "sub": "\"5년 기다린 재회\"",
+    "en": "ID: a reunion we waited 5 years for",
+    "photo": "hh-poster--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "미국 ♥61",
+    "sub": "\"뱀파이어 수지 기대\"",
+    "en": "US: can't wait for vampire Suzy",
+    "photo": "hh-jh-sit--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "필리핀 ♥89",
+    "sub": "\"수지 분위기는 독보적\"",
+    "en": "PH: Suzy's aura is unmatched",
+    "photo": "hh-jh-land--disneypluskr-v.jpg",
+    "credit": "Disney+ Korea",
+    "focus_y": 0.45
+   }
+  ],
+  "outro": [
+   "홀려도 볼래?",
+   "같이 볼 친구 태그"
+  ],
+  "outro_en": "Tag who you'll watch it with",
+  "outro_photo": "hh-two--disneypluskr-v.jpg",
+  "outro_credit": "Disney+ Korea"
+ }
+}
