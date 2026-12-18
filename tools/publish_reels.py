@@ -128,7 +128,11 @@ def main():
         print(p); return
     for f in sorted(glob.glob("queue/reels/*.json")):
         job = json.load(open(f, encoding="utf-8"))
-        if not job.get("approved") or job.get("result"):
+        if job.get("result") or job.get("hold"):
+            continue
+        # §33 (운영자 12/18): 미리보기 보낸 뒤 1시간 넘게 답이 없으면 컨펌 없이 게시
+        auto = job.get("auto_approve_at")
+        if not job.get("approved") and not (auto and datetime.datetime.fromisoformat(auto) <= now):
             continue
         if datetime.datetime.fromisoformat(job["publish_at"]) > now:
             continue
