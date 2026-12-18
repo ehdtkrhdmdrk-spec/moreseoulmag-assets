@@ -11,5 +11,18 @@
  "video_volume": 1,
  "caption": "100만 봤는데, 평점은 왜 이럴까?🍅\n\n▪️ 이틀 만에 100만, 첫날 67만 명\n▪️ CGV 에그 67% (듄3 95%)\n▪️ 로튼토마토 44%, 시리즈 최저\n▪️ 혹평: 인물이 많아 산만 / 호평: RDJ 닥터 둠\n▪️ 149분·12세, 쿠키 일반관 1개·특별관 2개\n▪️ 오늘(12/18) 미국·일본 개봉\n\n너는 극장 가, 평 더 볼래? 👇\n(수치는 12/17 기준)\n📷 Marvel Korea · Marvel Japan\n\n#어벤져스둠스데이 #AvengersDoomsday #마블 #アベンジャーズ #復仇者聯盟",
  "last_error": "2026-12-18T18:02:27.277888+09:00 POST 17841477241682119/media: 400 {\"error\":{\"message\":\"Invalid parameter\",\"code\":100,\"type\":\"OAuthException\",\"error_subcode\":2207065,\"is_transient\":false,\"error_user_msg\":\"audio_id은(는) REELS 미디어 유형에 지원되지 않는 매개변수입니다.\",\"error_user_title\":\"미디어 유형에 지원되지 않는 매개변수\",\"fbtrace_id\":\"Ay6yIVE66SOstG91lCuwPFX\"}}",
- "attempts": 1
+ "attempts": 1,
+ "audio_fallback": {
+  "rejected_audio_id": "1047925694989476",
+  "used_audio_id": "878858706519103",
+  "used": "To The End - Elad Marish (재검색)"
+ },
+ "result": {
+  "media_id": "17950349328388296",
+  "audio_id": "878858706519103",
+  "id": "17950349328388296",
+  "media_audio_type": "MUSIC",
+  "permalink": "https://www.instagram.com/reel/DhFZo_msA8V/"
+ },
+ "published_at": "2026-12-18T18:11:31.525477+09:00"
 }
