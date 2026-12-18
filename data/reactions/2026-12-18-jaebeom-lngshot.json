@@ -1,0 +1,37 @@
+{
+ "collected_at": "2026-12-18T20:48:28.253283+09:00",
+ "topic": {
+  "slug": "jaebeom-lngshot",
+  "en": "Jay Park LNGSHOT Breakdance surprise stage",
+  "ja": "ジェイパーク LNGSHOT ブレイクダンス",
+  "zh": "朴載範 LNGSHOT 霹靂舞",
+  "ko": "박재범 롱샷 비보잉",
+  "published_after_days": 5
+ },
+ "youtube": {
+  "en": [],
+  "ja": [],
+  "zh": [],
+  "ko": []
+ },
+ "news": {
+  "en": [],
+  "ja": [],
+  "zh": [],
+  "ko": []
+ },
+ "reddit": {
+  "error": "HTTP Error 403: Blocked"
+ },
+ "yahoo_realtime_jp": [],
+ "ptt_tw": {
+  "KoreaDrama": [],
+  "KoreaStar": []
+ },
+ "filmarks_jp": {
+  "skipped": true
+ },
+ "tudum_kr": {
+  "skipped": true
+ }
+}
