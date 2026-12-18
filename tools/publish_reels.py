@@ -85,7 +85,11 @@ def retry_with_other_audio(token, uid, job, params, bad_id, err):
     if title:
         hits = search(token, uid, title).get("music") or []
         if isinstance(hits, list):
-            cands += [(h["audio_id"], f'{h.get("title")} - {h.get("display_artist")} (재검색)') for h in hits[:3]]
+            # same song only: search returns loose matches (12/18 "The End Of The World" → "To The End")
+            norm = lambda s: "".join(c for c in (s or "").lower() if c.isalnum())
+            song = norm(title.split(" - ")[0])
+            cands += [(h["audio_id"], f'{h.get("title")} - {h.get("display_artist")} (재검색)') for h in hits
+                      if song and norm(h.get("title")) and (norm(h.get("title")).startswith(song) or song.startswith(norm(h.get("title"))))][:3]
     cands += [(a, "최근 게시 성공 음원") for a in last_good_audio()[:3]]
     tried = {str(bad_id)}
     errors = [f"{bad_id}: {str(err)[:160]}"]
