@@ -61,6 +61,52 @@ def search(token, uid, query=None):
     return out
 
 
+def is_audio_error(e):
+    # 12/18: 2207065 "audio_id은(는) REELS 미디어 유형에 지원되지 않는 매개변수" for an audio that later lost API use
+    s = str(e)
+    return "2207065" in s or "audio" in s.lower()
+
+
+def last_good_audio():
+    """audio_ids that actually published via the API, newest first (queue/reels/done)."""
+    out = []
+    for f in sorted(glob.glob("queue/reels/done/*.json"), reverse=True):
+        r = (json.load(open(f, encoding="utf-8")).get("result") or {})
+        if r.get("audio_id") and r.get("media_audio_type") == "MUSIC" and r["audio_id"] not in out:
+            out.append(r["audio_id"])
+    return out
+
+
+def retry_with_other_audio(token, uid, job, params, bad_id, err):
+    """Never lose the post because of one audio: 1) same song re-searched (fresh audio_id),
+    2) music that already published fine via the API. Records what was used in job["audio_fallback"]."""
+    cands = []
+    title = job.get("audio_title") or job.get("audio_search")
+    if title:
+        hits = search(token, uid, title).get("music") or []
+        if isinstance(hits, list):
+            cands += [(h["audio_id"], f'{h.get("title")} - {h.get("display_artist")} (재검색)') for h in hits[:3]]
+    cands += [(a, "최근 게시 성공 음원") for a in last_good_audio()[:3]]
+    tried = {str(bad_id)}
+    errors = [f"{bad_id}: {str(err)[:160]}"]
+    for aid, label in cands:
+        if str(aid) in tried:
+            continue
+        tried.add(str(aid))
+        params["audio_configuration"] = json.dumps({"audio_id": aid,
+                                                    "audio_volume": job.get("audio_volume", 100),
+                                                    "video_volume": job.get("video_volume", 1)})
+        try:
+            cid = call("POST", f"{uid}/media", params)["id"]
+            job["audio_fallback"] = {"rejected_audio_id": bad_id, "used_audio_id": aid, "used": label}
+            return cid, aid
+        except RuntimeError as e2:
+            errors.append(f"{aid}: {str(e2)[:160]}")
+            if not is_audio_error(e2):
+                raise
+    raise RuntimeError("all audio candidates rejected: " + " | ".join(errors))
+
+
 def publish_one(token, uid, job):
     audio_id = job.get("audio_id")
     if not audio_id and job.get("audio_search"):
@@ -87,12 +133,15 @@ def publish_one(token, uid, job):
                                                ensure_ascii=False)
     try:
         cid = call("POST", f"{uid}/media", params)["id"]
-    except RuntimeError:
-        if not poll:
+    except RuntimeError as e:
+        if audio_id and is_audio_error(e):
+            cid, audio_id = retry_with_other_audio(token, uid, job, params, audio_id, e)
+        elif poll:
+            params.pop("poll_attachment")  # never lose the post because of the poll
+            job["poll_error"] = "poll rejected, published without poll"
+            cid = call("POST", f"{uid}/media", params)["id"]
+        else:
             raise
-        params.pop("poll_attachment")  # never lose the post because of the poll
-        job["poll_error"] = "poll rejected, published without poll"
-        cid = call("POST", f"{uid}/media", params)["id"]
     for _ in range(60):  # wait for Instagram to process the video (up to ~10 min)
         st = call("GET", cid, {"fields": "status_code,status", "access_token": token})
         if st.get("status_code") == "FINISHED":
