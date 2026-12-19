@@ -1,83 +1,50 @@
 [
  {
-  "slug": "jaypark-lngshot-kbs",
-  "en": "Jay Park LNGSHOT KBS Song Festival b-boy surprise",
-  "ja": "ジェイパーク LNGSHOT KBS歌謡大祝祭 ブレイキン",
-  "zh": "朴軫永 LNGSHOT KBS歌謠大祝祭 街舞",
-  "ko": "박재범 롱샷 가요대축제 비보잉",
+  "slug": "jaypark-lngshot-kbs2",
+  "en": "Jay Park LNGSHOT KBS breakdance",
+  "ja": "パク・ジェボム LNGSHOT 歌謡祭 ブレイキン",
+  "zh": "朴宰範 LNGSHOT KBS 街舞",
+  "ko": "박재범 롱샷 비보잉",
   "published_after_days": 7,
-  "ptt_q": "朴軫永",
+  "ptt_q": "朴宰範",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "yena-eunbi-kbs",
-  "en": "Choi Yena Kwon Eunbi KBS Song Festival unit stage",
-  "ja": "チェ・イェナ クォン・ウンビ KBS歌謡大祝祭 コラボステージ",
-  "zh": "崔叡娜 權恩妃 KBS歌謠大祝祭 合作舞台",
-  "ko": "최예나 권은비 가요대축제 합동무대",
+  "slug": "yena-eunbi-kbs2",
+  "en": "Yena Eunbi Mabo KBS",
+  "ja": "イェナ ウンビ 歌謡祭 コラボ",
+  "zh": "崔叡娜 權恩妃 歌謠大祝祭",
+  "ko": "최예나 권은비 마보",
   "published_after_days": 7,
-  "ptt_q": "崔叡娜",
+  "ptt_q": "權恩妃",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "bts-jackie-liang",
-  "en": "BTS tribute Jackie Liang New York subway",
-  "ja": "BTS ジャッキー・リャン 追悼 ニューヨーク 地下鉄",
-  "zh": "BTS 追悼 梁 紐約 地鐵 廚師",
-  "ko": "방탄소년단 재키 량 추모",
+  "slug": "bestie-jeonhyunmoo-kbs",
+  "en": "BESTie Love Condition 13 years Jun Hyun-moo KBS",
+  "ja": "BESTie 恋愛の条件 チョン・ヒョンム",
+  "zh": "BESTie 戀愛的條件 全炫茂",
+  "ko": "베스티 연애의 조건 전현무",
   "published_after_days": 7,
-  "ptt_q": "BTS 追悼",
+  "ptt_q": "BESTie",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "lisa-bape3",
-  "en": "Lisa BAPE collection launch release price",
-  "ja": "リサ BAPE コレクション 発売 価格",
-  "zh": "LISA BAPE 聯名 開賣 價格",
-  "ko": "리사 베이프 발매 가격",
-  "published_after_days": 7,
-  "ptt_q": "LISA BAPE",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "wave-to-earth-seoul",
-  "en": "wave to earth Seoul concert 2026",
-  "ja": "wave to earth ソウル公演 2026",
-  "zh": "wave to earth 首爾 演唱會 2026",
-  "ko": "웨이브투어스 서울 단독 콘서트",
-  "published_after_days": 14,
+  "slug": "wave-to-earth-tour",
+  "en": "wave to earth Radio City Music Hall review",
+  "ja": "wave to earth ライブ レポ",
+  "zh": "wave to earth 台北 演唱會",
+  "ko": "웨이브투어스 월드투어 라디오시티",
+  "published_after_days": 60,
   "ptt_q": "wave to earth",
   "ptt_boards": [
    "KoreaStar"
   ]
- },
- {
-  "slug": "avengers-korea-opening",
-  "en": "Avengers Doomsday South Korea box office record",
-  "ja": "アベンジャーズ ドゥームズデイ 韓国 興行",
-  "zh": "復仇者聯盟 末日審判 韓國 票房",
-  "ko": "어벤져스 둠스데이 한국 관객",
-  "published_after_days": 7,
-  "ptt_q": "復仇者聯盟5",
-  "ptt_boards": [
-   "movie"
-  ]
- },
- {
-  "slug": "cortis-variety3",
-  "en": "CORTIS Variety 26 Breakout Stars",
-  "ja": "CORTIS Variety ブレイクアウト",
-  "zh": "CORTIS Variety 新星",
-  "ko": "코르티스 버라이어티",
-  "published_after_days": 10,
-  "ja_social": "CORTIS Variety"
  }
 ]
