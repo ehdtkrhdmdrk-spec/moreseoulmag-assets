@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-19T20:34:51.426326+09:00",
+ "collected_at": "2026-12-20T00:56:53.775452+09:00",
  "posts": [
   {
    "id": "18137603314793471",
@@ -19,15 +19,15 @@
    "first_line": "나만 벌써 홀렸어?🩸",
    "first_len": 11,
    "insights": {
-    "reach": 134,
-    "views": 138,
+    "reach": 135,
+    "views": 139,
     "likes": 1,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3089,
-    "ig_reels_video_view_total_time": 413979
+    "ig_reels_avg_watch_time": 3120,
+    "ig_reels_video_view_total_time": 421256
    }
   },
   {
@@ -207,8 +207,8 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 3415,
-    "ig_reels_video_view_total_time": 577230
+    "ig_reels_avg_watch_time": 3397,
+    "ig_reels_video_view_total_time": 577573
    }
   },
   {
@@ -976,7 +976,7 @@
    "first_len": 26,
    "insights": {
     "reach": 167,
-    "views": 364,
+    "views": 365,
     "likes": 14,
     "comments": 0,
     "saved": 1,
