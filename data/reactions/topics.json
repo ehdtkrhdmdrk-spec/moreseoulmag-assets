@@ -1,55 +1,83 @@
 [
  {
-  "slug": "cortis-variety2",
-  "en": "CORTIS Variety breakout star",
-  "ja": "CORTIS ブレイクアウト Variety 選出",
-  "zh": "CORTIS 新星 美國 Variety 入選",
-  "ko": "코르티스 버라이어티 라이징 스타",
-  "published_after_days": 10,
-  "ja_social": "CORTIS Variety",
-  "ptt_q": "CORTIS",
+  "slug": "jaypark-lngshot-kbs",
+  "en": "Jay Park LNGSHOT KBS Song Festival b-boy surprise",
+  "ja": "ジェイパーク LNGSHOT KBS歌謡大祝祭 ブレイキン",
+  "zh": "朴軫永 LNGSHOT KBS歌謠大祝祭 街舞",
+  "ko": "박재범 롱샷 가요대축제 비보잉",
+  "published_after_days": 7,
+  "ptt_q": "朴軫永",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "tzuyu-johnny2",
-  "en": "Tzuyu Johnny W Korea",
-  "ja": "ツウィ ジャニー W Korea",
-  "zh": "周子瑜 Johnny 小狗",
-  "ko": "쯔위 쟈니 W 나 홀로 집에",
-  "published_after_days": 14,
-  "ptt_q": "周子瑜",
+  "slug": "yena-eunbi-kbs",
+  "en": "Choi Yena Kwon Eunbi KBS Song Festival unit stage",
+  "ja": "チェ・イェナ クォン・ウンビ KBS歌謡大祝祭 コラボステージ",
+  "zh": "崔叡娜 權恩妃 KBS歌謠大祝祭 合作舞台",
+  "ko": "최예나 권은비 가요대축제 합동무대",
+  "published_after_days": 7,
+  "ptt_q": "崔叡娜",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "lngshot-kbs",
-  "en": "LNGSHOT Jay Park KBS Song Festival",
-  "ja": "LNGSHOT ジェイパーク KBS歌謡大祝祭",
-  "zh": "LNGSHOT 朴軫永 KBS歌謠大祝祭",
-  "ko": "롱샷 박재범 가요대축제",
-  "published_after_days": 14
+  "slug": "bts-jackie-liang",
+  "en": "BTS tribute Jackie Liang New York subway",
+  "ja": "BTS ジャッキー・リャン 追悼 ニューヨーク 地下鉄",
+  "zh": "BTS 追悼 梁 紐約 地鐵 廚師",
+  "ko": "방탄소년단 재키 량 추모",
+  "published_after_days": 7,
+  "ptt_q": "BTS 追悼",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
  },
  {
-  "slug": "rescene-dias2",
-  "en": "RESCENE perfume DIAS pop-up Seoul",
-  "ja": "リセネ 香水 DIAS",
-  "zh": "RESCENE 香水 DIAS",
-  "ko": "리센느 디아스 향수",
-  "published_after_days": 14
- },
- {
-  "slug": "lisa-bape2",
-  "en": "Lisa BAPE collection fans queue",
-  "ja": "リサ BAPE 行列",
-  "zh": "LISA BAPE 聯名 開賣",
-  "ko": "리사 베이프 줄",
-  "published_after_days": 10,
+  "slug": "lisa-bape3",
+  "en": "Lisa BAPE collection launch release price",
+  "ja": "リサ BAPE コレクション 発売 価格",
+  "zh": "LISA BAPE 聯名 開賣 價格",
+  "ko": "리사 베이프 발매 가격",
+  "published_after_days": 7,
   "ptt_q": "LISA BAPE",
   "ptt_boards": [
    "KoreaStar"
   ]
+ },
+ {
+  "slug": "wave-to-earth-seoul",
+  "en": "wave to earth Seoul concert 2026",
+  "ja": "wave to earth ソウル公演 2026",
+  "zh": "wave to earth 首爾 演唱會 2026",
+  "ko": "웨이브투어스 서울 단독 콘서트",
+  "published_after_days": 14,
+  "ptt_q": "wave to earth",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "avengers-korea-opening",
+  "en": "Avengers Doomsday South Korea box office record",
+  "ja": "アベンジャーズ ドゥームズデイ 韓国 興行",
+  "zh": "復仇者聯盟 末日審判 韓國 票房",
+  "ko": "어벤져스 둠스데이 한국 관객",
+  "published_after_days": 7,
+  "ptt_q": "復仇者聯盟5",
+  "ptt_boards": [
+   "movie"
+  ]
+ },
+ {
+  "slug": "cortis-variety3",
+  "en": "CORTIS Variety 26 Breakout Stars",
+  "ja": "CORTIS Variety ブレイクアウト",
+  "zh": "CORTIS Variety 新星",
+  "ko": "코르티스 버라이어티",
+  "published_after_days": 10,
+  "ja_social": "CORTIS Variety"
  }
 ]
