@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T20:34:09.459171+09:00",
+ "collected_at": "2026-12-21T01:09:19.430475+09:00",
  "posts": [
   {
    "id": "18137603314793471",
@@ -201,14 +201,14 @@
    "first_len": 24,
    "insights": {
     "reach": 160,
-    "views": 189,
+    "views": 190,
     "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 3419,
-    "ig_reels_video_view_total_time": 588091
+    "ig_reels_avg_watch_time": 3405,
+    "ig_reels_video_view_total_time": 589176
    }
   },
   {
@@ -395,15 +395,15 @@
    "first_line": "작년엔 Mic Drop, 올해는 상남자🔥",
    "first_len": 22,
    "insights": {
-    "reach": 204,
-    "views": 232,
+    "reach": 205,
+    "views": 233,
     "likes": 3,
     "comments": 0,
     "saved": 0,
     "shares": 2,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6720,
-    "ig_reels_video_view_total_time": 1404604
+    "ig_reels_avg_watch_time": 6692,
+    "ig_reels_video_view_total_time": 1405472
    }
   },
   {
@@ -743,8 +743,8 @@
    "first_line": "롱샷이 도쿄 팝업 메시지까지 보냈네,, 🧥",
    "first_len": 23,
    "insights": {
-    "reach": 3,
-    "views": 3,
+    "reach": 4,
+    "views": 4,
     "likes": 1,
     "comments": 0,
     "saved": 0,
