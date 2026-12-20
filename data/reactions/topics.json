@@ -1,50 +1,64 @@
 [
  {
-  "slug": "jaypark-lngshot-kbs2",
-  "en": "Jay Park LNGSHOT KBS breakdance",
-  "ja": "パク・ジェボム LNGSHOT 歌謡祭 ブレイキン",
-  "zh": "朴宰範 LNGSHOT KBS 街舞",
-  "ko": "박재범 롱샷 비보잉",
-  "published_after_days": 7,
-  "ptt_q": "朴宰範",
+  "slug": "tvn-heartbeat",
+  "en": "Heartbeat Nam Joo-hyuk Han So-hee tvN drama",
+  "ja": "ハートビート ナム・ジュヒョク ハン・ソヒ",
+  "zh": "Heartbeat 南柱赫 韓素希 tvN",
+  "ko": "하트비트 남주혁 한소희",
+  "published_after_days": 14,
+  "ptt_q": "南柱赫",
   "ptt_boards": [
-   "KoreaStar"
+   "KoreaStar",
+   "KoreaDrama"
   ]
  },
  {
-  "slug": "yena-eunbi-kbs2",
-  "en": "Yena Eunbi Mabo KBS",
-  "ja": "イェナ ウンビ 歌謡祭 コラボ",
-  "zh": "崔叡娜 權恩妃 歌謠大祝祭",
-  "ko": "최예나 권은비 마보",
-  "published_after_days": 7,
-  "ptt_q": "權恩妃",
+  "slug": "tvn-whalestar",
+  "en": "Whale Star Choi Woo-shik Moon Ga-young Heo Nam-jun",
+  "ja": "ホエールスター チェ・ウシク ムン・ガヨン ホ・ナムジュン",
+  "zh": "鯨星 崔宇植 文佳煐 許南珠",
+  "ko": "고래별 최우식 문가영 허남준",
+  "published_after_days": 14,
+  "ptt_q": "崔宇植",
   "ptt_boards": [
-   "KoreaStar"
+   "KoreaStar",
+   "KoreaDrama"
   ]
  },
  {
-  "slug": "bestie-jeonhyunmoo-kbs",
-  "en": "BESTie Love Condition 13 years Jun Hyun-moo KBS",
-  "ja": "BESTie 恋愛の条件 チョン・ヒョンム",
-  "zh": "BESTie 戀愛的條件 全炫茂",
-  "ko": "베스티 연애의 조건 전현무",
-  "published_after_days": 7,
-  "ptt_q": "BESTie",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "wave-to-earth-tour",
-  "en": "wave to earth Radio City Music Hall review",
-  "ja": "wave to earth ライブ レポ",
-  "zh": "wave to earth 台北 演唱會",
-  "ko": "웨이브투어스 월드투어 라디오시티",
-  "published_after_days": 60,
+  "slug": "wave-to-earth-final",
+  "en": "wave to earth Seoul concert final show",
+  "ja": "ウェイブトゥアース ソウル公演",
+  "zh": "wave to earth 首爾 演唱會",
+  "ko": "웨이브투어스 서울 콘서트 마지막",
+  "published_after_days": 30,
   "ptt_q": "wave to earth",
   "ptt_boards": [
    "KoreaStar"
+  ]
+ },
+ {
+  "slug": "a2o-lite-neon",
+  "en": "A2O LITE NEON dance challenge",
+  "ja": "A2O LITE NEON ダンス",
+  "zh": "A2O LITE NEON 舞蹈",
+  "ko": "A2O LITE NEON 챌린지",
+  "published_after_days": 30,
+  "ptt_q": "A2O LITE",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "avengers-doomsday-korea-box",
+  "en": "Avengers Doomsday South Korea box office record",
+  "ja": "アベンジャーズ ドゥームズデイ 韓国 興行",
+  "zh": "復仇者聯盟5 韓國 票房",
+  "ko": "어벤져스 둠스데이 관객",
+  "published_after_days": 7,
+  "ptt_q": "復仇者聯盟",
+  "ptt_boards": [
+   "movie"
   ]
  }
 ]
