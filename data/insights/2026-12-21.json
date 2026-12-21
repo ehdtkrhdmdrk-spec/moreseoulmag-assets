@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-21T01:09:19.430475+09:00",
+ "collected_at": "2026-12-21T20:35:07.664043+09:00",
  "posts": [
   {
    "id": "18137603314793471",
@@ -26,8 +26,8 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 3120,
-    "ig_reels_video_view_total_time": 421256
+    "ig_reels_avg_watch_time": 3119,
+    "ig_reels_video_view_total_time": 424259
    }
   },
   {
@@ -200,15 +200,15 @@
    "first_line": "마틴, 생로랑 입으니 해외가 먼저 몰렸어요👀",
    "first_len": 24,
    "insights": {
-    "reach": 160,
-    "views": 190,
+    "reach": 161,
+    "views": 191,
     "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 3405,
-    "ig_reels_video_view_total_time": 589176
+    "ig_reels_avg_watch_time": 3389,
+    "ig_reels_video_view_total_time": 589848
    }
   },
   {
@@ -396,14 +396,14 @@
    "first_len": 22,
    "insights": {
     "reach": 205,
-    "views": 233,
+    "views": 234,
     "likes": 3,
     "comments": 0,
     "saved": 0,
     "shares": 2,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6692,
-    "ig_reels_video_view_total_time": 1405472
+    "ig_reels_avg_watch_time": 6663,
+    "ig_reels_video_view_total_time": 1405915
    }
   },
   {
@@ -591,8 +591,8 @@
     "saved": 0,
     "shares": 14,
     "total_interactions": 15,
-    "ig_reels_avg_watch_time": 2864,
-    "ig_reels_video_view_total_time": 337952
+    "ig_reels_avg_watch_time": 2845,
+    "ig_reels_video_view_total_time": 338642
    }
   },
   {
@@ -975,8 +975,8 @@
    "first_line": "손석구 돈키호테 액션씬, 에이타 덕분이었다? 🎬",
    "first_len": 26,
    "insights": {
-    "reach": 169,
-    "views": 370,
+    "reach": 171,
+    "views": 377,
     "likes": 14,
     "comments": 0,
     "saved": 1,
