@@ -1,6 +1,18 @@
 [
- {"slug":"sephora-store","queries":["Sephora store","Sephora storefront","Sephora shop"],"count":6},
- {"slug":"ion-orchard","queries":["ION Orchard","ION Orchard Singapore night"],"count":3},
- {"slug":"pasadena","queries":["Old Pasadena Colorado Boulevard","Pasadena Colorado Boulevard"],"count":3},
- {"slug":"oliveyoung","queries":["Olive Young store","Olive Young Myeongdong","Olive Young"],"count":4}
+ {
+  "slug": "la-bombonera",
+  "queries": [
+   "La Bombonera stadium Buenos Aires",
+   "Boca Juniors stadium exterior"
+  ],
+  "count": 4
+ },
+ {
+  "slug": "tokyo-garden-theater",
+  "queries": [
+   "Tokyo Garden Theater Ariake",
+   "Ariake Tokyo night concert hall"
+  ],
+  "count": 3
+ }
 ]
