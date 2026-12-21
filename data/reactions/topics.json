@@ -1,64 +1,71 @@
 [
  {
-  "slug": "tvn-heartbeat",
-  "en": "Heartbeat Nam Joo-hyuk Han So-hee tvN drama",
-  "ja": "ハートビート ナム・ジュヒョク ハン・ソヒ",
-  "zh": "Heartbeat 南柱赫 韓素希 tvN",
-  "ko": "하트비트 남주혁 한소희",
-  "published_after_days": 14,
-  "ptt_q": "南柱赫",
-  "ptt_boards": [
-   "KoreaStar",
-   "KoreaDrama"
-  ]
- },
- {
-  "slug": "tvn-whalestar",
-  "en": "Whale Star Choi Woo-shik Moon Ga-young Heo Nam-jun",
-  "ja": "ホエールスター チェ・ウシク ムン・ガヨン ホ・ナムジュン",
-  "zh": "鯨星 崔宇植 文佳煐 許南珠",
-  "ko": "고래별 최우식 문가영 허남준",
-  "published_after_days": 14,
-  "ptt_q": "崔宇植",
-  "ptt_boards": [
-   "KoreaStar",
-   "KoreaDrama"
-  ]
- },
- {
-  "slug": "wave-to-earth-final",
-  "en": "wave to earth Seoul concert final show",
-  "ja": "ウェイブトゥアース ソウル公演",
-  "zh": "wave to earth 首爾 演唱會",
-  "ko": "웨이브투어스 서울 콘서트 마지막",
-  "published_after_days": 30,
-  "ptt_q": "wave to earth",
+  "slug": "skz-hyunjin-dang",
+  "en": "Stray Kids Hyunjin DANG solo MV reaction",
+  "ja": "ヒョンジン DANG MV スキズ",
+  "zh": "Stray Kids 黃玹辰 DANG MV",
+  "ko": "스트레이키즈 현진 DANG 해외반응",
+  "published_after_days": 3,
+  "ja_social": "ヒョンジン DANG",
+  "ptt_q": "Stray Kids",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "a2o-lite-neon",
-  "en": "A2O LITE NEON dance challenge",
-  "ja": "A2O LITE NEON ダンス",
-  "zh": "A2O LITE NEON 舞蹈",
-  "ko": "A2O LITE NEON 챌린지",
-  "published_after_days": 30,
-  "ptt_q": "A2O LITE",
+  "slug": "tantara-part3",
+  "en": "Tantara Part 3 trailer Netflix Song Hye Kyo Gong Yoo",
+  "ja": "タンタラの詩 パート3 予告編",
+  "zh": "夢響年代 第三部 預告",
+  "ko": "천천히 강렬하게 파트3 예고편 해외반응",
+  "published_after_days": 3,
+  "ja_social": "タンタラの詩",
+  "ptt_q": "夢響年代",
+  "ptt_boards": [
+   "KoreaDrama"
+  ]
+ },
+ {
+  "slug": "xg-spotify-tokyo",
+  "en": "XG Spotify on Stage Tokyo IYKYK HYPNOTIZE",
+  "ja": "XG Spotify on Stage Tokyo",
+  "zh": "XG Spotify on Stage Tokyo 東京",
+  "ko": "XG 스포티파이 온 스테이지 도쿄",
+  "published_after_days": 4,
+  "ja_social": "XG Spotify on Stage",
+  "ptt_q": "XG",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "avengers-doomsday-korea-box",
-  "en": "Avengers Doomsday South Korea box office record",
-  "ja": "アベンジャーズ ドゥームズデイ 韓国 興行",
-  "zh": "復仇者聯盟5 韓國 票房",
-  "ko": "어벤져스 둠스데이 관객",
-  "published_after_days": 7,
-  "ptt_q": "復仇者聯盟",
+  "slug": "bts-instax-square2",
+  "en": "BTS Fujifilm instax SQUARE 2 collaboration",
+  "ja": "BTS 富士フイルム instax SQUARE 2",
+  "zh": "BTS 富士 instax SQUARE 2 聯名",
+  "ko": "BTS 후지필름 인스탁스 스퀘어 2",
+  "published_after_days": 10,
+  "ja_social": "BTS instax"
+ },
+ {
+  "slug": "park-jisung-tevez",
+  "en": "Park Ji-sung Messi Tevez farewell match",
+  "ja": "パク・チソン メッシ テベス 引退試合",
+  "zh": "朴智星 梅西 特維斯 告別賽",
+  "ko": "박지성 메시 테베스 은퇴전",
+  "published_after_days": 3
+ },
+ {
+  "slug": "a2o-neon-reaction",
+  "en": "A2O LITE NEON reaction hardest dance",
+  "ja": "A2O LITE NEON 反応 ダンス 難しい",
+  "zh": "A2O LITE NEON 反應 舞蹈",
+  "ko": "A2O LITE NEON 해외반응",
+  "published_after_days": 14,
+  "ja_social": "NEON A2O LITE",
+  "ptt_q": "A2O",
   "ptt_boards": [
-   "movie"
+   "KoreaStar"
   ]
  }
 ]
