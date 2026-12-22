@@ -1,11 +1,71 @@
 [
  {
-  "slug": "skz-hyunjin-dang",
-  "en": "Stray Kids Hyunjin DANG solo MV reaction",
-  "ja": "ヒョンジン DANG MV スキズ",
-  "zh": "Stray Kids 黃玹辰 DANG MV",
-  "ko": "스트레이키즈 현진 DANG 해외반응",
-  "published_after_days": 3,
+  "slug": "bts-run-brazil-kaka",
+  "en": "BTS Run BTS Brazil Kaka futsal episode",
+  "ja": "BTS Run BTS ブラジル カカ",
+  "zh": "防彈少年團 Run BTS 巴西 卡卡",
+  "ko": "방탄소년단 달려라 방탄 카카 브라질 해외반응",
+  "published_after_days": 4,
+  "ja_social": "Run BTS カカ",
+  "ptt_q": "防彈少年團",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "lsrf-boompala-sutra",
+  "en": "LE SSERAFIM BOOMPALA Heart Sutra meaning monk lyrics",
+  "ja": "LE SSERAFIM BOOMPALA 般若心経 歌詞",
+  "zh": "LE SSERAFIM BOOMPALA 般若心經 歌詞",
+  "ko": "르세라핌 붐팔라 반야심경 해외반응",
+  "published_after_days": 14,
+  "ja_social": "BOOMPALA 般若心経",
+  "ptt_q": "LE SSERAFIM",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "sbs-gayo-daejeon-2026",
+  "en": "SBS Gayo Daejeon 2026 lineup",
+  "ja": "SBS 歌謡大典 2026 ラインナップ",
+  "zh": "2026 SBS 歌謠大戰 陣容",
+  "ko": "2026 SBS 가요대전 해외반응",
+  "published_after_days": 7,
+  "ja_social": "SBS歌謡大典",
+  "ptt_q": "SBS歌謠大戰",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "ald1-cosmopolitan-cover",
+  "en": "ALPHA DRIVE ONE Cosmopolitan Korea January cover",
+  "ja": "ALPHA DRIVE ONE コスモポリタン",
+  "zh": "ALPHA DRIVE ONE Cosmopolitan 封面",
+  "ko": "알파드라이브원 코스모폴리탄 커버 해외반응",
+  "published_after_days": 5,
+  "ja_social": "ALPHA DRIVE ONE",
+  "ptt_q": "ALPHA DRIVE ONE",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "oliveyoung-us-irvine",
+  "en": "Olive Young Irvine Spectrum store opening K-beauty line",
+  "ja": "オリーブヤング アメリカ アーバイン 3号店",
+  "zh": "Olive Young 美國 爾灣 開幕",
+  "ko": "올리브영 미국 어바인 3호점 현지 반응",
+  "published_after_days": 7
+ },
+ {
+  "slug": "skz-hyunjin-dang-2",
+  "en": "Hyunjin DANG MV reaction Stray Kids",
+  "ja": "ヒョンジン DANG MV 反応",
+  "zh": "玄振 DANG MV 反應",
+  "ko": "스키즈 현진 DANG 해외반응",
+  "published_after_days": 4,
   "ja_social": "ヒョンジン DANG",
   "ptt_q": "Stray Kids",
   "ptt_boards": [
@@ -13,59 +73,11 @@
   ]
  },
  {
-  "slug": "tantara-part3",
-  "en": "Tantara Part 3 trailer Netflix Song Hye Kyo Gong Yoo",
-  "ja": "タンタラの詩 パート3 予告編",
-  "zh": "夢響年代 第三部 預告",
-  "ko": "천천히 강렬하게 파트3 예고편 해외반응",
-  "published_after_days": 3,
-  "ja_social": "タンタラの詩",
-  "ptt_q": "夢響年代",
-  "ptt_boards": [
-   "KoreaDrama"
-  ]
- },
- {
-  "slug": "xg-spotify-tokyo",
-  "en": "XG Spotify on Stage Tokyo IYKYK HYPNOTIZE",
-  "ja": "XG Spotify on Stage Tokyo",
-  "zh": "XG Spotify on Stage Tokyo 東京",
-  "ko": "XG 스포티파이 온 스테이지 도쿄",
-  "published_after_days": 4,
-  "ja_social": "XG Spotify on Stage",
-  "ptt_q": "XG",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "bts-instax-square2",
-  "en": "BTS Fujifilm instax SQUARE 2 collaboration",
-  "ja": "BTS 富士フイルム instax SQUARE 2",
-  "zh": "BTS 富士 instax SQUARE 2 聯名",
-  "ko": "BTS 후지필름 인스탁스 스퀘어 2",
-  "published_after_days": 10,
-  "ja_social": "BTS instax"
- },
- {
-  "slug": "park-jisung-tevez",
-  "en": "Park Ji-sung Messi Tevez farewell match",
-  "ja": "パク・チソン メッシ テベス 引退試合",
-  "zh": "朴智星 梅西 特維斯 告別賽",
-  "ko": "박지성 메시 테베스 은퇴전",
-  "published_after_days": 3
- },
- {
-  "slug": "a2o-neon-reaction",
-  "en": "A2O LITE NEON reaction hardest dance",
-  "ja": "A2O LITE NEON 反応 ダンス 難しい",
-  "zh": "A2O LITE NEON 反應 舞蹈",
-  "ko": "A2O LITE NEON 해외반응",
-  "published_after_days": 14,
-  "ja_social": "NEON A2O LITE",
-  "ptt_q": "A2O",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
+  "slug": "kbeauty-xmas-gift-global",
+  "en": "best Korean skincare holiday gift set 2026 Amazon Sephora K-beauty",
+  "ja": "韓国コスメ クリスマスコフレ 2026 Qoo10",
+  "zh": "韓國美妝 聖誕禮盒 2026",
+  "ko": "K뷰티 크리스마스 선물 해외 인기",
+  "published_after_days": 10
  }
 ]
