@@ -14,5 +14,21 @@
    "Ariake Tokyo night concert hall"
   ],
   "count": 3
+ },
+ {
+  "slug": "kintex-ilsan",
+  "queries": [
+   "KINTEX Goyang exhibition center",
+   "Kintex Ilsan exterior"
+  ],
+  "count": 3
+ },
+ {
+  "slug": "kbeauty-shelf",
+  "queries": [
+   "Korean cosmetics skincare products shelf",
+   "Seoul cosmetics store skincare display"
+  ],
+  "count": 4
  }
 ]
