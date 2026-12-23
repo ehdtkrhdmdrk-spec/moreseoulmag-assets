@@ -1,37 +1,50 @@
 [
  {
-  "slug": "bts-run-brazil-kaka",
-  "en": "BTS Run BTS Brazil Kaka futsal episode",
-  "ja": "BTS Run BTS ブラジル カカ",
-  "zh": "防彈少年團 Run BTS 巴西 卡卡",
-  "ko": "방탄소년단 달려라 방탄 카카 브라질 해외반응",
-  "published_after_days": 4,
-  "ja_social": "Run BTS カカ",
+  "slug": "bts-ishowspeed-hooligan",
+  "en": "BTS IShowSpeed Hooligan challenge",
+  "ja": "BTS IShowSpeed Hooligan チャレンジ",
+  "zh": "防彈少年團 IShowSpeed Hooligan",
+  "ko": "방탄소년단 아이쇼스피드 훌리건 챌린지 해외반응",
+  "published_after_days": 3,
+  "ja_social": "IShowSpeed BTS",
   "ptt_q": "防彈少年團",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "lsrf-boompala-sutra",
-  "en": "LE SSERAFIM BOOMPALA Heart Sutra meaning monk lyrics",
-  "ja": "LE SSERAFIM BOOMPALA 般若心経 歌詞",
-  "zh": "LE SSERAFIM BOOMPALA 般若心經 歌詞",
-  "ko": "르세라핌 붐팔라 반야심경 해외반응",
-  "published_after_days": 14,
-  "ja_social": "BOOMPALA 般若心経",
-  "ptt_q": "LE SSERAFIM",
+  "slug": "jimin-like-crazy-1-5b",
+  "en": "Jimin Like Crazy 1.5 billion Spotify streams",
+  "ja": "ジミン Like Crazy Spotify 15億",
+  "zh": "智旻 Like Crazy Spotify 15億",
+  "ko": "지민 라이크 크레이지 스포티파이 15억 해외반응",
+  "published_after_days": 3,
+  "ja_social": "Like Crazy 15億",
+  "ptt_q": "朴智旻",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "skz-leeknow-know-trailer",
+  "en": "Stray Kids Lee Know KNOW trailer solo debut",
+  "ja": "リノ KNOW トレーラー ソロデビュー",
+  "zh": "Lee Know KNOW 預告 Solo 出道",
+  "ko": "리노 KNOW 트레일러 솔로 데뷔 해외반응",
+  "published_after_days": 3,
+  "ja_social": "リノ KNOW",
+  "ptt_q": "Stray Kids",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
   "slug": "sbs-gayo-daejeon-2026",
-  "en": "SBS Gayo Daejeon 2026 lineup",
-  "ja": "SBS 歌謡大典 2026 ラインナップ",
-  "zh": "2026 SBS 歌謠大戰 陣容",
+  "en": "SBS Gayo Daejeon 2026 lineup MC",
+  "ja": "SBS 歌謡大典 2026",
+  "zh": "2026 SBS 歌謠大戰",
   "ko": "2026 SBS 가요대전 해외반응",
-  "published_after_days": 7,
+  "published_after_days": 4,
   "ja_social": "SBS歌謡大典",
   "ptt_q": "SBS歌謠大戰",
   "ptt_boards": [
@@ -39,45 +52,36 @@
   ]
  },
  {
-  "slug": "ald1-cosmopolitan-cover",
-  "en": "ALPHA DRIVE ONE Cosmopolitan Korea January cover",
-  "ja": "ALPHA DRIVE ONE コスモポリタン",
-  "zh": "ALPHA DRIVE ONE Cosmopolitan 封面",
-  "ko": "알파드라이브원 코스모폴리탄 커버 해외반응",
-  "published_after_days": 5,
-  "ja_social": "ALPHA DRIVE ONE",
-  "ptt_q": "ALPHA DRIVE ONE",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "oliveyoung-us-irvine",
-  "en": "Olive Young Irvine Spectrum store opening K-beauty line",
-  "ja": "オリーブヤング アメリカ アーバイン 3号店",
-  "zh": "Olive Young 美國 爾灣 開幕",
-  "ko": "올리브영 미국 어바인 3호점 현지 반응",
-  "published_after_days": 7
- },
- {
-  "slug": "skz-hyunjin-dang-2",
-  "en": "Hyunjin DANG MV reaction Stray Kids",
-  "ja": "ヒョンジン DANG MV 反応",
-  "zh": "玄振 DANG MV 反應",
-  "ko": "스키즈 현진 DANG 해외반응",
+  "slug": "p1harmony-billboard200",
+  "en": "P1Harmony Billboard 200 top 10 third time",
+  "ja": "P1Harmony ビルボード200 トップ10",
+  "zh": "P1Harmony Billboard 200 前十",
+  "ko": "P1Harmony 빌보드 200 톱10 해외반응",
   "published_after_days": 4,
-  "ja_social": "ヒョンジン DANG",
-  "ptt_q": "Stray Kids",
+  "ja_social": "P1Harmony",
+  "ptt_q": "P1Harmony",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "kbeauty-xmas-gift-global",
-  "en": "best Korean skincare holiday gift set 2026 Amazon Sephora K-beauty",
-  "ja": "韓国コスメ クリスマスコフレ 2026 Qoo10",
-  "zh": "韓國美妝 聖誕禮盒 2026",
-  "ko": "K뷰티 크리스마스 선물 해외 인기",
-  "published_after_days": 10
+  "slug": "lngshot-xmas-remix",
+  "en": "LNGSHOT Christmas remix visualizer Beep Beep",
+  "ja": "LNGSHOT クリスマス",
+  "zh": "LNGSHOT 聖誕",
+  "ko": "롱샷 크리스마스 캐롤 리믹스 해외반응",
+  "published_after_days": 5
+ },
+ {
+  "slug": "hwanseung-yeonae5",
+  "en": "EXchange 5 Transit Love season 5 premiere date January 27",
+  "ja": "恋愛バトン 5 配信日 環乗恋愛5",
+  "zh": "換乘戀愛5 播出日期",
+  "ko": "환승연애5 공개일 해외반응",
+  "published_after_days": 5,
+  "ptt_q": "換乘戀愛",
+  "ptt_boards": [
+   "KoreaDrama"
+  ]
  }
 ]
