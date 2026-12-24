@@ -1,87 +1,45 @@
 [
  {
-  "slug": "bts-ishowspeed-hooligan",
-  "en": "BTS IShowSpeed Hooligan challenge",
-  "ja": "BTS IShowSpeed Hooligan チャレンジ",
-  "zh": "防彈少年團 IShowSpeed Hooligan",
-  "ko": "방탄소년단 아이쇼스피드 훌리건 챌린지 해외반응",
-  "published_after_days": 3,
-  "ja_social": "IShowSpeed BTS",
-  "ptt_q": "防彈少年團",
+  "slug": "hearts2hearts-gayo-growl",
+  "en": "Hearts2Hearts SBS Gayo Daejeon Growl stage",
+  "ja": "Hearts2Hearts 歌謠大戦 ウルロン ステージ",
+  "zh": "Hearts2Hearts SBS歌謠大戰 Growl 舞台",
+  "ko": "하츠투하츠 가요대전 으르렁 무대 해외반응",
+  "published_after_days": 2,
+  "ja_social": "Hearts2Hearts 歌謠大戦",
+  "ptt_q": "Hearts2Hearts",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "jimin-like-crazy-1-5b",
-  "en": "Jimin Like Crazy 1.5 billion Spotify streams",
-  "ja": "ジミン Like Crazy Spotify 15億",
-  "zh": "智旻 Like Crazy Spotify 15億",
-  "ko": "지민 라이크 크레이지 스포티파이 15억 해외반응",
-  "published_after_days": 3,
-  "ja_social": "Like Crazy 15億",
-  "ptt_q": "朴智旻",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "skz-leeknow-know-trailer",
-  "en": "Stray Kids Lee Know KNOW trailer solo debut",
-  "ja": "リノ KNOW トレーラー ソロデビュー",
-  "zh": "Lee Know KNOW 預告 Solo 出道",
-  "ko": "리노 KNOW 트레일러 솔로 데뷔 해외반응",
-  "published_after_days": 3,
-  "ja_social": "リノ KNOW",
-  "ptt_q": "Stray Kids",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "sbs-gayo-daejeon-2026",
-  "en": "SBS Gayo Daejeon 2026 lineup MC",
-  "ja": "SBS 歌謡大典 2026",
-  "zh": "2026 SBS 歌謠大戰",
-  "ko": "2026 SBS 가요대전 해외반응",
+  "slug": "enhypen-billboard200-no1",
+  "en": "ENHYPEN Billboard 200 number one Hot 100 debut",
+  "ja": "ENHYPEN ビルボード200 1位 Hot100 初登場",
+  "zh": "ENHYPEN Billboard 200 第一名 Hot 100",
+  "ko": "엔하이픈 빌보드 200 1위 핫100 해외반응",
   "published_after_days": 4,
-  "ja_social": "SBS歌謡大典",
-  "ptt_q": "SBS歌謠大戰",
+  "ja_social": "ENHYPEN ビルボード1位",
+  "ptt_q": "ENHYPEN",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "p1harmony-billboard200",
-  "en": "P1Harmony Billboard 200 top 10 third time",
-  "ja": "P1Harmony ビルボード200 トップ10",
-  "zh": "P1Harmony Billboard 200 前十",
-  "ko": "P1Harmony 빌보드 200 톱10 해외반응",
-  "published_after_days": 4,
-  "ja_social": "P1Harmony",
-  "ptt_q": "P1Harmony",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
+  "slug": "sbs-gayo-day2-1225",
+  "en": "SBS Gayo Daejeon day 2 Stray Kids ATEEZ BABYMONSTER SHINee lineup",
+  "ja": "SBS 歌謠大戦 2日目 Stray Kids ATEEZ BABYMONSTER SHINee",
+  "zh": "SBS歌謠大戰 第二天 Stray Kids ATEEZ BABYMONSTER SHINee",
+  "ko": "SBS 가요대전 2일차 스트레이키즈 에이티즈 해외반응",
+  "published_after_days": 3
  },
  {
-  "slug": "lngshot-xmas-remix",
-  "en": "LNGSHOT Christmas remix visualizer Beep Beep",
-  "ja": "LNGSHOT クリスマス",
-  "zh": "LNGSHOT 聖誕",
-  "ko": "롱샷 크리스마스 캐롤 리믹스 해외반응",
-  "published_after_days": 5
- },
- {
-  "slug": "hwanseung-yeonae5",
-  "en": "EXchange 5 Transit Love season 5 premiere date January 27",
-  "ja": "恋愛バトン 5 配信日 環乗恋愛5",
-  "zh": "換乘戀愛5 播出日期",
-  "ko": "환승연애5 공개일 해외반응",
-  "published_after_days": 5,
-  "ptt_q": "換乘戀愛",
-  "ptt_boards": [
-   "KoreaDrama"
-  ]
+  "slug": "oliveyoung-foreign-1tril",
+  "en": "Olive Young foreign tourists 1 trillion won sales",
+  "ja": "オリーブヤング 外国人 売上 1兆ウォン",
+  "zh": "Olive Young 外國觀光客 營收 1兆韓元",
+  "ko": "올리브영 외국인 구매 1조 해외반응",
+  "published_after_days": 14,
+  "ja_social": "オリーブヤング 外国人"
  }
 ]
