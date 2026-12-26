@@ -1,0 +1,77 @@
+{
+ "collected_at": "2026-12-26T20:52:22.829794+09:00",
+ "topic": {
+  "slug": "nickelhaus-donkey-zipup-japan",
+  "en": "Nickelhaus donkey hoodie zip-up Japan Musinsa",
+  "ja": "ニッケルハウス ドンキー ジップアップ",
+  "zh": "Nickelhaus 驢子 連帽外套",
+  "ko": "니켈하우스 동키 후드집업 일본",
+  "published_after_days": 30
+ },
+ "youtube": {
+  "en": [],
+  "ja": [
+   {
+    "id": "sKbyfBA3Xww",
+    "url": "https://www.youtube.com/watch?v=sKbyfBA3Xww",
+    "title": "日本で一番売れた韓国パーカー、渋谷で実物が見れる #Shorts",
+    "channel": "Mode-K | 韓国ファッション",
+    "published": "2026-12-11T09:58:10Z",
+    "views": 373,
+    "likes": 1,
+    "comment_count": 0,
+    "top_comments": []
+   }
+  ],
+  "zh": [],
+  "ko": [
+   {
+    "id": "cMcCITnVJk8",
+    "url": "https://www.youtube.com/watch?v=cMcCITnVJk8",
+    "title": "일본 시부야 한복판 한국 옷 사러 오픈런 #무신사 #K패션 #역직구",
+    "channel": "꿀노트",
+    "published": "2026-12-17T06:30:00Z",
+    "views": 1018,
+    "likes": 1,
+    "comment_count": 1,
+    "top_comments": [
+     {
+      "likes": 0,
+      "text": "일본에서 한국 브랜드 줄 서는 거 보면 신기하네요. 요즘 무신사에서 뭐 사세요?"
+     }
+    ]
+   },
+   {
+    "id": "4MgnTJflyQA",
+    "url": "https://www.youtube.com/watch?v=4MgnTJflyQA",
+    "title": "일본 홀린 무신사…도쿄 시부야 역대 최대 K패션 팝업 #Shorts",
+    "channel": "패션유통 인사이트 P753",
+    "published": "2026-12-22T14:30:33Z",
+    "views": 935,
+    "likes": 1,
+    "comment_count": 0,
+    "top_comments": []
+   }
+  ]
+ },
+ "news": {
+  "en": [],
+  "ja": [],
+  "zh": [],
+  "ko": []
+ },
+ "reddit": {
+  "error": "HTTP Error 403: Blocked"
+ },
+ "yahoo_realtime_jp": [],
+ "ptt_tw": {
+  "KoreaDrama": [],
+  "KoreaStar": []
+ },
+ "filmarks_jp": {
+  "skipped": true
+ },
+ "tudum_kr": {
+  "skipped": true
+ }
+}
