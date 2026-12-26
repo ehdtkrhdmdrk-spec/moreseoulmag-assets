@@ -44,5 +44,51 @@
   "zh": "SBS歌謠大戰 第二天 舞台 Stray Kids",
   "ko": "가요대전 2일차 무대 해외반응",
   "published_after_days": 2
+ },
+ {
+  "slug": "ishowspeed-korea-visit",
+  "en": "IShowSpeed Korea visit Seoul stream hanbok Gyeongbokgung",
+  "ja": "IShowSpeed 韓国 ソウル 配信 景福宮 韓服",
+  "zh": "IShowSpeed 韓國 首爾 直播 景福宮 韓服",
+  "ko": "아이쇼스피드 방한 경복궁 한복 해외반응",
+  "published_after_days": 3,
+  "ja_social": "IShowSpeed 韓国",
+  "ptt_q": "IShowSpeed",
+  "ptt_boards": [
+   "KoreaStar",
+   "Hip-Hop"
+  ]
+ },
+ {
+  "slug": "ishowspeed-kiiikiii-balun",
+  "en": "IShowSpeed KiiiKiii 404 Balun Seoul pop-up",
+  "ja": "IShowSpeed KiiiKiii 404 ソウル ポップアップ",
+  "zh": "IShowSpeed KiiiKiii 404 首爾 快閃",
+  "ko": "아이쇼스피드 키키 404 발룬 팝업",
+  "published_after_days": 3
+ },
+ {
+  "slug": "tiara-sbs-gayo-30th",
+  "en": "T-ara SBS Gayo Daejeon 30th anniversary stage reunion",
+  "ja": "T-ara SBS歌謡大戦 再結成 ステージ",
+  "zh": "T-ara SBS歌謠大戰 合體 舞台",
+  "ko": "티아라 가요대전 30주년 무대 해외반응",
+  "published_after_days": 3
+ },
+ {
+  "slug": "ateez-hongjoong-67-pyderin",
+  "en": "ATEEZ Hongjoong 67 challenge Pyderin Seongsu pop-up",
+  "ja": "ATEEZ ホンジュン 67 チャレンジ ソンス ポップアップ",
+  "zh": "ATEEZ 洪中 67 挑戰 聖水洞 快閃",
+  "ko": "에이티즈 홍중 67 챌린지 피더린 성수 팝업",
+  "published_after_days": 3
+ },
+ {
+  "slug": "brown-eyed-girls-abracadabra-2026",
+  "en": "Brown Eyed Girls Abracadabra 2026 performance video",
+  "ja": "ブラウンアイドガールズ Abracadabra 2026 パフォーマンス",
+  "zh": "Brown Eyed Girls Abracadabra 2026 舞蹈",
+  "ko": "브라운아이드걸스 아브라카다브라 2026 해외반응",
+  "published_after_days": 3
  }
 ]
