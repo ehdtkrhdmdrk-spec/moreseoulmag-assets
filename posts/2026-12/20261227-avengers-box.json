@@ -1,0 +1,122 @@
+{
+ "slug": "20261227-avengers-box",
+ "reel": {
+  "kicker": "어벤져스 · 해외 성적은 끝에",
+  "hook": [
+   "혹평이었는데",
+   "역대 2위?"
+  ],
+  "hook_en": "Bad reviews, 2nd-biggest opening",
+  "hook_photo": "avg-doom-poster--marvelkorea-v.jpg",
+  "hook_credit": "Marvel Korea",
+  "hook_focus_y": 0.4,
+  "items": [
+   {
+    "no": "한국",
+    "title": "402만 명",
+    "sub": "12/25까지, 10일 연속 1위",
+    "en": "4.02M viewers in Korea",
+    "photo": "avg-main-poster--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "속도",
+    "title": "300만 7일",
+    "sub": "엔드게임은 3일 걸림",
+    "en": "3M in 7 days, Endgame took 3",
+    "photo": "avg-presscon--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "2위",
+    "title": "듄3 65만",
+    "sub": "같은 날 기준 격차 약 5배",
+    "en": "Dune 3 at 650K in 2nd",
+    "photo": "avg-doom-still--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "평점",
+    "title": "로튼 시리즈 최저",
+    "sub": "그래도 관객은 몰렸다",
+    "en": "Lowest RT score of the series",
+    "photo": "avg-trio--marvelkorea.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "제작비",
+    "title": "약 4억 달러",
+    "sub": "손익분기 약 10억 달러",
+    "en": "Budget about $400M",
+    "photo": "av-premiere-arena--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "전망",
+    "title": "22.5억 달러+",
+    "sub": "해외 예측 최종 성적",
+    "en": "Forecast: $2.25B+ worldwide",
+    "photo": "av-premiere-stage--marvelkorea-v.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 기록",
+    "title": "북미 3.65억 달러",
+    "sub": "역대 최고 첫 주말 매출",
+    "en": "US: record $365M opening",
+    "photo": "avj-poster--marveljapan-v.jpg",
+    "credit": "Marvel Japan",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 기록",
+    "title": "전 세계 9.75억",
+    "sub": "엔드게임 다음 역대 2위",
+    "en": "World: $975M, 2nd ever",
+    "photo": "avj-stage--marveljapan-v.jpg",
+    "credit": "Marvel Japan",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "인도 ♥210",
+    "sub": "\"마블 팬으로서 200% 만족\"",
+    "en": "India: 200% satisfied as a Marvel fan",
+    "photo": "avj-stage--marveljapan-v.jpg",
+    "credit": "Marvel Japan",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "미국 ♥931",
+    "sub": "\"이 눈빛, 우린 끝났다\"",
+    "en": "US: that stare, we're so doomed",
+    "photo": "avj-audience--marveljapan-v.jpg",
+    "credit": "Marvel Japan",
+    "focus_y": 0.45
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 추천 10",
+    "sub": "\"이야기를 제대로 못 풀었다\"",
+    "en": "Taiwan PTT: it can't tell a story",
+    "photo": "avg-trio--marvelkorea.jpg",
+    "credit": "Marvel Korea",
+    "focus_y": 0.45
+   }
+  ],
+  "outro": [
+   "너는 봤어?",
+   "같이 본 친구 태그"
+  ],
+  "outro_en": "Tag who you watched it with",
+  "outro_photo": "avj-poster--marveljapan-v.jpg",
+  "outro_credit": "Marvel Japan"
+ }
+}
