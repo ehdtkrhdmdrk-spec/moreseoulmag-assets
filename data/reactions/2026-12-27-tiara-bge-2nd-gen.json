@@ -1,0 +1,37 @@
+{
+ "collected_at": "2026-12-27T20:48:57.214218+09:00",
+ "topic": {
+  "slug": "tiara-bge-2nd-gen",
+  "en": "T-ara Brown Eyed Girls 2nd generation comeback stage reaction",
+  "ja": "T-ARA BEG 2世代 パフォーマンス 反応",
+  "zh": "T-ARA BEG 二代 舞台 反應",
+  "ko": "티아라 브아걸 2세대 무대 해외반응",
+  "published_after_days": 5
+ },
+ "youtube": {
+  "en": [],
+  "ja": [],
+  "zh": [],
+  "ko": []
+ },
+ "news": {
+  "en": [],
+  "ja": [],
+  "zh": [],
+  "ko": []
+ },
+ "reddit": {
+  "error": "HTTP Error 403: Blocked"
+ },
+ "yahoo_realtime_jp": [],
+ "ptt_tw": {
+  "KoreaDrama": [],
+  "KoreaStar": []
+ },
+ "filmarks_jp": {
+  "skipped": true
+ },
+ "tudum_kr": {
+  "skipped": true
+ }
+}

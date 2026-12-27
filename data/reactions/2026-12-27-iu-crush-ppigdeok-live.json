@@ -1,0 +1,41 @@
+{
+ "collected_at": "2026-12-27T20:47:37.861970+09:00",
+ "topic": {
+  "slug": "iu-crush-ppigdeok-live",
+  "en": "IU Crush Ppigdeok live stage concert",
+  "ja": "IU クラッシュ ピグドク ライブ コンサート",
+  "zh": "IU Crush 삐그덕 演唱會 同台",
+  "ko": "아이유 크러쉬 삐그덕 콘서트 해외반응",
+  "published_after_days": 3,
+  "ja_social": "IU クラッシュ ピグドク",
+  "ptt_q": "IU Crush",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ "youtube": {
+  "en": [],
+  "ja": [],
+  "zh": [],
+  "ko": []
+ },
+ "news": {
+  "en": [],
+  "ja": [],
+  "zh": [],
+  "ko": []
+ },
+ "reddit": {
+  "error": "HTTP Error 403: Blocked"
+ },
+ "yahoo_realtime_jp": [],
+ "ptt_tw": {
+  "KoreaStar": []
+ },
+ "filmarks_jp": {
+  "skipped": true
+ },
+ "tudum_kr": {
+  "skipped": true
+ }
+}
