@@ -1,94 +1,58 @@
 [
  {
-  "slug": "musinsa-tokyo-popup-shibuya",
-  "en": "Musinsa Tokyo pop-up Shibuya Korean fashion brands",
-  "ja": "ムシンサ 渋谷 ポップアップ 韓国ファッション",
-  "zh": "Musinsa 東京 澀谷 快閃 韓國服飾",
-  "ko": "무신사 도쿄 팝업 일본 반응",
-  "published_after_days": 14,
-  "ja_social": "ムシンサ 渋谷 ポップアップ",
-  "ptt_q": "Musinsa",
+  "slug": "iu-crush-ppigdeok-live",
+  "en": "IU Crush Ppigdeok live stage concert",
+  "ja": "IU クラッシュ ピグドク ライブ コンサート",
+  "zh": "IU Crush 삐그덕 演唱會 同台",
+  "ko": "아이유 크러쉬 삐그덕 콘서트 해외반응",
+  "published_after_days": 3,
+  "ja_social": "IU クラッシュ ピグドク",
+  "ptt_q": "IU Crush",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "nickelhaus-donkey-zipup-japan",
-  "en": "Nickelhaus donkey hoodie zip-up Japan Musinsa",
-  "ja": "ニッケルハウス ドンキー ジップアップ",
-  "zh": "Nickelhaus 驢子 連帽外套",
-  "ko": "니켈하우스 동키 후드집업 일본",
-  "published_after_days": 30
+  "slug": "theboyz-concert-2026",
+  "en": "THE BOYZ 2026 concert Seoul fancam reaction",
+  "ja": "THE BOYZ コンサート 2026 ソウル",
+  "zh": "THE BOYZ 演唱會 2026 首爾",
+  "ko": "더보이즈 콘서트 2026 해외반응",
+  "published_after_days": 4,
+  "ja_social": "THE BOYZ コンサート"
  },
  {
-  "slug": "lee-know-know-trailer",
-  "en": "Lee Know KNOW solo trailer Han Ga-in reaction",
-  "ja": "リノ KNOW ソロ トレーラー ハン・ガイン",
-  "zh": "李旻浩 KNOW 單曲 預告 韓嘉人",
-  "ko": "리노 KNOW 트레일러 한가인 해외반응",
-  "published_after_days": 5,
-  "ja_social": "リノ KNOW トレーラー"
+  "slug": "show-musiccore-japan-2027",
+  "en": "Show! Music Core in Japan 2027 Belluna Dome lineup",
+  "ja": "音楽中心 JAPAN 2027 ベルーナドーム ラインナップ",
+  "zh": "Show! Music Core in JAPAN 2027 陣容",
+  "ko": "쇼음악중심 in JAPAN 2027 라인업",
+  "published_after_days": 10,
+  "ja_social": "音楽中心 JAPAN ベルーナドーム"
  },
  {
-  "slug": "jimin-like-crazy-1-5b-v2",
+  "slug": "jimin-like-crazy-1-5b-v3",
   "en": "Jimin Like Crazy 1.5 billion Spotify streams",
   "ja": "ジミン Like Crazy 15億 Spotify",
   "zh": "智旻 Like Crazy 15億 Spotify",
   "ko": "지민 Like Crazy 15억 스트리밍 해외반응",
-  "published_after_days": 4
+  "published_after_days": 5
  },
  {
-  "slug": "sbs-gayo-day2-stages",
-  "en": "SBS Gayo Daejeon day 2 performances Stray Kids BABYMONSTER CORTIS",
-  "ja": "SBS歌謡大戦 2日目 ステージ スキズ",
-  "zh": "SBS歌謠大戰 第二天 舞台 Stray Kids",
-  "ko": "가요대전 2일차 무대 해외반응",
-  "published_after_days": 2
+  "slug": "oftheblue-jyp-wet-concert",
+  "en": "of the blue JYP WET concert Park Jin-young audience",
+  "ja": "oftheblue パク・ジニョン コンサート WET",
+  "zh": "oftheblue 朴軫永 演唱會 WET",
+  "ko": "오브더블루 박진영 콘서트 WET",
+  "published_after_days": 4,
+  "ja_social": "オブザブルー"
  },
  {
-  "slug": "ishowspeed-korea-visit",
-  "en": "IShowSpeed Korea visit Seoul stream hanbok Gyeongbokgung",
-  "ja": "IShowSpeed 韓国 ソウル 配信 景福宮 韓服",
-  "zh": "IShowSpeed 韓國 首爾 直播 景福宮 韓服",
-  "ko": "아이쇼스피드 방한 경복궁 한복 해외반응",
-  "published_after_days": 3,
-  "ja_social": "IShowSpeed 韓国",
-  "ptt_q": "IShowSpeed",
-  "ptt_boards": [
-   "KoreaStar",
-   "Hip-Hop"
-  ]
- },
- {
-  "slug": "ishowspeed-kiiikiii-balun",
-  "en": "IShowSpeed KiiiKiii 404 Balun Seoul pop-up",
-  "ja": "IShowSpeed KiiiKiii 404 ソウル ポップアップ",
-  "zh": "IShowSpeed KiiiKiii 404 首爾 快閃",
-  "ko": "아이쇼스피드 키키 404 발룬 팝업",
-  "published_after_days": 3
- },
- {
-  "slug": "tiara-sbs-gayo-30th",
-  "en": "T-ara SBS Gayo Daejeon 30th anniversary stage reunion",
-  "ja": "T-ara SBS歌謡大戦 再結成 ステージ",
-  "zh": "T-ara SBS歌謠大戰 合體 舞台",
-  "ko": "티아라 가요대전 30주년 무대 해외반응",
-  "published_after_days": 3
- },
- {
-  "slug": "ateez-hongjoong-67-pyderin",
-  "en": "ATEEZ Hongjoong 67 challenge Pyderin Seongsu pop-up",
-  "ja": "ATEEZ ホンジュン 67 チャレンジ ソンス ポップアップ",
-  "zh": "ATEEZ 洪中 67 挑戰 聖水洞 快閃",
-  "ko": "에이티즈 홍중 67 챌린지 피더린 성수 팝업",
-  "published_after_days": 3
- },
- {
-  "slug": "brown-eyed-girls-abracadabra-2026",
-  "en": "Brown Eyed Girls Abracadabra 2026 performance video",
-  "ja": "ブラウンアイドガールズ Abracadabra 2026 パフォーマンス",
-  "zh": "Brown Eyed Girls Abracadabra 2026 舞蹈",
-  "ko": "브라운아이드걸스 아브라카다브라 2026 해외반응",
-  "published_after_days": 3
+  "slug": "tiara-bge-2nd-gen",
+  "en": "T-ara Brown Eyed Girls 2nd generation comeback stage reaction",
+  "ja": "T-ARA BEG 2世代 パフォーマンス 反応",
+  "zh": "T-ARA BEG 二代 舞台 反應",
+  "ko": "티아라 브아걸 2세대 무대 해외반응",
+  "published_after_days": 5
  }
 ]
