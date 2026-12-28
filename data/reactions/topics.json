@@ -1,4 +1,7 @@
 [
- {"slug":"iu-crush-ppigdeok-live-v2","en":"IU Crush concert surprise","ja":"IU クラッシュ コンサート","zh":"IU Crush 演唱會","ko":"아이유 크러쉬 콘서트","published_after_days":2,"ja_social":"IU クラッシュ","ptt_q":"IU","ptt_boards":["KoreaStar"],"langs_extra":["es","pt"]},
- {"slug":"newjeans-comeback-2027","en":"NewJeans comeback 2027","ja":"NewJeans カムバック 2027","zh":"NewJeans 回歸 2027","ko":"뉴진스 컴백 2027","published_after_days":7,"ja_social":"NewJeans カムバック","ptt_q":"NewJeans","ptt_boards":["KoreaStar"]}
+ {"slug":"aespa-marvel-doom","en":"aespa Marvel Doctor Doom collection","ja":"aespa マーベル ドクタードゥーム","zh":"aespa 漫威 毀滅博士","ko":"에스파 마블 닥터 둠 무신사","published_after_days":7,"ja_social":"aespa マーベル","ptt_q":"aespa","ptt_boards":["KoreaStar"]},
+ {"slug":"xtns-sm-rookie","en":"XTNS SM Entertainment new boy group","ja":"XTNS SM 新人 ボーイズグループ","zh":"XTNS SM 新男團","ko":"SM 신인 XTNS 익스틴스","published_after_days":14,"ja_social":"XTNS SM","ptt_q":"XTNS","ptt_boards":["KoreaStar"]},
+ {"slug":"ishowspeed-korea-exit","en":"IShowSpeed Korea trip","ja":"IShowSpeed 韓国","zh":"IShowSpeed 韓國","ko":"아이쇼스피드 한국 방문","published_after_days":5,"ja_social":"IShowSpeed 韓国","ptt_q":"Speed","ptt_boards":["KoreaStar"]},
+ {"slug":"jing-boran-korea","en":"Jing Boran Korea Shall We Fall in Love","ja":"ジン・ボーラン 韓国","zh":"井柏然 韓國 抵韓","ko":"정백연 입국","published_after_days":5,"ja_social":"井柏然"},
+ {"slug":"portraits-of-delusion-suzy","en":"Bae Suzy Kim Seon-ho Portraits of Delusion","ja":"ペ・スジ キム・ソノ 現惑","zh":"秀智 金宣虎 現惑","ko":"현혹 수지 김선호","published_after_days":10,"ja_social":"現惑 スジ","ptt_q":"現惑","ptt_boards":["KoreaDrama"]}
 ]
