@@ -1,0 +1,113 @@
+{
+ "slug": "20261228-musiccore-japan",
+ "reel": {
+  "kicker": "음악중심 · 해외 반응은 끝에",
+  "hook": [
+   "40만이 몰린",
+   "그 돔이 돌아온다"
+  ],
+  "hook_en": "The 400K-applicant dome show returns",
+  "hook_photo": "auto/belluna-dome-3--openverse.jpg",
+  "hook_credit": "DX Broadrec · CC BY-SA 3.0 · Wikimedia",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "no": "일정",
+    "title": "3월 13~14일",
+    "sub": "2027 음악중심 in JAPAN",
+    "en": "Music Core in Japan, Mar 13-14, 2027",
+    "photo": "auto/belluna-dome-4--commons.jpg",
+    "credit": "Haruakibay · CC BY-SA 4.0 · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "no": "장소",
+    "title": "베루나돔",
+    "sub": "사이타마 세이부 라이온즈 홈",
+    "en": "Belluna Dome, Saitama",
+    "photo": "auto/belluna-dome-5--commons.jpg",
+    "credit": "Stck w · CC BY-SA 4.0 · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "no": "1차 라인업",
+    "title": "17팀 확정",
+    "sub": "유노윤호·나연·NCT JNJM",
+    "en": "17 acts in the first lineup",
+    "photo": "auto/belluna-dome-1--openverse.jpg",
+    "credit": "Oki2 yui · CC BY-SA 4.0 · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "no": "4세대·신인",
+    "title": "ILLIT·TWS",
+    "sub": "NMIXX·CORTIS·NEXZ",
+    "en": "ILLIT, TWS, NMIXX, CORTIS, NEXZ",
+    "photo": "kpop-stage--photo-1470229722913-7c0e2dbbafd3.jpg",
+    "credit": "Unsplash",
+    "focus_y": 0.5
+   },
+   {
+    "no": "지난 기록",
+    "title": "신청 40만 명",
+    "sub": "2024년 7만 석 전석 매진",
+    "en": "2024: ~400K applied, 70K seats",
+    "photo": "auto/belluna-dome-3--openverse.jpg",
+    "credit": "DX Broadrec · CC BY-SA 3.0 · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "no": "이번엔",
+    "title": "더 길게",
+    "sub": "현장에서만 볼 특별 무대",
+    "en": "Longer show, live-only stages",
+    "photo": "kpop-crowd--photo-1567942712661-82b9b407abbf.jpg",
+    "credit": "Unsplash",
+    "focus_y": 0.5
+   },
+   {
+    "no": "남은 것",
+    "title": "추가 라인업",
+    "sub": "티켓 가격·예매일은 미공개",
+    "en": "More acts and ticket info to come",
+    "photo": "auto/belluna-dome-4--commons.jpg",
+    "credit": "Haruakibay · CC BY-SA 4.0 · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 1,001뷰",
+    "sub": "\"리센느는 왜 없어?\"",
+    "en": "EN: What about Rescene?",
+    "photo": "auto/belluna-dome-5--commons.jpg",
+    "credit": "Stck w · CC BY-SA 4.0 · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "중화권 963뷰",
+    "sub": "\"나연·ILLIT 다 돔 간다\"",
+    "en": "ZH: Nayeon and ILLIT go to the dome",
+    "photo": "kpop-stage--photo-1470229722913-7c0e2dbbafd3.jpg",
+    "credit": "Unsplash",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 9,374뷰",
+    "sub": "\"좋지만 원정 팬은 부담\"",
+    "en": "JP: fun, but tough for traveling fans",
+    "photo": "auto/belluna-dome-1--openverse.jpg",
+    "credit": "Oki2 yui · CC BY-SA 4.0 · Wikimedia",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "같이 갈 친구에게",
+   "보내기"
+  ],
+  "outro_en": "Send this to your concert buddy",
+  "outro_photo": "auto/belluna-dome-3--openverse.jpg",
+  "outro_credit": "DX Broadrec · CC BY-SA 3.0 · Wikimedia"
+ }
+}
