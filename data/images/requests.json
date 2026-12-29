@@ -1,2 +1,4 @@
-[{"slug":"belluna-dome","queries":["Belluna Dome","Seibu Dome","MetLife Dome"],"count":5},
- {"slug":"olympic-park-arena","queries":["Olympic Park Seoul","Handball Gymnasium Seoul","Olympic Hall Seoul"],"count":5}]
+[{"slug":"lotte-tower","queries":["Lotte World Tower","Lotte World Tower fireworks","Lotte World Tower night"],"count":6},
+ {"slug":"bosingak","queries":["Bosingak","Bosingak Belfry","Jongno Bosingak"],"count":4},
+ {"slug":"gwanghwamun","queries":["Gwanghwamun Square night","Gwanghwamun Gate night"],"count":4},
+ {"slug":"musinsa-store","queries":["Musinsa Standard store","Musinsa store Seoul"],"count":4}]
