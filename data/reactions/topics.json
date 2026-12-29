@@ -1,62 +1,15 @@
 [
  {
-  "slug": "jungkook-melon-1b",
-  "en": "Jungkook Melon Bronze Club 1 billion streams",
-  "ja": "ジョングク Melon 10億 ストリーミング",
-  "zh": "田柾國 Melon 10億 串流",
-  "ko": "정국 멜론 10억 브론즈 클럽",
-  "published_after_days": 10,
-  "ja_social": "ジョングク Melon 10億",
-  "ptt_q": "田柾國",
+  "slug": "oliveyoung-foreign-1229",
+  "en": "Olive Young foreign tourists K-beauty Japan Taiwan shopping",
+  "ja": "オリーブヤング 日本人 観光客 韓国コスメ 爆買い",
+  "zh": "OLIVE YOUNG 韓國 美妝 台灣 旅客 必買",
+  "ko": "올리브영 외국인 매출 1조 일본 여행사",
+  "published_after_days": 30,
+  "ja_social": "オリーブヤング 韓国",
+  "ptt_q": "Olive Young",
   "ptt_boards": [
-   "KoreaStar"
+   "Korea"
   ]
- },
- {
-  "slug": "ishowspeed-mbc-longshot",
-  "en": "IShowSpeed MBC Gayo Daejejeon Longshot",
-  "ja": "IShowSpeed MBC歌謡大祭典 LNGSHOT",
-  "zh": "IShowSpeed MBC歌謠大祭典 LNGSHOT",
-  "ko": "아이쇼스피드 가요대제전 롱샷",
-  "published_after_days": 10,
-  "ja_social": "IShowSpeed 歌謡大祭典",
-  "ptt_q": "Speed 歌謠大祭典",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "mbc-gayo-2026-lineup",
-  "en": "MBC Music Festival 2026 lineup Karina Minho host",
-  "ja": "MBC歌謡大祭典 2026 ラインナップ カリナ",
-  "zh": "MBC歌謠大祭典 2026 Karina 珉豪",
-  "ko": "MBC 가요대제전 2026 라인업 카리나 민호",
-  "published_after_days": 14,
-  "ja_social": "MBC歌謡大祭典 2026",
-  "ptt_q": "MBC歌謠大祭典",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "pippp-atrp-debut",
-  "en": "PIPPP ATRP girl group Aurora debut",
-  "ja": "PIPPP ATRP ガールズグループ",
-  "zh": "PIPPP ATRP 女團 出道",
-  "ko": "핍 PIPPP 아린 소속사 걸그룹",
-  "published_after_days": 10,
-  "ja_social": "PIPPP ATRP",
-  "ptt_q": "PIPPP",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "hanlim-graduation-1229",
-  "en": "Hanlim Arts High School graduation idols Longshot Woojin",
-  "ja": "ハンリム芸術高校 卒業式 アイドル",
-  "zh": "漢林藝術高中 畢業典禮 偶像",
-  "ko": "한림예고 졸업식 롱샷 우진 졸업사진",
-  "published_after_days": 7
  }
 ]
