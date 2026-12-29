@@ -1,0 +1,104 @@
+{
+ "slug": "20261229-lotte-countdown",
+ "reel": {
+  "kicker": "서울 새해맞이 · 해외 반응은 끝에",
+  "hook": [
+   "2만8천 발",
+   "자정에 터진다"
+  ],
+  "hook_en": "28,000 fireworks over Seoul at midnight",
+  "hook_photo": "auto/lotte-tower-5--commons.jpg",
+  "hook_credit": "HyunJae Park · Public domain · Wikimedia",
+  "hook_focus_y": 0.4,
+  "items": [
+   {
+    "no": "12.31",
+    "title": "밤 11시 54분",
+    "sub": "롯데월드타워 불꽃 시작",
+    "en": "Starts Dec 31, 11:54PM KST",
+    "photo": "auto/lotte-tower-6--commons.jpg",
+    "credit": "HyunJae Park · Public domain · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "no": "규모",
+    "title": "2만8천 발",
+    "sub": "불꽃+레이저+미디어아트",
+    "en": "28,000 fireworks plus lasers",
+    "photo": "auto/lotte-tower-5--commons.jpg",
+    "credit": "HyunJae Park · Public domain · Wikimedia",
+    "focus_y": 0.4
+   },
+   {
+    "no": "길이",
+    "title": "약 16분",
+    "sub": "자정을 넘겨 이어지는 쇼",
+    "en": "About 16 minutes across midnight",
+    "photo": "auto/lotte-tower-1--openverse.jpg",
+    "credit": "Teddy Cross · CC BY-SA 2.0 · Wikimedia",
+    "focus_y": 0.4
+   },
+   {
+    "no": "연출",
+    "title": "빨간 타워",
+    "sub": "타워가 붉게 물든다",
+    "en": "The tower will glow red",
+    "photo": "auto/lotte-tower-3--openverse.jpg",
+    "credit": "Ox1997cow · CC BY 3.0 · Wikimedia",
+    "focus_y": 0.4
+   },
+   {
+    "no": "왜 크게?",
+    "title": "60·10주년",
+    "sub": "롯데 창립 60년·타워 개장 10년",
+    "en": "Lotte 60 yrs, tower 10 yrs",
+    "photo": "auto/lotte-tower-4--openverse.jpg",
+    "credit": "tkazec · CC BY 2.0 · Flickr",
+    "focus_y": 0.4
+   },
+   {
+    "no": "한 곳 더",
+    "title": "명동도 함께",
+    "sub": "명동·잠실 동시 카운트다운",
+    "en": "Myeongdong counts down too",
+    "photo": "auto/myeongdong-night-2--commons.jpg",
+    "credit": "Sgroey · CC BY-SA 4.0 · Wikimedia",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 X ♥141",
+    "sub": "\"사상 최대급, 재밌겠다\"",
+    "en": "JP: 'biggest ever, looks fun'",
+    "photo": "auto/lotte-tower-2--openverse.jpg",
+    "credit": "cloud.shepherd · CC BY 2.0 · Flickr",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 TVBS",
+    "sub": "\"가요대제전도 이 불꽃으로\"",
+    "en": "TW: MBC show joins the countdown",
+    "photo": "auto/lotte-tower-6--commons.jpg",
+    "credit": "HyunJae Park · Public domain · Wikimedia",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 매체",
+    "sub": "\"2만8천 발로 2027 환영\"",
+    "en": "US/EN: a 28,000-firework welcome",
+    "photo": "auto/lotte-tower-5--commons.jpg",
+    "credit": "HyunJae Park · Public domain · Wikimedia",
+    "focus_y": 0.4
+   }
+  ],
+  "outro": [
+   "12/31 같이 볼 사람",
+   "에게 보내기"
+  ],
+  "outro_en": "Send to your NYE buddy",
+  "outro_photo": "auto/lotte-tower-1--openverse.jpg",
+  "outro_credit": "Teddy Cross · CC BY-SA 2.0 · Wikimedia"
+ }
+}
