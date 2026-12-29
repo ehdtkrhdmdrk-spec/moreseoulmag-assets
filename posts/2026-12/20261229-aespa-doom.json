@@ -1,0 +1,26 @@
+{
+ "slug": "20261229-aespa-doom",
+ "reel": {
+  "kicker": "aespa × MARVEL · 해외 반응은 끝에",
+  "hook": ["aespa가", "닥터 둠이 됐다"],
+  "hook_en": "aespa x Marvel: the Doctor Doom drop",
+  "hook_photo": "mb-aespa-1--aespa.png",
+  "hook_credit": "aespa 공식 인스타",
+  "hook_focus_y": 0.4,
+  "items": [
+   {"no": "12.28", "title": "무신사 단독", "sub": "프리오더 오전 11시 시작", "en": "Preorder opened Dec 28 on MUSINSA", "photo": "mb-aespa-1--aespa.png", "credit": "aespa 공식 인스타", "focus_y": 0.4},
+   {"no": "컬렉션", "title": "MY æNERGY", "sub": "굿즈 7종 구성", "en": "7 items in the collection", "photo": "daily-karina-santa--aespa-official.jpg", "credit": "aespa 공식 인스타", "focus_y": 0.35},
+   {"no": "콘셉트", "title": "닥터 둠", "sub": "〈어벤져스: 둠스데이〉 빌런", "en": "Inspired by Doomsday's villain", "photo": "mb-aespa-2--aespa.png", "credit": "aespa 공식 인스타", "focus_y": 0.4},
+   {"no": "마감", "title": "1월 10일", "sub": "밤 11시 59분까지", "en": "Preorder ends Jan 10, 11:59PM KST", "photo": "mb-aespa-1--aespa.png", "credit": "aespa 공식 인스타", "focus_y": 0.4},
+   {"no": "배송", "title": "2월 15일부터", "sub": "순차 발송", "en": "Ships from Feb 15", "photo": "daily-karina-santa--aespa-official.jpg", "credit": "aespa 공식 인스타", "focus_y": 0.35},
+   {"no": "주의", "title": "3월 중순", "sub": "플러시 키링·포카 홀더", "en": "Plush keyring, holder: mid-March", "photo": "mb-aespa-2--aespa.png", "credit": "aespa 공식 인스타", "focus_y": 0.4},
+   {"no": "해외 반응", "title": "브라질 X", "sub": "\"누가 살 거야?\" ♥1,028", "en": "BR: QUEM VAI COMPRAR?", "photo": "mb-aespa-1--aespa.png", "credit": "aespa 공식 인스타", "focus_y": 0.4},
+   {"no": "해외 반응", "title": "일본 X", "sub": "구매대행 글이 줄줄이", "en": "JP: proxy-buying posts pile up", "photo": "daily-karina-santa--aespa-official.jpg", "credit": "aespa 공식 인스타", "focus_y": 0.35},
+   {"no": "해외 반응", "title": "인도네시아", "sub": "\"PECAH!(대박)\" 유튜브", "en": "ID: 'PECAH!' merch video", "photo": "mb-aespa-2--aespa.png", "credit": "aespa 공식 인스타", "focus_y": 0.4}
+  ],
+  "outro": ["마감 1월 10일", "MY에게 보내기"],
+  "outro_en": "Send this to a fellow MY",
+  "outro_photo": "mb-aespa-1--aespa.png",
+  "outro_credit": "aespa 공식 인스타"
+ }
+}
