@@ -574,5 +574,86 @@
   "page": "https://commons.wikimedia.org/wiki/File:Moment_of_Saitama_Seibu_Lions_Victory_at_MetLife_Dome.jpg",
   "source": "commons",
   "query": "MetLife Dome"
+ },
+ "lotte-tower-1--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lotte_World_Tower_at_sunset.jpg",
+  "title": "Lotte World Tower at sunset",
+  "author": "Teddy Cross",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=42291878",
+  "source": "openverse",
+  "query": "Lotte World Tower"
+ },
+ "lotte-tower-2--openverse.jpg": {
+  "url": "https://live.staticflickr.com/5630/22074455581_85f3877681_b.jpg",
+  "title": "Lotte World Tower",
+  "author": "cloud.shepherd",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/34907359@N08/22074455581",
+  "source": "openverse",
+  "query": "Lotte World Tower"
+ },
+ "lotte-tower-3--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Lotte_World_Tower_near_Cheongdam_Bridge.jpg",
+  "title": "Lotte World Tower near Cheongdam Bridge",
+  "author": "Ox1997cow",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=84469965",
+  "source": "openverse",
+  "query": "Lotte World Tower"
+ },
+ "lotte-tower-4--openverse.jpg": {
+  "url": "https://live.staticflickr.com/456/20480201501_84510bb7d9_b.jpg",
+  "title": "Lotte World Tower at sunset",
+  "author": "tkazec",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/114274498@N06/20480201501",
+  "source": "openverse",
+  "query": "Lotte World Tower"
+ },
+ "lotte-tower-5--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lotte_World_Tower_Fireworks_01.jpg/1920px-Lotte_World_Tower_Fireworks_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Lotte World Tower Fireworks 01.jpg",
+  "author": "HyunJae Park",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Lotte_World_Tower_Fireworks_01.jpg",
+  "source": "commons",
+  "query": "Lotte World Tower fireworks"
+ },
+ "lotte-tower-6--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Lotte_World_Tower_Fireworks_02.jpg/1920px-Lotte_World_Tower_Fireworks_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Lotte World Tower Fireworks 02.jpg",
+  "author": "HyunJae Park",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Lotte_World_Tower_Fireworks_02.jpg",
+  "source": "commons",
+  "query": "Lotte World Tower fireworks"
+ },
+ "bosingak-1--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Korea-Seoul-Bosingak-05.jpg",
+  "title": "File:Korea-Seoul-Bosingak-05.jpg",
+  "author": "Steve46814 (talk)",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=4343998",
+  "source": "openverse",
+  "query": "Bosingak"
+ },
+ "bosingak-2--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Bosingak_-_panoramio.jpg",
+  "title": "Bosingak - panoramio",
+  "author": "danmairen",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=46497801",
+  "source": "openverse",
+  "query": "Bosingak"
+ },
+ "bosingak-3--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Bosingak_Belfry_Seoul_Glocke_bell_%2825876702947%29.jpg/1920px-Bosingak_Belfry_Seoul_Glocke_bell_%2825876702947%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Bosingak Belfry Seoul Glocke bell (25876702947).jpg",
+  "author": "FLASHPACKER TRAVELGUIDE",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bosingak_Belfry_Seoul_Glocke_bell_(25876702947).jpg",
+  "source": "commons",
+  "query": "Bosingak Belfry"
  }
 }
