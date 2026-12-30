@@ -1,4 +1,80 @@
 [
- {"slug": "skz-cnn-nye-2027", "en": "Stray Kids CNN New Year's Eve Live", "ja": "Stray Kids CNN 年越し 特番", "zh": "Stray Kids CNN 跨年", "ko": "스트레이 키즈 CNN 새해 전야", "published_after_days": 14, "ja_social": "スキズ CNN", "ptt_q": "Stray Kids", "ptt_boards": ["KoreaStar"]},
- {"slug": "bosingak-bell-2027", "en": "Bosingak bell ringing New Year Seoul 2027", "ja": "普信閣 除夜の鐘 ソウル", "zh": "普信閣 跨年 敲鐘 首爾", "ko": "보신각 제야의 종 2027", "published_after_days": 14, "ja_social": "普信閣 除夜の鐘", "ptt_q": "普信閣", "ptt_boards": ["Korea"]}
+ {
+  "slug": "bestie-tws-love-options",
+  "en": "BESTie Love Options TWS",
+  "ja": "BESTie Love Options TWS",
+  "zh": "BESTie 戀愛的條件 TWS",
+  "ko": "베스티 연애의 조건 투어스",
+  "published_after_days": 14,
+  "ja_social": "BESTie Love Options",
+  "ptt_q": "BESTie",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "exo-chen-baekhyun-xiumin-leave",
+  "en": "EXO Chen Baekhyun Xiumin leave SM",
+  "ja": "EXO チェンベクシ 契約終了",
+  "zh": "EXO 燦白賢 CBX 合約 終止",
+  "ko": "첸백시 엑소 탈퇴 계약 종료",
+  "published_after_days": 4,
+  "ja_social": "チェンベクシ 契約終了",
+  "ptt_q": "EXO",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "mbc-gayo-nye-2026",
+  "en": "MBC Gayo Daejejeon 2026 lineup",
+  "ja": "MBC 歌謡大祭典 2026",
+  "zh": "MBC 歌謠大祭典 2026",
+  "ko": "MBC 가요대제전 2026",
+  "published_after_days": 7,
+  "ja_social": "歌謡大祭典",
+  "ptt_q": "歌謠大祭典",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "v-birthday-1230",
+  "en": "BTS V 30th birthday",
+  "ja": "BTS V テテ 誕生日 30歳",
+  "zh": "防彈少年團 V 金泰亨 生日 30歲",
+  "ko": "뷔 생일 30살",
+  "published_after_days": 4,
+  "ja_social": "テテ 誕生日",
+  "ptt_q": "金泰亨",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "joshua-24hours",
+  "en": "Joshua SEVENTEEN 24hours",
+  "ja": "ジョシュア SEVENTEEN 24hours",
+  "zh": "Joshua SEVENTEEN 24hours",
+  "ko": "조슈아 24hours",
+  "published_after_days": 4,
+  "ja_social": "JOSHUA 24hours",
+  "ptt_q": "SEVENTEEN",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "mark-lee-windmill",
+  "en": "Mark Lee WINDMILL",
+  "ja": "マーク WINDMILL NCT",
+  "zh": "Mark WINDMILL NCT",
+  "ko": "마크 리 WINDMILL",
+  "published_after_days": 10,
+  "ja_social": "マーク WINDMILL",
+  "ptt_q": "Mark",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ }
 ]
