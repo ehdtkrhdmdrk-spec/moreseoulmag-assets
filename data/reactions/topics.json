@@ -1,15 +1,4 @@
 [
- {
-  "slug": "oliveyoung-foreign-1229",
-  "en": "Olive Young foreign tourists K-beauty Japan Taiwan shopping",
-  "ja": "オリーブヤング 日本人 観光客 韓国コスメ 爆買い",
-  "zh": "OLIVE YOUNG 韓國 美妝 台灣 旅客 必買",
-  "ko": "올리브영 외국인 매출 1조 일본 여행사",
-  "published_after_days": 30,
-  "ja_social": "オリーブヤング 韓国",
-  "ptt_q": "Olive Young",
-  "ptt_boards": [
-   "Korea"
-  ]
- }
+ {"slug": "skz-cnn-nye-2027", "en": "Stray Kids CNN New Year's Eve Live", "ja": "Stray Kids CNN 年越し 特番", "zh": "Stray Kids CNN 跨年", "ko": "스트레이 키즈 CNN 새해 전야", "published_after_days": 14, "ja_social": "スキズ CNN", "ptt_q": "Stray Kids", "ptt_boards": ["KoreaStar"]},
+ {"slug": "bosingak-bell-2027", "en": "Bosingak bell ringing New Year Seoul 2027", "ja": "普信閣 除夜の鐘 ソウル", "zh": "普信閣 跨年 敲鐘 首爾", "ko": "보신각 제야의 종 2027", "published_after_days": 14, "ja_social": "普信閣 除夜の鐘", "ptt_q": "普信閣", "ptt_boards": ["Korea"]}
 ]
