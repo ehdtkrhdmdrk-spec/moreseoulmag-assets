@@ -1,0 +1,104 @@
+{
+ "slug": "20261230-bosingak-bell",
+ "reel": {
+  "kicker": "제야의 종 · 해외 반응은 끝에",
+  "hook": [
+   "일본은 108번,",
+   "서울은 33번"
+  ],
+  "hook_en": "Seoul rings in 2027 with 33 bell strikes",
+  "hook_photo": "auto/bosingak-1--openverse-v.jpg",
+  "hook_credit": "Steve46814 / CC BY-SA 3.0 / Wikimedia Commons",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "no": "12.31",
+    "title": "밤 11시 15분",
+    "sub": "1월 1일 0시 25분까지",
+    "en": "Dec 31 23:15 – Jan 1 00:25",
+    "photo": "auto/bosingak-2--openverse-v.jpg",
+    "credit": "danmairen / CC BY-SA 3.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "자정",
+    "title": "33번 타종",
+    "sub": "보신각 종이 2027년을 연다",
+    "en": "33 strikes at midnight",
+    "photo": "auto/bosingak-3--commons.jpg",
+    "credit": "FLASHPACKER TRAVELGUIDE / CC BY-SA 2.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "타종",
+    "title": "17명이 친다",
+    "sub": "시민 대표 12명 포함",
+    "en": "17 ringers, 12 citizen reps",
+    "photo": "auto/bosingak-1--openverse-v.jpg",
+    "credit": "Steve46814 / CC BY-SA 3.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "연출",
+    "title": "붉은 양의 해",
+    "sub": "종 칠 때마다 벽이 반응",
+    "en": "Red Sheep media facade on the walls",
+    "photo": "auto/bosingak-2--openverse-v.jpg",
+    "credit": "danmairen / CC BY-SA 3.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "주의",
+    "title": "종각역 무정차",
+    "sub": "31일 밤 11시부터 통과",
+    "en": "Jonggak Stn: no stops from 23:00",
+    "photo": "auto/bosingak-3--commons-v.jpg",
+    "credit": "FLASHPACKER TRAVELGUIDE / CC BY-SA 2.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "귀가",
+    "title": "새벽 2시까지",
+    "sub": "지하철·버스 연장 운행",
+    "en": "Subway & buses run till ~2AM",
+    "photo": "auto/bosingak-1--openverse-v.jpg",
+    "credit": "Steve46814 / CC BY-SA 3.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "스페인어권",
+    "sub": "\"33번 종\" 소개 영상 ♥97",
+    "en": "ES comment: 'We do it with 12 grapes'",
+    "photo": "auto/bosingak-2--openverse-v.jpg",
+    "credit": "danmairen / CC BY-SA 3.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 X",
+    "sub": "\"108번 아니고 33번\" ♥33",
+    "en": "JP: 'Not 108 like Japan, but 33'",
+    "photo": "auto/bosingak-3--commons.jpg",
+    "credit": "FLASHPACKER TRAVELGUIDE / CC BY-SA 2.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 쇼츠",
+    "sub": "\"왜 33번?\" 영상 987뷰",
+    "en": "TW: 'Why 33, not 108?'",
+    "photo": "auto/bosingak-1--openverse-v.jpg",
+    "credit": "Steve46814 / CC BY-SA 3.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "종각역 말고",
+   "시청역에서"
+  ],
+  "outro_en": "Get off at City Hall, not Jonggak",
+  "outro_photo": "auto/bosingak-2--openverse-v.jpg",
+  "outro_credit": "danmairen / CC BY-SA 3.0 / Wikimedia Commons"
+ }
+}

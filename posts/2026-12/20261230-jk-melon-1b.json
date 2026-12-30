@@ -1,0 +1,26 @@
+{
+ "slug": "20261230-jk-melon-1b",
+ "reel": {
+  "kicker": "정국 · 해외 반응은 끝에",
+  "hook": ["멜론 10억 번,", "BTS 중 처음"],
+  "hook_en": "1st BTS member to 1B on Melon",
+  "hook_photo": "jk-paper--duover-v.jpg",
+  "hook_credit": "CODE KUNST 공식 유튜브(duover)",
+  "hook_focus_y": 0.45,
+  "items": [
+   {"no": "누적", "title": "10억 61만 회", "sub": "멜론 누적 스트리밍", "en": "1,000,610,000 streams on Melon", "photo": "jk-profile--duover-v.jpg", "credit": "CODE KUNST 공식 유튜브(duover)", "focus_y": 0.45},
+   {"no": "최초", "title": "브론즈 클럽", "sub": "BTS 멤버 첫 입성", "en": "1st BTS member in Bronze Club", "photo": "jk-booth--duover-v.jpg", "credit": "CODE KUNST 공식 유튜브(duover)", "focus_y": 0.45},
+   {"no": "하루", "title": "64만 회씩", "sub": "23일 기준 일간 증가량", "en": "+646,100 a day (as of Dec 23)", "photo": "jk-paper--duover-v.jpg", "credit": "CODE KUNST 공식 유튜브(duover)", "focus_y": 0.45},
+   {"no": "Seven", "title": "180주 차트인", "sub": "멜론 역대 17번째 기록", "en": "180 weeks on Melon's weekly chart", "photo": "jk-profile--duover-v.jpg", "credit": "CODE KUNST 공식 유튜브(duover)", "focus_y": 0.45},
+   {"no": "2023", "title": "11시간 만에 1위", "sub": "솔로곡 TOP100 최단", "en": "Seven hit No.1 in 11 hours (2023)", "photo": "jk-booth--duover-v.jpg", "credit": "CODE KUNST 공식 유튜브(duover)", "focus_y": 0.45},
+   {"no": "신곡", "title": "Love is Blind", "sub": "주간 인기상 2주 연속 1위", "en": "Love is Blind: weekly No.1, 2 weeks", "photo": "jk-codekunst--duover-v.jpg", "credit": "CODE KUNST 공식 유튜브(duover)", "focus_y": 0.45},
+   {"no": "해외 반응", "title": "영어권 유튜브", "sub": "\"황금 막내 대단해\" ♥47", "en": "\"Our golden maknae is so amazing\"", "photo": "jk-profile--duover-v.jpg", "credit": "CODE KUNST 공식 유튜브(duover)", "focus_y": 0.45},
+   {"no": "해외 반응", "title": "일본 X", "sub": "4개 플랫폼 10억 정리 ♥178", "en": "JP: 1B on Spotify·YouTube·Melon", "photo": "jk-paper--duover-v.jpg", "credit": "CODE KUNST 공식 유튜브(duover)", "focus_y": 0.45},
+   {"no": "해외 반응", "title": "대만 매체", "sub": "아이튠즈 94국 1위 주목", "en": "TW: iTunes No.1 in 94 countries", "photo": "jk-booth--duover-v.jpg", "credit": "CODE KUNST 공식 유튜브(duover)", "focus_y": 0.45}
+  ],
+  "outro": ["10억의 시작", "아미에게 보내기"],
+  "outro_en": "Send this to an ARMY friend",
+  "outro_photo": "jk-profile--duover-v.jpg",
+  "outro_credit": "CODE KUNST 공식 유튜브(duover)"
+ }
+}

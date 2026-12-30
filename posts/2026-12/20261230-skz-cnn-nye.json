@@ -1,0 +1,26 @@
+{
+ "slug": "20261230-skz-cnn-nye",
+ "reel": {
+  "kicker": "Stray Kids · 해외 반응은 끝에",
+  "hook": ["스키즈 새해,", "CNN에서 연다"],
+  "hook_en": "Stray Kids ring in 2027 on CNN",
+  "hook_photo": "skz-irr-group--realstraykids-v.jpg",
+  "hook_credit": "Stray Kids 공식",
+  "hook_focus_y": 0.5,
+  "items": [
+   {"no": "12.31", "title": "밤 9시", "sub": "한국 시간, 美 CNN 생방송", "en": "Dec 31, 9PM KST on CNN", "photo": "skz-irr-a--realstraykids-v.jpg", "credit": "Stray Kids 공식", "focus_y": 0.5},
+   {"no": "방송", "title": "새해 전야 특집", "sub": "나라별 카운트다운 릴레이", "en": "New Year's Eve Live: Around the World", "photo": "skz-irr-b--realstraykids-v.jpg", "credit": "Stray Kids 공식", "focus_y": 0.5},
+   {"no": "무대", "title": "특별 무대", "sub": "곡은 아직 미공개", "en": "Special stage, setlist TBA", "photo": "skz-irr-group--realstraykids-v.jpg", "credit": "Stray Kids 공식", "focus_y": 0.5},
+   {"no": "같은 날", "title": "MBC 가요대제전", "sub": "31일 밤 8시 50분 시작", "en": "Also on MBC Gayo Daejejeon", "photo": "skz-irr-a--realstraykids-v.jpg", "credit": "Stray Kids 공식", "focus_y": 0.5},
+   {"no": "1.1~2", "title": "고척돔 2회", "sub": "'RUN IT' 서울 스페셜 공연", "en": "Jan 1–2: Gocheok Sky Dome", "photo": "skz-irr-b--realstraykids-v.jpg", "credit": "Stray Kids 공식", "focus_y": 0.5},
+   {"no": "2026", "title": "美·브라질 축제", "sub": "거버너스볼·록인리오 출연", "en": "Governors Ball & Rock in Rio", "photo": "skz-irr-group--realstraykids-v.jpg", "credit": "Stray Kids 공식", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "영어권 유튜브", "sub": "15만 뷰 \"몇 시에 봐?\" ♥278", "en": "'Gotta find out when to tune in'", "photo": "skz-irr-a--realstraykids-v.jpg", "credit": "Stray Kids 공식", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "일본 X", "sub": "\"2027 시작도 뜨겁게\" ♥6,056", "en": "JP: 'Starting 2027 hot'", "photo": "skz-irr-b--realstraykids-v.jpg", "credit": "Stray Kids 공식", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "독일어권", "sub": "\"너무 설레\" ♥33 · 2.5만 뷰", "en": "DE: 'Bin so aufgeregt!'", "photo": "skz-irr-group--realstraykids-v.jpg", "credit": "Stray Kids 공식", "focus_y": 0.5}
+  ],
+  "outro": ["31일 밤 9시", "스테이에게 보내기"],
+  "outro_en": "Send this to a STAY",
+  "outro_photo": "skz-irr-group--realstraykids-v.jpg",
+  "outro_credit": "Stray Kids 공식"
+ }
+}
