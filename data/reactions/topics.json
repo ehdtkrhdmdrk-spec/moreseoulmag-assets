@@ -76,5 +76,44 @@
   "ptt_boards": [
    "KoreaStar"
   ]
+ },
+ {
+  "slug": "bigbang-japan-dome-2026",
+  "en": "BIGBANG Japan dome tour",
+  "ja": "BIGBANG ドームツアー",
+  "zh": "BIGBANG 日本巨蛋",
+  "ko": "빅뱅 일본 돔 투어",
+  "published_after_days": 7,
+  "ja_social": "BIGBANG ドーム",
+  "ptt_q": "BIGBANG",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "cortis-redred-yearend",
+  "en": "CORTIS REDRED",
+  "ja": "CORTIS REDRED",
+  "zh": "CORTIS REDRED",
+  "ko": "코르티스 레드레드",
+  "published_after_days": 10,
+  "ja_social": "CORTIS REDRED",
+  "ptt_q": "CORTIS",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "korea-sunrise-2027",
+  "en": "Korea new year sunrise 2027",
+  "ja": "韓国 初日の出 2027",
+  "zh": "韓國 新年日出 2027",
+  "ko": "2027 새해 첫 해돋이",
+  "published_after_days": 5,
+  "ja_social": "韓国 初日の出",
+  "ptt_q": "日出",
+  "ptt_boards": [
+   "Korea"
+  ]
  }
 ]

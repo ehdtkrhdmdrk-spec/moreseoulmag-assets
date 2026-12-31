@@ -1,4 +1,37 @@
-[{"slug":"lotte-tower","queries":["Lotte World Tower","Lotte World Tower fireworks","Lotte World Tower night"],"count":6},
- {"slug":"bosingak","queries":["Bosingak","Bosingak Belfry","Jongno Bosingak"],"count":4},
- {"slug":"gwanghwamun","queries":["Gwanghwamun Square night","Gwanghwamun Gate night"],"count":4},
- {"slug":"musinsa-store","queries":["Musinsa Standard store","Musinsa store Seoul"],"count":4}]
+[
+ {
+  "slug": "sunrise-ganjeolgot",
+  "queries": [
+   "Ganjeolgot",
+   "Ganjeolgot sunrise",
+   "Ganjeolgot lighthouse"
+  ],
+  "count": 4
+ },
+ {
+  "slug": "sunrise-homigot",
+  "queries": [
+   "Homigot",
+   "Homigot Hand of Harmony",
+   "Homigot sunrise"
+  ],
+  "count": 4
+ },
+ {
+  "slug": "sunrise-jeongdongjin",
+  "queries": [
+   "Jeongdongjin",
+   "Jeongdongjin sunrise",
+   "Jeongdongjin beach"
+  ],
+  "count": 4
+ },
+ {
+  "slug": "sunrise-seongsan",
+  "queries": [
+   "Seongsan Ilchulbong",
+   "Seongsan Ilchulbong sunrise"
+  ],
+  "count": 4
+ }
+]
