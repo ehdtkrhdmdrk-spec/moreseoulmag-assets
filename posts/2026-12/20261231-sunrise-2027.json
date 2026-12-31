@@ -1,0 +1,122 @@
+{
+ "slug": "20261231-sunrise-2027",
+ "reel": {
+  "kicker": "새해 첫 해 · 해외 반응은 끝에",
+  "hook": [
+   "새해 첫 해,",
+   "몇 시에 뜰까"
+  ],
+  "hook_en": "2027's first sunrise: what time?",
+  "hook_photo": "auto/sunrise-jeongdongjin-2--openverse-v.jpg",
+  "hook_credit": "정동진 · Loewelad / CC BY-SA 3.0 / Wikimedia Commons",
+  "hook_focus_y": 0.5,
+  "items": [
+   {
+    "no": "전국 1등",
+    "title": "독도 7시 26분",
+    "sub": "우리나라에서 가장 먼저",
+    "en": "Dokdo first: 7:26 AM",
+    "photo": "auto/sunrise-jeongdongjin-2--openverse-v.jpg",
+    "credit": "사진: 정동진 · Loewelad / CC BY-SA 3.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "육지 1등",
+    "title": "간절곶 7시 31분",
+    "sub": "울산 방어진도 같은 시각",
+    "en": "Ganjeolgot, mainland first: 7:31",
+    "photo": "auto/sunrise-ganjeolgot-1--openverse-v.jpg",
+    "credit": "간절곶 · Choi2451 / CC BY-SA 4.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "포항",
+    "title": "호미곶 7시 32분",
+    "sub": "부산 해운대도 7시 32분",
+    "en": "Homigot & Haeundae: 7:32",
+    "photo": "auto/sunrise-homigot-1--openverse-v.jpg",
+    "credit": "호미곶 · Paul Bailey from Uijeongbu, Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "강릉",
+    "title": "정동진 7시 39분",
+    "sub": "제주 성산일출봉은 7시 36분",
+    "en": "Jeongdongjin 7:39, Seongsan 7:36",
+    "photo": "auto/sunrise-jeongdongjin-1--openverse-v.jpg",
+    "credit": "정동진 · parhessiastes / CC BY-SA 2.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "서울",
+    "title": "7시 47분",
+    "sub": "독도보다 21분 늦다",
+    "en": "Seoul: 7:47, 21 min after Dokdo",
+    "photo": "auto/sunrise-homigot-3--openverse-v.jpg",
+    "credit": "사진: 호미곶 · golbenge (골뱅이) / CC BY-SA 2.0 / Flickr",
+    "focus_y": 0.5
+   },
+   {
+    "no": "가장 늦게",
+    "title": "백령도 7시 57분",
+    "sub": "인천은 7시 48분",
+    "en": "Baengnyeongdo last: 7:57",
+    "photo": "auto/sunrise-jeongdongjin-2--openverse-v.jpg",
+    "credit": "사진: 정동진 · Loewelad / CC BY-SA 3.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "꿀팁",
+    "title": "100m 오르면 2분",
+    "sub": "높을수록 해가 빨리 보인다",
+    "en": "+100m altitude = ~2 min earlier",
+    "photo": "auto/sunrise-homigot-1--openverse-v.jpg",
+    "credit": "호미곶 · Paul Bailey from Uijeongbu, Republic of Korea / CC BY-SA 2.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "기준",
+    "title": "해 윗부분이 보일 때",
+    "sub": "해발 0m 기준 시각",
+    "en": "Time when the sun's top edge appears",
+    "photo": "auto/sunrise-ganjeolgot-1--openverse-v.jpg",
+    "credit": "간절곶 · Choi2451 / CC BY-SA 4.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 X",
+    "sub": "\"서울에서 첫 해 보러 갈래?\"",
+    "en": "JP travel post: 'Sunrise in Seoul?'",
+    "photo": "auto/sunrise-jeongdongjin-1--openverse-v.jpg",
+    "credit": "정동진 · parhessiastes / CC BY-SA 2.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 쇼츠 1,141뷰",
+    "sub": "\"몇 시에 도착해야 돼?\"",
+    "en": "TW: 'What time should we arrive?'",
+    "photo": "auto/sunrise-homigot-3--openverse-v.jpg",
+    "credit": "사진: 호미곶 · golbenge (골뱅이) / CC BY-SA 2.0 / Flickr",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "스페인어 쇼츠",
+    "sub": "\"차 없이 첫 해 보려면?\"",
+    "en": "ES: 'No car? How to see it'",
+    "photo": "auto/sunrise-jeongdongjin-2--openverse-v.jpg",
+    "credit": "사진: 정동진 · Loewelad / CC BY-SA 3.0 / Wikimedia Commons",
+    "focus_y": 0.5
+   }
+  ],
+  "outro": [
+   "첫 해는",
+   "어디서 볼래?"
+  ],
+  "outro_en": "Where will you watch it?",
+  "outro_photo": "auto/sunrise-ganjeolgot-1--openverse-v.jpg",
+  "outro_credit": "간절곶 · Choi2451 / CC BY-SA 4.0 / Wikimedia Commons"
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "slug": "20261231-bigbang-dome",
+ "reel": {
+  "kicker": "빅뱅 · 해외 반응은 끝에",
+  "hook": [
+   "9년 만의 일본 돔,",
+   "48만 5천 명"
+  ],
+  "hook_en": "BIGBANG draws 485,000 in Japan",
+  "hook_photo": "bb-trio--yg-v.jpg",
+  "hook_credit": "YG 공식",
+  "hook_focus_y": 0.4,
+  "items": [
+   {
+    "no": "총관객",
+    "title": "48만 5천 명",
+    "sub": "4개 돔·10회 전석 매진",
+    "en": "485,000 fans, 10 sold-out shows",
+    "photo": "bb-title--yg-v.jpg",
+    "credit": "YG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "9년 만",
+    "title": "2017년 이후 처음",
+    "sub": "9년 만의 일본 돔 투어",
+    "en": "First Japan dome tour in 9 years",
+    "photo": "bb-gd--bigbang-v.jpg",
+    "credit": "BIGBANG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "도쿄돔",
+    "title": "3일간 16만 5천",
+    "sub": "12월 13~15일 3회 공연",
+    "en": "Tokyo Dome: 165,000 in 3 nights",
+    "photo": "bb-taeyang--bigbang-v.jpg",
+    "credit": "BIGBANG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "경로",
+    "title": "오사카→후쿠오카",
+    "sub": "나고야·도쿄 거쳐 27일 막",
+    "en": "Osaka→Nagoya→Tokyo→Fukuoka",
+    "photo": "bb-daesung--bigbang-v.jpg",
+    "credit": "BIGBANG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "세트리스트",
+    "title": "판타스틱 베이비",
+    "sub": "하루하루는 일본어 버전",
+    "en": "Japanese 'Haru Haru' on the setlist",
+    "photo": "bb-giiirip--bigbang-v.jpg",
+    "credit": "BIGBANG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "앙코르",
+    "title": "산타 옷 입고",
+    "sub": "객석 사이를 차로 돌았다",
+    "en": "Encore in Santa outfits",
+    "photo": "bb-down--yg-v.jpg",
+    "credit": "YG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "멤버",
+    "title": "\"약속 지켰다\"",
+    "sub": "9년 전 다시 오겠다던 약속",
+    "en": "'We kept our 9-year-old promise'",
+    "photo": "bb-trio--yg-v.jpg",
+    "credit": "YG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "다음",
+    "title": "1월 말레이시아",
+    "sub": "월드투어 아시아로 이어진다",
+    "en": "Next: Malaysia, January 2027",
+    "photo": "bb-gd--bigbang-v.jpg",
+    "credit": "BIGBANG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 X ♥1,919",
+    "sub": "\"평일 공연도 매진, 왕좌 건재\"",
+    "en": "JP: 'Even weekdays sold out'",
+    "photo": "bb-taeyang--bigbang-v.jpg",
+    "credit": "BIGBANG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 유튜브 11.7만",
+    "sub": "\"일본어로 마음 전해줘 감동\"",
+    "en": "JP fans moved by GD's Japanese MC",
+    "photo": "bb-daesung--bigbang-v.jpg",
+    "credit": "BIGBANG 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 매체",
+    "sub": "\"10회 48.5만\" 산타 앙코르 보도",
+    "en": "TW media cover Santa encore",
+    "photo": "bb-title--yg-v.jpg",
+    "credit": "YG 공식",
+    "focus_y": 0.4
+   }
+  ],
+  "outro": [
+   "다음 공연,",
+   "어디서 볼래?"
+  ],
+  "outro_en": "Where will you catch them next?",
+  "outro_photo": "bb-trio--yg-v.jpg",
+  "outro_credit": "YG 공식"
+ }
+}

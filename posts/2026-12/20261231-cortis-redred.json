@@ -1,0 +1,122 @@
+{
+ "slug": "20261231-cortis-redred",
+ "reel": {
+  "kicker": "코르티스 · 해외 반응은 끝에",
+  "hook": [
+   "애플뮤직 올해 1위,",
+   "보이그룹 최초"
+  ],
+  "hook_en": "REDRED: Apple Music KR #1",
+  "hook_photo": "cortis-1--cortis-v.jpg",
+  "hook_credit": "CORTIS 공식",
+  "hook_focus_y": 0.4,
+  "items": [
+   {
+    "no": "애플뮤직",
+    "title": "올해 톱100 1위",
+    "sub": "REDRED, 보이그룹 곡 최초",
+    "en": "Apple Music KR Top 100: #1",
+    "photo": "cortis-1--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "7곡",
+    "title": "보이그룹 7곡 진입",
+    "sub": "보이그룹 곡 10개 중 7개",
+    "en": "7 of 10 boy-group songs: CORTIS",
+    "photo": "cortis-2--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "유튜브",
+    "title": "MV 1억 뷰",
+    "sub": "공개 8개월 만, 자체 최단",
+    "en": "REDRED MV hits 100M views",
+    "photo": "cortis-3--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "스포티파이",
+    "title": "9억 153만 회",
+    "sub": "데뷔 앨범 누적, 12/22 기준",
+    "en": "Debut EP: 900M+ Spotify streams",
+    "photo": "cortis-ysl-1c--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "연간 차트",
+    "title": "틱톡 글로벌 9위",
+    "sub": "유튜브 국내 인기곡 2위",
+    "en": "TikTok Top Global Songs: #9",
+    "photo": "cortis-2--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "빌보드",
+    "title": "월드 앨범 3위",
+    "sub": "GREENGREEN 연말 결산",
+    "en": "Billboard YE World Albums: #3",
+    "photo": "cortis-ysl-3c--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "음악방송",
+    "title": "13번째 1위",
+    "sub": "12월 25일 뮤직뱅크",
+    "en": "13th music show win (Dec 25)",
+    "photo": "cortis-3--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "일본",
+    "title": "레코드대상 수상",
+    "sub": "특별국제음악상, 12월 30일",
+    "en": "Japan Record Awards: special prize",
+    "photo": "cortis-1--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 X ♥2.8만",
+    "sub": "레코대 REDRED 무대에 환호",
+    "en": "JP: 28K likes on Record Awards stage",
+    "photo": "cortis-2--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 쇼츠 120만",
+    "sub": "\"그냥 이 노래 그 자체\"",
+    "en": "EN: 'He's practically living this song'",
+    "photo": "cortis-3--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   },
+   {
+    "no": "해외 반응",
+    "title": "대만 매체",
+    "sub": "\"뮤뱅 6,464점, MV 1억\" 보도",
+    "en": "TW: 'Music Bank 6,464 pts'",
+    "photo": "cortis-ysl-1c--cortis-v.jpg",
+    "credit": "CORTIS 공식",
+    "focus_y": 0.4
+   }
+  ],
+  "outro": [
+   "올해의 노래,",
+   "REDRED 맞지?"
+  ],
+  "outro_en": "Song of the year: REDRED?",
+  "outro_photo": "cortis-1--cortis-v.jpg",
+  "outro_credit": "CORTIS 공식"
+ }
+}
