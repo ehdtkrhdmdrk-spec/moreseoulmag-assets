@@ -1,119 +1,80 @@
 [
  {
-  "slug": "bestie-tws-love-options",
-  "en": "BESTie Love Options TWS",
-  "ja": "BESTie Love Options TWS",
-  "zh": "BESTie 戀愛的條件 TWS",
-  "ko": "베스티 연애의 조건 투어스",
-  "published_after_days": 14,
-  "ja_social": "BESTie Love Options",
-  "ptt_q": "BESTie",
+  "slug": "nmixx-personal-instagram-0101",
+  "en": "NMIXX members personal Instagram accounts",
+  "ja": "NMIXX 個人 インスタ 開設",
+  "zh": "NMIXX 個人 Instagram 開設",
+  "ko": "엔믹스 개인 인스타그램 오픈",
+  "published_after_days": 5,
+  "ja_social": "NMIXX インスタ 開設",
+  "ptt_q": "NMIXX",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "exo-chen-baekhyun-xiumin-leave",
-  "en": "EXO Chen Baekhyun Xiumin leave SM",
-  "ja": "EXO チェンベクシ 契約終了",
-  "zh": "EXO 燦白賢 CBX 合約 終止",
-  "ko": "첸백시 엑소 탈퇴 계약 종료",
-  "published_after_days": 4,
-  "ja_social": "チェンベクシ 契約終了",
-  "ptt_q": "EXO",
+  "slug": "bts-arirang-tour-77-shows",
+  "en": "BTS Arirang tour 77 shows 4.83 million",
+  "ja": "BTS ワールドツアー 77公演 完走",
+  "zh": "防彈少年團 世界巡演 77場 483萬",
+  "ko": "방탄소년단 월드투어 77회 483만",
+  "published_after_days": 5,
+  "ja_social": "BTS ツアー 完走",
+  "ptt_q": "防彈少年團",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "mbc-gayo-nye-2026",
-  "en": "MBC Gayo Daejejeon 2026 lineup",
-  "ja": "MBC 歌謡大祭典 2026",
-  "zh": "MBC 歌謠大祭典 2026",
-  "ko": "MBC 가요대제전 2026",
-  "published_after_days": 7,
-  "ja_social": "歌謡大祭典",
-  "ptt_q": "歌謠大祭典",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "v-birthday-1230",
-  "en": "BTS V 30th birthday",
-  "ja": "BTS V テテ 誕生日 30歳",
-  "zh": "防彈少年團 V 金泰亨 生日 30歲",
-  "ko": "뷔 생일 30살",
-  "published_after_days": 4,
-  "ja_social": "テテ 誕生日",
-  "ptt_q": "金泰亨",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "joshua-24hours",
-  "en": "Joshua SEVENTEEN 24hours",
-  "ja": "ジョシュア SEVENTEEN 24hours",
-  "zh": "Joshua SEVENTEEN 24hours",
-  "ko": "조슈아 24hours",
-  "published_after_days": 4,
-  "ja_social": "JOSHUA 24hours",
-  "ptt_q": "SEVENTEEN",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "mark-lee-windmill",
-  "en": "Mark Lee WINDMILL",
-  "ja": "マーク WINDMILL NCT",
-  "zh": "Mark WINDMILL NCT",
-  "ko": "마크 리 WINDMILL",
-  "published_after_days": 10,
-  "ja_social": "マーク WINDMILL",
+  "slug": "mark-lee-nba-allstar-music-festival",
+  "en": "Mark Lee NBA All-Star Music Festival 2027 Phoenix",
+  "ja": "マーク NBA オールスター ミュージックフェスティバル",
+  "zh": "Mark NBA 明星賽 音樂節 鳳凰城",
+  "ko": "마크 NBA 올스타 뮤직 페스티벌",
+  "published_after_days": 5,
+  "ja_social": "マーク NBA オールスター",
   "ptt_q": "Mark",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "bigbang-japan-dome-2026",
-  "en": "BIGBANG Japan dome tour",
-  "ja": "BIGBANG ドームツアー",
-  "zh": "BIGBANG 日本巨蛋",
-  "ko": "빅뱅 일본 돔 투어",
+  "slug": "oliveyoung-highteen-best-2026",
+  "en": "Olive Young 2026 HIGHTEEN BEST Sephora Kids",
+  "ja": "オリーブヤング 2026 ティーン ベスト",
+  "zh": "Olive Young 2026 青少年 美妝 排行",
+  "ko": "올리브영 2026 하이틴 베스트",
   "published_after_days": 7,
-  "ja_social": "BIGBANG ドーム",
-  "ptt_q": "BIGBANG",
+  "ja_social": "オリーブヤング ティーン",
+  "ptt_q": "Olive Young",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "cortis-redred-yearend",
-  "en": "CORTIS REDRED",
-  "ja": "CORTIS REDRED",
-  "zh": "CORTIS REDRED",
-  "ko": "코르티스 레드레드",
+  "slug": "oliveyoung-foreign-sales-1tn",
+  "en": "Olive Young foreign customers sales 1 trillion won 2026",
+  "ja": "オリーブヤング 外国人 売上 1兆ウォン",
+  "zh": "Olive Young 外國客 1兆韓元",
+  "ko": "올리브영 외국인 구매 1조",
   "published_after_days": 10,
-  "ja_social": "CORTIS REDRED",
-  "ptt_q": "CORTIS",
+  "ja_social": "オリーブヤング 外国人",
+  "ptt_q": "Olive Young",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "korea-sunrise-2027",
-  "en": "Korea new year sunrise 2027",
-  "ja": "韓国 初日の出 2027",
-  "zh": "韓國 新年日出 2027",
-  "ko": "2027 새해 첫 해돋이",
+  "slug": "ttl-challenge-2026-tiara",
+  "en": "TTL challenge T-ara Supernova MBC drama awards",
+  "ja": "T-ara TTL チャレンジ 超新星",
+  "zh": "T-ara TTL 挑戰 MBC 演技大賞",
+  "ko": "티티엘 챌린지 티아라 초신성 함은정",
   "published_after_days": 5,
-  "ja_social": "韓国 初日の出",
-  "ptt_q": "日出",
+  "ja_social": "T-ara TTL",
+  "ptt_q": "T-ara",
   "ptt_boards": [
-   "Korea"
+   "KoreaStar"
   ]
  }
 ]
