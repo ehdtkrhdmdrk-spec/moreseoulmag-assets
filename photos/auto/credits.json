@@ -655,5 +655,68 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bosingak_Belfry_Seoul_Glocke_bell_(25876702947).jpg",
   "source": "commons",
   "query": "Bosingak Belfry"
+ },
+ "sunrise-ganjeolgot-1--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg",
+  "title": "Ganjeolgot, Ulsan on August 16th, 2018",
+  "author": "Choi2451",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=115296749",
+  "source": "openverse",
+  "query": "Ganjeolgot"
+ },
+ "sunrise-ganjeolgot-2--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg/1920px-Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Ganjeolgot, Ulsan on August 16th, 2018.jpg",
+  "author": "Choi2451",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ganjeolgot,_Ulsan_on_August_16th,_2018.jpg",
+  "source": "commons",
+  "query": "Ganjeolgot"
+ },
+ "sunrise-homigot-1--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Homigot_Lighthouse.jpg",
+  "title": "Homigot Lighthouse",
+  "author": "Paul Bailey from Uijeongbu, Republic of Korea",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=18728167",
+  "source": "openverse",
+  "query": "Homigot"
+ },
+ "sunrise-homigot-2--openverse.jpg": {
+  "url": "https://live.staticflickr.com/3311/3578007748_2247ddbae2_b.jpg",
+  "title": "Homigot Sunrise Plaza (해맞이 광장)",
+  "author": "golbenge (골뱅이)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/59899594@N00/3578007748",
+  "source": "openverse",
+  "query": "Homigot"
+ },
+ "sunrise-homigot-3--openverse.jpg": {
+  "url": "https://live.staticflickr.com/3660/3578007668_56754e353b_b.jpg",
+  "title": "Homigot Sunrise Plaza (해맞이 광장)",
+  "author": "golbenge (골뱅이)",
+  "license": "CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/59899594@N00/3578007668",
+  "source": "openverse",
+  "query": "Homigot"
+ },
+ "sunrise-jeongdongjin-1--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Korea-Gangneung-Jeongdongjin-Sun_Cruise_Hotel-01.jpg",
+  "title": "Korea-Gangneung-Jeongdongjin-Sun Cruise Hotel-01",
+  "author": "parhessiastes",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=4937276",
+  "source": "openverse",
+  "query": "Jeongdongjin"
+ },
+ "sunrise-jeongdongjin-2--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Jeongdongjin_Beach.jpg",
+  "title": "Jeongdongjin Beach",
+  "author": "Loewelad",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=3759186",
+  "source": "openverse",
+  "query": "Jeongdongjin"
  }
 }
