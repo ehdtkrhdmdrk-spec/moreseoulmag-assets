@@ -1,80 +1,81 @@
 [
  {
-  "slug": "nmixx-personal-instagram-0101",
-  "en": "NMIXX members personal Instagram accounts",
-  "ja": "NMIXX 個人 インスタ 開設",
-  "zh": "NMIXX 個人 Instagram 開設",
-  "ko": "엔믹스 개인 인스타그램 오픈",
-  "published_after_days": 5,
-  "ja_social": "NMIXX インスタ 開設",
-  "ptt_q": "NMIXX",
+  "slug": "riize-personal-instagram-0101",
+  "en": "RIIZE members personal Instagram accounts",
+  "ja": "RIIZE 個人 インスタ 開設",
+  "zh": "RIIZE 個人 Instagram 開設",
+  "ko": "라이즈 개인 인스타그램 오픈",
+  "published_after_days": 3,
+  "ja_social": "RIIZE インスタ 開設",
+  "ptt_q": "RIIZE",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "bts-arirang-tour-77-shows",
-  "en": "BTS Arirang tour 77 shows 4.83 million",
-  "ja": "BTS ワールドツアー 77公演 完走",
-  "zh": "防彈少年團 世界巡演 77場 483萬",
-  "ko": "방탄소년단 월드투어 77회 483만",
-  "published_after_days": 5,
-  "ja_social": "BTS ツアー 完走",
+  "slug": "bts-newyear-2027-greeting",
+  "en": "BTS New Year 2027 greeting video ARMY",
+  "ja": "BTS 新年 挨拶 2027",
+  "zh": "防彈少年團 新年 問候 2027",
+  "ko": "방탄소년단 새해 인사 2027",
+  "published_after_days": 3,
+  "ja_social": "BTS 新年 挨拶",
   "ptt_q": "防彈少年團",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "mark-lee-nba-allstar-music-festival",
-  "en": "Mark Lee NBA All-Star Music Festival 2027 Phoenix",
-  "ja": "マーク NBA オールスター ミュージックフェスティバル",
-  "zh": "Mark NBA 明星賽 音樂節 鳳凰城",
-  "ko": "마크 NBA 올스타 뮤직 페스티벌",
-  "published_after_days": 5,
-  "ja_social": "マーク NBA オールスター",
-  "ptt_q": "Mark",
+  "slug": "longshot-mbc-gayo-2026",
+  "en": "LNGSHOT MBC Music Festival 2026 stage",
+  "ja": "LNGSHOT MBC歌謡大祭典 2026",
+  "zh": "LNGSHOT MBC 歌謠大祭典 2026",
+  "ko": "롱샷 가요대제전 무대",
+  "published_after_days": 4,
+  "ja_social": "LNGSHOT 歌謡大祭典",
+  "ptt_q": "LNGSHOT",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "oliveyoung-highteen-best-2026",
-  "en": "Olive Young 2026 HIGHTEEN BEST Sephora Kids",
-  "ja": "オリーブヤング 2026 ティーン ベスト",
-  "zh": "Olive Young 2026 青少年 美妝 排行",
-  "ko": "올리브영 2026 하이틴 베스트",
-  "published_after_days": 7,
-  "ja_social": "オリーブヤング ティーン",
-  "ptt_q": "Olive Young",
+  "slug": "gd-newyear-sheep-2027",
+  "en": "G-Dragon New Year greeting 2027 sheep",
+  "ja": "G-DRAGON 新年 挨拶 2027",
+  "zh": "G-DRAGON 新年 問候 2027",
+  "ko": "지드래곤 새해 인사 복이양",
+  "published_after_days": 3,
+  "ja_social": "G-DRAGON 新年",
+  "ptt_q": "G-DRAGON",
   "ptt_boards": [
    "KoreaStar"
   ]
  },
  {
-  "slug": "oliveyoung-foreign-sales-1tn",
-  "en": "Olive Young foreign customers sales 1 trillion won 2026",
-  "ja": "オリーブヤング 外国人 売上 1兆ウォン",
-  "zh": "Olive Young 外國客 1兆韓元",
-  "ko": "올리브영 외국인 구매 1조",
-  "published_after_days": 10,
-  "ja_social": "オリーブヤング 外国人",
-  "ptt_q": "Olive Young",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
+  "slug": "meovv-izna-mashup-gayo",
+  "en": "MEOVV IZNA mashup MBC Music Festival HANDS UP SIGN",
+  "ja": "MEOVV IZNA 歌謡大祭典 マッシュアップ",
+  "zh": "MEOVV IZNA 歌謠大祭典 混搭",
+  "ko": "미야오 이즈나 매시업 가요대제전",
+  "published_after_days": 4,
+  "ja_social": "MEOVV IZNA 歌謡大祭典"
  },
  {
-  "slug": "ttl-challenge-2026-tiara",
-  "en": "TTL challenge T-ara Supernova MBC drama awards",
-  "ja": "T-ara TTL チャレンジ 超新星",
-  "zh": "T-ara TTL 挑戰 MBC 演技大賞",
-  "ko": "티티엘 챌린지 티아라 초신성 함은정",
-  "published_after_days": 5,
-  "ja_social": "T-ara TTL",
-  "ptt_q": "T-ara",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
+  "slug": "korean-fashion-foreign-shoppers-2026",
+  "en": "Musinsa foreign tourists K-fashion Seongsu 2026",
+  "ja": "ムシンサ 外国人 韓国ファッション 聖水",
+  "zh": "Musinsa 外國遊客 韓國服飾 聖水洞",
+  "ko": "무신사 외국인 K패션 성수 2026",
+  "published_after_days": 30,
+  "ja_social": "ムシンサ 韓国ファッション"
+ },
+ {
+  "slug": "adult-idols-2008-born-2027",
+  "en": "K-pop idols born 2008 turn 20 adult 2027",
+  "ja": "2008年生まれ K-POP アイドル 成人 2027",
+  "zh": "2008年生 韓國偶像 成年 2027",
+  "ko": "2008년생 아이돌 성인 2027",
+  "published_after_days": 3,
+  "ja_social": "2008年生まれ アイドル 成人"
  }
 ]
