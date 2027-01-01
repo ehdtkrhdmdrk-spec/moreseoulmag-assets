@@ -1,0 +1,26 @@
+{
+ "slug": "20270101-oy-foreign-33",
+ "reel": {
+  "kicker": "올리브영 · 해외 반응은 끝에",
+  "hook": ["2%에서 33%로", "올영에 무슨 일?"],
+  "hook_en": "Foreign share at Olive Young: 2% → 33%",
+  "hook_photo": "sr-oy--commons-v.jpg",
+  "hook_credit": "Sgroey / CC BY-SA 4.0",
+  "hook_focus_y": 0.45,
+  "items": [
+   {"no": "8월 기준", "title": "1조 원 돌파", "sub": "외국인 오프라인 누적 구매", "en": "₩1 trillion spent by foreign shoppers", "photo": "auto/kskincare-4--commons-v.jpg", "credit": "Teemeah / CC BY-SA 4.0", "focus_y": 0.45},
+   {"no": "속도", "title": "3개월 빨라", "sub": "작년보다 석 달 먼저 1조", "en": "3 months faster than last year", "photo": "sr-oy--commons-v.jpg", "credit": "Sgroey / CC BY-SA 4.0", "focus_y": 0.45},
+   {"no": "결제", "title": "1101만 건", "sub": "영업 중 0.9초에 1건", "en": "11.01M payments, one every 0.9s", "photo": "auto/kskincare-1--commons-v.jpg", "credit": "Teemeah / CC BY-SA 3.0", "focus_y": 0.45},
+   {"no": "국적", "title": "192개국", "sub": "미국·싱가포르·일본 순", "en": "192 countries, led by US·Singapore", "photo": "sr-ion--commons-v.jpg", "credit": "Diego Delso / CC BY-SA 4.0", "focus_y": 0.45},
+   {"no": "장바구니", "title": "한 번에 6개", "sub": "35%는 10만 원 넘게 결제", "en": "6 items per purchase on average", "photo": "auto/kskincare-4--commons-v.jpg", "credit": "Teemeah / CC BY-SA 4.0", "focus_y": 0.6},
+   {"no": "지방", "title": "강원 +105%", "sub": "경주 +88%·대전 +80%", "en": "Gangwon +105%, Gyeongju +88%", "photo": "sr-oy--commons-v.jpg", "credit": "Sgroey / CC BY-SA 4.0", "focus_y": 0.6},
+   {"no": "해외 반응", "title": "영어권 쇼츠", "sub": "\"95%가 외국인?\" 1천 뷰", "en": "\"Why is this store 95% foreign?!\"", "photo": "auto/kskincare-1--commons-v.jpg", "credit": "Teemeah / CC BY-SA 3.0", "focus_y": 0.45},
+   {"no": "해외 반응", "title": "대만 매체", "sub": "서울 약국 결제 +263%", "en": "TW: Seoul pharmacy spending +263%", "photo": "sr-ion--commons-v.jpg", "credit": "Diego Delso / CC BY-SA 4.0", "focus_y": 0.45},
+   {"no": "해외 반응", "title": "미국 세포라", "sub": "이제 현지에서 올영 큐레이션", "en": "US: Olive Young picks now at Sephora", "photo": "sr-us--sephora-v.jpg", "credit": "Dwight Burdette / CC BY 3.0", "focus_y": 0.45}
+  ],
+  "outro": ["너의 올영 필수템?", "같이 갈 친구 태그"],
+  "outro_en": "Tag your Seoul shopping buddy",
+  "outro_photo": "sr-oy--commons-v.jpg",
+  "outro_credit": "Sgroey / CC BY-SA 4.0"
+ }
+}
