@@ -1,0 +1,27 @@
+{
+ "slug": "20270101-babymon-choom-46",
+ "reel": {
+  "kicker": "베이비몬스터 · 해외 반응은 끝에",
+  "hook": ["32회→46회,", "투어가 또 커졌다"],
+  "hook_en": "BABYMONSTER's tour keeps growing",
+  "hook_photo": "bm-group-pink--yg.jpg",
+  "hook_credit": "YG엔터테인먼트",
+  "hook_focus_y": 0.35,
+  "items": [
+   {"no": "CHOOM", "title": "46회 공연", "sub": "27개 도시로 확장", "en": "CHOOM tour: 46 shows, 27 cities", "photo": "bm-group-party--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.4},
+   {"no": "비교", "title": "+14회", "sub": "첫 월드투어 32회보다", "en": "vs 32 shows on their 1st world tour", "photo": "bm-drip-group--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.35},
+   {"no": "대만", "title": "4월 29·30일", "sub": "가오슝 아레나 첫 단독 공연", "en": "1st Taiwan solo shows, Kaohsiung", "photo": "bm-drip-ahyeon--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.35},
+   {"no": "매진", "title": "상파울루 추가", "sub": "브뤼셀·암스테르담도 매진", "en": "São Paulo sold out, 2nd show added", "photo": "bm-group-pink--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.35},
+   {"no": "3월", "title": "중남미·유럽", "sub": "멕시코시티부터 런던까지", "en": "March: Mexico City to London", "photo": "bm-drip-pharita--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.35},
+   {"no": "4월", "title": "코첼라 무대", "sub": "11·18일 미국 인디오", "en": "Coachella: April 11 & 18", "photo": "bm-group-party--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.4},
+   {"no": "피날레", "title": "서울 KSPO돔", "sub": "5월 7~9일 앙코르 3회", "en": "Seoul finale: KSPO Dome, May 7–9", "photo": "bm-drip-group--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.35},
+   {"no": "해외 반응", "title": "대만 VOCO", "sub": "\"가오슝 2회 추가\" 속보", "en": "TW: 'Kaohsiung adds 2 shows!'", "photo": "bm-group-pink--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.35},
+   {"no": "해외 반응", "title": "영어권 Soompi", "sub": "2027 7개 공연 추가 보도", "en": "Soompi: 7 new 2027 dates", "photo": "bm-group-party--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.4},
+   {"no": "해외 반응", "title": "브라질", "sub": "상파울루 매진 → 1회 더", "en": "BR: São Paulo sold out, one more show", "photo": "bm-drip-group--yg.jpg", "credit": "YG엔터테인먼트", "focus_y": 0.35}
+  ],
+  "outro": ["어느 도시 갈래?", "몬스티즈에게 보내기"],
+  "outro_en": "Send this to a MONSTIEZ friend",
+  "outro_photo": "bm-group-pink--yg.jpg",
+  "outro_credit": "YG엔터테인먼트"
+ }
+}
