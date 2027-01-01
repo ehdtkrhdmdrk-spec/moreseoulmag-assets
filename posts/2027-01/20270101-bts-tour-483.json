@@ -1,0 +1,26 @@
+{
+ "slug": "20270101-bts-tour-483",
+ "reel": {
+  "kicker": "BTS · 해외 반응은 끝에",
+  "hook": ["483만 명,", "빈자리 0"],
+  "hook_en": "4.83M fans, zero empty seats",
+  "hook_photo": "bts-stage--bighit-v.jpg",
+  "hook_credit": "빅히트 뮤직",
+  "hook_focus_y": 0.5,
+  "items": [
+   {"no": "2026", "title": "483만 명", "sub": "30개 도시 관객 합계", "en": "4.83M fans across 30 cities", "photo": "bts-1--bighit.jpg", "credit": "빅히트 뮤직", "focus_y": 0.35},
+   {"no": "매진", "title": "77회 전석", "sub": "올해 공연 전부 매진", "en": "77 shows, every one sold out", "photo": "bts-3--bighit.jpg", "credit": "빅히트 뮤직", "focus_y": 0.35},
+   {"no": "빌보드", "title": "5억8630만 달러", "sub": "연간 투어 역대 최고액", "en": "$586.3M, Billboard year-end record", "photo": "bts-2--bighit.jpg", "credit": "빅히트 뮤직", "focus_y": 0.35},
+   {"no": "최초", "title": "양대 차트 1위", "sub": "빌보드·폴스타 연말 동시", "en": "No.1 on Billboard and Pollstar", "photo": "kpop-bts-mama--bts-official.jpg", "credit": "BTS 공식", "focus_y": 0.4},
+   {"no": "회당", "title": "1244만 달러", "sub": "스타디움 평균의 2배", "en": "$12.44M per show (Pollstar)", "photo": "bts-stage--bighit-v.jpg", "credit": "빅히트 뮤직", "focus_y": 0.5},
+   {"no": "2027", "title": "2월 호주부터", "sub": "3월 홍콩·필리핀까지", "en": "Next: Australia in Feb, HK·PH in Mar", "photo": "bts-1--bighit.jpg", "credit": "빅히트 뮤직", "focus_y": 0.35},
+   {"no": "해외 반응", "title": "미국 버라이어티", "sub": "\"77회 모두 매진\" 보도", "en": "Variety: 4.8M fans, 77 sellouts", "photo": "bts-3--bighit.jpg", "credit": "빅히트 뮤직", "focus_y": 0.35},
+   {"no": "해외 반응", "title": "일본 X", "sub": "\"투어 완주, 고마워\" ♥371", "en": "JP: \"Tour complete! Thank you\"", "photo": "bts-2--bighit.jpg", "credit": "빅히트 뮤직", "focus_y": 0.35},
+   {"no": "해외 반응", "title": "대만 매체", "sub": "\"다음은 2월 호주\" 주목", "en": "TW: all eyes on Australia next", "photo": "bts-stage--bighit-v.jpg", "credit": "빅히트 뮤직", "focus_y": 0.5}
+  ],
+  "outro": ["다음 도시는?", "아미에게 보내기"],
+  "outro_en": "Send this to an ARMY friend",
+  "outro_photo": "kpop-bts-mama--bts-official.jpg",
+  "outro_credit": "BTS 공식"
+ }
+}
