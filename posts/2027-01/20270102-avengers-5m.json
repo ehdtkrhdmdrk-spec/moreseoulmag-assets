@@ -1,0 +1,27 @@
+{
+ "slug": "20270102-avengers-5m",
+ "reel": {
+  "kicker": "박스오피스 · 해외 반응은 끝에",
+  "hook": ["500만 찍었는데", "예매율은 2위?"],
+  "hook_en": "5M admissions, yet No.2 in presales",
+  "hook_photo": "av-poster--marvelkorea-v.jpg",
+  "hook_credit": "마블 코리아",
+  "hook_focus_y": 0.5,
+  "items": [
+   {"no": "1/1 오전 8시", "title": "504만 9877명", "sub": "개봉 17일째 500만 돌파", "en": "5.05M admissions in 17 days", "photo": "auto/cinema-seoul-3--openverse.jpg", "credit": "Eden, Janine and Jim / CC BY 2.0", "focus_y": 0.4},
+   {"no": "속도", "title": "2일 100만", "sub": "4일 200만 · 7일 300만", "en": "1M in 2 days, 3M in 7 days", "photo": "auto/cinema-seoul-4--openverse-v.jpg", "credit": "Author0612 / CC BY-SA 4.0", "focus_y": 0.5},
+   {"no": "독주", "title": "16일 연속 1위", "sub": "개봉 후 한 번도 안 내줘", "en": "No.1 for 16 straight days", "photo": "av-hemsworth--marvelkorea-v.jpg", "credit": "마블 코리아", "focus_y": 0.5},
+   {"no": "비교", "title": "스파이더맨 11일", "sub": "오디세이 13일 · 둠스데이 17일", "en": "Spider-Man took 11 days, Odyssey 13", "photo": "auto/cinema-seoul-5--commons-v.jpg", "credit": "Eden, Janine and Jim / CC BY 2.0", "focus_y": 0.5},
+   {"no": "변수", "title": "예매율 20.9%", "sub": "듄3 27.6%에 1위 내줘", "en": "Dune 3 now leads presales", "photo": "auto/cinema-seoul-1--openverse-v.jpg", "credit": "rawpixel / CC0", "focus_y": 0.5},
+   {"no": "이번 주말", "title": "쿠키 일반관도", "sub": "특별관 전용 논란 뒤 확대", "en": "Post-credit scene in all theaters", "photo": "auto/cinema-seoul-3--openverse.jpg", "credit": "Eden, Janine and Jim / CC BY 2.0", "focus_y": 0.6},
+   {"no": "전 세계", "title": "16.8억 달러", "sub": "2026 개봉작 세계 3위", "en": "$1.68B worldwide, No.3 of 2026", "photo": "av-poster--marvelkorea-v.jpg", "credit": "마블 코리아", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "북미 신기록", "sub": "오프닝 3.65억 달러 1위", "en": "US: record $365.3M opening", "photo": "auto/cinema-seoul-4--openverse-v.jpg", "credit": "Author0612 / CC BY-SA 4.0", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "인도 매체", "sub": "엔드게임 기록 12일 만에", "en": "India: passed Endgame in 12 days", "photo": "auto/cinema-seoul-5--commons-v.jpg", "credit": "Eden, Janine and Jim / CC BY 2.0", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "영어권 유튜브", "sub": "\"입소문에 급락\" 42만 뷰", "en": "\"Brutal box office nosedive\" 426K", "photo": "av-hemsworth--marvelkorea-v.jpg", "credit": "마블 코리아", "focus_y": 0.5}
+  ],
+  "outro": ["너는 봤어?", "같이 볼 친구 태그"],
+  "outro_en": "Tag who you're watching it with",
+  "outro_photo": "av-poster--marvelkorea-v.jpg",
+  "outro_credit": "마블 코리아"
+ }
+}

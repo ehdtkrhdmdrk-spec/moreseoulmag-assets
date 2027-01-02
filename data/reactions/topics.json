@@ -1,42 +1,41 @@
 [
  {
-  "slug": "avengers-doomsday-5m-korea",
-  "en": "Avengers Doomsday box office record",
-  "ja": "アベンジャーズ ドゥームズデイ 興行収入",
-  "zh": "復仇者聯盟 毀滅日 票房",
-  "ko": "어벤져스 둠스데이 500만",
-  "published_after_days": 4,
-  "ja_social": "ドゥームズデイ 興行",
-  "ptt_q": "毀滅日",
+  "slug": "ateez-tokyo-dome-2027",
+  "en": "ATEEZ Tokyo Dome 2027",
+  "ja": "ATEEZ 東京ドーム 2027",
+  "zh": "ATEEZ 東京巨蛋 2027",
+  "ko": "에이티즈 도쿄돔",
+  "published_after_days": 10,
+  "ja_social": "ATEEZ 東京ドーム",
+  "ptt_q": "ATEEZ",
   "ptt_boards": [
-   "movie"
+   "KoreaStar"
   ]
  },
  {
-  "slug": "hwacheon-ice-festival-2027",
-  "en": "Hwacheon Sancheoneo Ice Festival",
-  "ja": "華川 ヤマメ祭り",
-  "zh": "華川山鱒魚冰雪節",
-  "ko": "화천 산천어축제 2027",
-  "published_after_days": 30,
-  "ja_social": "華川 ヤマメ祭り",
-  "ptt_q": "華川",
+  "slug": "ive-national-stadium-2027",
+  "en": "IVE Japan National Stadium concert",
+  "ja": "IVE 国立競技場",
+  "zh": "IVE 國立競技場",
+  "ko": "아이브 국립경기장",
+  "published_after_days": 12,
+  "ja_social": "IVE 国立競技場",
+  "ptt_q": "IVE",
   "ptt_boards": [
-   "Korea"
+   "KoreaStar"
   ]
  },
  {
-  "slug": "musinsa-global-hongkong",
-  "en": "Musinsa global store Hong Kong",
-  "ja": "ムシンサ 香港 台湾",
-  "zh": "MUSINSA 香港 台灣",
-  "ko": "무신사 글로벌스토어 홍콩",
+  "slug": "iu-tokyo-dome-2027",
+  "en": "IU Tokyo Dome 2027 world tour",
+  "ja": "IU 東京ドーム 2027",
+  "zh": "IU 東京巨蛋 2027",
+  "ko": "아이유 도쿄돔",
   "published_after_days": 40,
-  "ja_social": "ムシンサ",
-  "ptt_q": "MUSINSA",
+  "ja_social": "IU 東京ドーム",
+  "ptt_q": "IU",
   "ptt_boards": [
-   "Japan_Travel",
-   "Korea"
+   "KoreaStar"
   ]
  }
 ]
