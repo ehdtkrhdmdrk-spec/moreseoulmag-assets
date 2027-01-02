@@ -1,36 +1,36 @@
 [
  {
-  "slug": "sunrise-ganjeolgot",
+  "slug": "cinema-seoul",
   "queries": [
-   "Ganjeolgot",
-   "Ganjeolgot sunrise",
-   "Ganjeolgot lighthouse"
+   "movie theater seats",
+   "cinema auditorium Korea",
+   "CGV theater"
   ],
-  "count": 4
+  "count": 5
  },
  {
-  "slug": "sunrise-homigot",
+  "slug": "hwacheon-ice",
   "queries": [
-   "Homigot",
-   "Homigot Hand of Harmony",
-   "Homigot sunrise"
+   "Hwacheon Sancheoneo Ice Festival",
+   "Hwacheon ice fishing",
+   "ice fishing festival Korea"
   ],
-  "count": 4
+  "count": 6
  },
  {
-  "slug": "sunrise-jeongdongjin",
+  "slug": "musinsa-store",
   "queries": [
-   "Jeongdongjin",
-   "Jeongdongjin sunrise",
-   "Jeongdongjin beach"
+   "Musinsa store",
+   "Musinsa Standard",
+   "Seongsu-dong shop"
   ],
-  "count": 4
+  "count": 5
  },
  {
-  "slug": "sunrise-seongsan",
+  "slug": "hongkong-street",
   "queries": [
-   "Seongsan Ilchulbong",
-   "Seongsan Ilchulbong sunrise"
+   "Hong Kong Mong Kok street night",
+   "Taipei Ximending street"
   ],
   "count": 4
  }

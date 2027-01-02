@@ -1,81 +1,42 @@
 [
  {
-  "slug": "riize-personal-instagram-0101",
-  "en": "RIIZE members personal Instagram accounts",
-  "ja": "RIIZE 個人 インスタ 開設",
-  "zh": "RIIZE 個人 Instagram 開設",
-  "ko": "라이즈 개인 인스타그램 오픈",
-  "published_after_days": 3,
-  "ja_social": "RIIZE インスタ 開設",
-  "ptt_q": "RIIZE",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "bts-newyear-2027-greeting",
-  "en": "BTS New Year 2027 greeting video ARMY",
-  "ja": "BTS 新年 挨拶 2027",
-  "zh": "防彈少年團 新年 問候 2027",
-  "ko": "방탄소년단 새해 인사 2027",
-  "published_after_days": 3,
-  "ja_social": "BTS 新年 挨拶",
-  "ptt_q": "防彈少年團",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "longshot-mbc-gayo-2026",
-  "en": "LNGSHOT MBC Music Festival 2026 stage",
-  "ja": "LNGSHOT MBC歌謡大祭典 2026",
-  "zh": "LNGSHOT MBC 歌謠大祭典 2026",
-  "ko": "롱샷 가요대제전 무대",
+  "slug": "avengers-doomsday-5m-korea",
+  "en": "Avengers Doomsday box office record",
+  "ja": "アベンジャーズ ドゥームズデイ 興行収入",
+  "zh": "復仇者聯盟 毀滅日 票房",
+  "ko": "어벤져스 둠스데이 500만",
   "published_after_days": 4,
-  "ja_social": "LNGSHOT 歌謡大祭典",
-  "ptt_q": "LNGSHOT",
+  "ja_social": "ドゥームズデイ 興行",
+  "ptt_q": "毀滅日",
   "ptt_boards": [
-   "KoreaStar"
+   "movie"
   ]
  },
  {
-  "slug": "gd-newyear-sheep-2027",
-  "en": "G-Dragon New Year greeting 2027 sheep",
-  "ja": "G-DRAGON 新年 挨拶 2027",
-  "zh": "G-DRAGON 新年 問候 2027",
-  "ko": "지드래곤 새해 인사 복이양",
-  "published_after_days": 3,
-  "ja_social": "G-DRAGON 新年",
-  "ptt_q": "G-DRAGON",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "meovv-izna-mashup-gayo",
-  "en": "MEOVV IZNA mashup MBC Music Festival HANDS UP SIGN",
-  "ja": "MEOVV IZNA 歌謡大祭典 マッシュアップ",
-  "zh": "MEOVV IZNA 歌謠大祭典 混搭",
-  "ko": "미야오 이즈나 매시업 가요대제전",
-  "published_after_days": 4,
-  "ja_social": "MEOVV IZNA 歌謡大祭典"
- },
- {
-  "slug": "korean-fashion-foreign-shoppers-2026",
-  "en": "Musinsa foreign tourists K-fashion Seongsu 2026",
-  "ja": "ムシンサ 外国人 韓国ファッション 聖水",
-  "zh": "Musinsa 外國遊客 韓國服飾 聖水洞",
-  "ko": "무신사 외국인 K패션 성수 2026",
+  "slug": "hwacheon-ice-festival-2027",
+  "en": "Hwacheon Sancheoneo Ice Festival",
+  "ja": "華川 ヤマメ祭り",
+  "zh": "華川山鱒魚冰雪節",
+  "ko": "화천 산천어축제 2027",
   "published_after_days": 30,
-  "ja_social": "ムシンサ 韓国ファッション"
+  "ja_social": "華川 ヤマメ祭り",
+  "ptt_q": "華川",
+  "ptt_boards": [
+   "Korea"
+  ]
  },
  {
-  "slug": "adult-idols-2008-born-2027",
-  "en": "K-pop idols born 2008 turn 20 adult 2027",
-  "ja": "2008年生まれ K-POP アイドル 成人 2027",
-  "zh": "2008年生 韓國偶像 成年 2027",
-  "ko": "2008년생 아이돌 성인 2027",
-  "published_after_days": 3,
-  "ja_social": "2008年生まれ アイドル 成人"
+  "slug": "musinsa-global-hongkong",
+  "en": "Musinsa global store Hong Kong",
+  "ja": "ムシンサ 香港 台湾",
+  "zh": "MUSINSA 香港 台灣",
+  "ko": "무신사 글로벌스토어 홍콩",
+  "published_after_days": 40,
+  "ja_social": "ムシンサ",
+  "ptt_q": "MUSINSA",
+  "ptt_boards": [
+   "Japan_Travel",
+   "Korea"
+  ]
  }
 ]
