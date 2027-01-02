@@ -1,39 +1,65 @@
 [
  {
-  "slug": "ateez-tokyo-dome-2027",
-  "en": "ATEEZ Tokyo Dome 2027",
-  "ja": "ATEEZ 東京ドーム 2027",
-  "zh": "ATEEZ 東京巨蛋 2027",
-  "ko": "에이티즈 도쿄돔",
+  "slug": "park-bo-young-gong-myung-dating",
+  "en": "Park Bo Young Gong Myung dating",
+  "ja": "パク・ボヨン コン・ミョン 熱愛",
+  "zh": "朴寶英 孔明 戀情",
+  "ko": "박보영 공명 열애",
+  "published_after_days": 4,
+  "ja_social": "パク・ボヨン 熱愛",
+  "ptt_q": "朴寶英",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "stray-kids-run-it-seoul-special",
+  "en": "Stray Kids RUN IT SEOUL SPECIAL Gocheok Dome",
+  "ja": "Stray Kids ソウル 高尺ドーム",
+  "zh": "Stray Kids 首爾 高尺巨蛋",
+  "ko": "스트레이 키즈 고척돔",
+  "published_after_days": 6,
+  "ja_social": "スキズ 高尺ドーム",
+  "ptt_q": "Stray Kids",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "ive-yujin-allday-woochan-only-one",
+  "en": "IVE Yujin ALLDAY PROJECT Woochan Only One",
+  "ja": "アン・ユジン ウチャン Only One",
+  "zh": "安宥真 宇燦 Only One",
+  "ko": "안유진 우찬 Only One",
+  "published_after_days": 5,
+  "ja_social": "ユジン ウチャン",
+  "ptt_q": "安宥真",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "longshot-ishowspeed-gayo-2",
+  "en": "LNGSHOT IShowSpeed MBC Gayo Daejejeon",
+  "ja": "LNGSHOT IShowSpeed",
+  "zh": "LNGSHOT IShowSpeed",
+  "ko": "롱샷 스피드 가요대제전",
+  "published_after_days": 6,
+  "ja_social": "LNGSHOT スピード",
+  "ptt_q": "LNGSHOT",
+  "ptt_boards": [
+   "KoreaStar"
+  ]
+ },
+ {
+  "slug": "extinctions-sm-debut",
+  "en": "EXTINCTIONS SM Entertainment new boy group debut January 11",
+  "ja": "SM 新人ボーイズグループ デビュー 2027",
+  "zh": "SM 新男團 出道 2027",
+  "ko": "SM 신인 보이그룹 엑스틴스 데뷔",
   "published_after_days": 10,
-  "ja_social": "ATEEZ 東京ドーム",
-  "ptt_q": "ATEEZ",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "ive-national-stadium-2027",
-  "en": "IVE Japan National Stadium concert",
-  "ja": "IVE 国立競技場",
-  "zh": "IVE 國立競技場",
-  "ko": "아이브 국립경기장",
-  "published_after_days": 12,
-  "ja_social": "IVE 国立競技場",
-  "ptt_q": "IVE",
-  "ptt_boards": [
-   "KoreaStar"
-  ]
- },
- {
-  "slug": "iu-tokyo-dome-2027",
-  "en": "IU Tokyo Dome 2027 world tour",
-  "ja": "IU 東京ドーム 2027",
-  "zh": "IU 東京巨蛋 2027",
-  "ko": "아이유 도쿄돔",
-  "published_after_days": 40,
-  "ja_social": "IU 東京ドーム",
-  "ptt_q": "IU",
+  "ja_social": "SM 新人 デビュー",
+  "ptt_q": "SM新人",
   "ptt_boards": [
    "KoreaStar"
   ]
