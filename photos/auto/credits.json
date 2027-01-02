@@ -718,5 +718,59 @@
   "page": "https://commons.wikimedia.org/w/index.php?curid=3759186",
   "source": "openverse",
   "query": "Jeongdongjin"
+ },
+ "cinema-seoul-1--openverse.jpg": {
+  "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NzA4MzAwLWltYWdlLWt3dnY3NW1uLmpwZw.jpg",
+  "title": "Free movie theater seats, close",
+  "author": null,
+  "license": "CC CC0 1.0",
+  "page": "https://www.rawpixel.com/image/5906688/photo-image-public-domain-red-free",
+  "source": "openverse",
+  "query": "movie theater seats"
+ },
+ "cinema-seoul-2--openverse.jpg": {
+  "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTEzMDUwMy1pbWFnZS1rd3Z5NGd1MC5qcGc.jpg",
+  "title": "Free movie theater seats photo",
+  "author": null,
+  "license": "CC CC0 1.0",
+  "page": "https://www.rawpixel.com/image/5925275/photo-image-light-public-domain-red",
+  "source": "openverse",
+  "query": "movie theater seats"
+ },
+ "cinema-seoul-3--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Movie_Theater_Seats_%2854279616727%29.jpg",
+  "title": "Movie Theater Seats (54279616727)",
+  "author": "Eden, Janine and Jim from New York City",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=158438756",
+  "source": "openverse",
+  "query": "movie theater seats"
+ },
+ "cinema-seoul-4--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Luxury_Movie_Theater_Seats.jpg",
+  "title": "Luxury Movie Theater Seats",
+  "author": "Author0612",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=108141931",
+  "source": "openverse",
+  "query": "movie theater seats"
+ },
+ "cinema-seoul-5--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Empty_Movie_Theater_Seats_%2854279616742%29.jpg/1920px-Empty_Movie_Theater_Seats_%2854279616742%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Empty Movie Theater Seats (54279616742).jpg",
+  "author": "Eden, Janine and Jim from New York City",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Empty_Movie_Theater_Seats_(54279616742).jpg",
+  "source": "commons",
+  "query": "movie theater seats"
+ },
+ "musinsa-store-1--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Snowy_shopping_street_in_Seongsu-dong.jpg/1920px-Snowy_shopping_street_in_Seongsu-dong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Snowy shopping street in Seongsu-dong.jpg",
+  "author": "CartoonChess",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Snowy_shopping_street_in_Seongsu-dong.jpg",
+  "source": "commons",
+  "query": "Seongsu-dong shop"
  }
 }
