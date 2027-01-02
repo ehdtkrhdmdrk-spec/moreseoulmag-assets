@@ -1,0 +1,27 @@
+{
+ "slug": "20270102-japan-dome-2027",
+ "reel": {
+  "kicker": "K-POP · 해외 반응은 끝에",
+  "hook": ["2027 일본 돔", "누가 가?"],
+  "hook_en": "Who's playing Japan's domes in 2027?",
+  "hook_photo": "auto/tokyo-dome-2--openverse-v.jpg",
+  "hook_credit": "Lukas / CC BY 2.0",
+  "hook_focus_y": 0.5,
+  "items": [
+   {"no": "5/12~13", "title": "에이티즈 도쿄돔", "sub": "데뷔 후 첫 입성 · 2회", "en": "ATEEZ: first Tokyo Dome, 2 nights", "photo": "auto/tokyo-dome-1--openverse-v.jpg", "credit": "DX Broadrec / CC BY-SA 3.0", "focus_y": 0.5},
+   {"no": "약 5.5만 석", "title": "1만6500엔", "sub": "업그레이드석 2만7500엔", "en": "Tickets ¥16,500, upgrade ¥27,500", "photo": "auto/tokyo-dome-2--openverse-v.jpg", "credit": "Lukas / CC BY 2.0", "focus_y": 0.5},
+   {"no": "7/3~4", "title": "아이브 국립경기장", "sub": "약 6.7만 석 · 2회", "en": "IVE: Japan National Stadium, 67K", "photo": "ive-cover--ivestarship-v.jpg", "credit": "스타쉽 엔터테인먼트", "focus_y": 0.5},
+   {"no": "최단", "title": "데뷔 5년 7개월", "sub": "해외 가수 중 가장 빨리(소속사)", "en": "Fastest overseas act to get there", "photo": "kpop-tokyostadium--commons-v.jpg", "credit": "Dick Thomas Johnson / CC BY 2.0", "focus_y": 0.5},
+   {"no": "6/30~7/1", "title": "미사모 도쿄돔", "sub": "2년 만의 투어 마지막 2회", "en": "MISAMO: Tokyo Dome tour finale", "photo": "auto/tokyo-dome-1--openverse-v.jpg", "credit": "DX Broadrec / CC BY-SA 3.0", "focus_y": 0.5},
+   {"no": "최초", "title": "아이유 도쿄돔", "sub": "한국 여성 솔로 첫 단독", "en": "IU: first Korean female soloist", "photo": "auto/tokyo-dome-2--openverse-v.jpg", "credit": "Lukas / CC BY 2.0", "focus_y": 0.5},
+   {"no": "전례", "title": "남성 솔로는 비", "sub": "2007년 도쿄돔 단독", "en": "Rain did it as a male soloist in 2007", "photo": "kpop-kyocera--commons-v.jpg", "credit": "redlegsfan21 / CC BY-SA 2.0", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "영어권 팬", "sub": "\"아티스트의 꿈의 무대\" ♥16", "en": "\"Such an important goal for artists\"", "photo": "auto/tokyo-dome-1--openverse-v.jpg", "credit": "DX Broadrec / CC BY-SA 3.0", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "일본 댓글", "sub": "\"국립 문턱 낮아진 느낌\" ♥97", "en": "JP: \"The stadium feels easier now\"", "photo": "kpop-tokyostadium--commons-v.jpg", "credit": "Dick Thomas Johnson / CC BY 2.0", "focus_y": 0.5},
+   {"no": "해외 반응", "title": "대만 PTT", "sub": "IU 타이베이 예매 글 42추", "en": "TW: IU Taipei ticket thread, 42 ups", "photo": "auto/tokyo-dome-2--openverse-v.jpg", "credit": "Lukas / CC BY 2.0", "focus_y": 0.5}
+  ],
+  "outro": ["너는 어디 갈래?", "같이 갈 친구 태그"],
+  "outro_en": "Tag your concert buddy",
+  "outro_photo": "auto/tokyo-dome-2--openverse-v.jpg",
+  "outro_credit": "Lukas / CC BY 2.0"
+ }
+}

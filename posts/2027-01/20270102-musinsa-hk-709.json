@@ -2,24 +2,110 @@
  "slug": "20270102-musinsa-hk-709",
  "reel": {
   "kicker": "K패션 · 해외 반응은 끝에",
-  "hook": ["홍콩 +709%", "무신사에 무슨 일?"],
+  "hook": [
+   "홍콩 +709%",
+   "무신사에 무슨 일?"
+  ],
   "hook_en": "Musinsa sales in Hong Kong: +709%",
   "hook_photo": "auto/musinsa-store-1--commons-v.jpg",
   "hook_credit": "CartoonChess / CC BY-SA 4.0",
   "hook_focus_y": 0.5,
   "items": [
-   {"no": "겨울 블프", "title": "4132억 원", "sub": "무진장 세일 첫 4천억 돌파", "en": "₩413.2B in one winter sale", "photo": "auto/myeongdong-street-1--commons.jpg", "credit": "Izzatfikry99 / CC BY 4.0", "focus_y": 0.45},
-   {"no": "판매", "title": "820만 개", "sub": "세일 기간 팔린 상품 수", "en": "8.2M items sold", "photo": "auto/seongsu-3--commons-v.jpg", "credit": "CartoonChess / CC BY-SA 4.0", "focus_y": 0.5},
-   {"no": "해외 세일", "title": "거래액 +67%", "sub": "글로벌스토어 몬스터세일", "en": "Global store sale +67%", "photo": "auto/myeongdong-night-1--commons-v.jpg", "credit": "Sgroey / CC BY-SA 4.0", "focus_y": 0.5},
-   {"no": "나라별", "title": "대만 +387%", "sub": "홍콩 +709% 다음으로 급증", "en": "Taiwan +387%, right behind HK", "photo": "auto/seongsu-1--commons-v.jpg", "credit": "CartoonChess / CC BY-SA 4.0", "focus_y": 0.5},
-   {"no": "잘 팔린 것", "title": "러닝화 +157%", "sub": "슬리퍼 +142%도 급증", "en": "Running shoes +157%, slippers +142%", "photo": "auto/myeongdong-night-3--commons-v.jpg", "credit": "Sgroey / CC BY-SA 4.0", "focus_y": 0.5},
-   {"no": "매장", "title": "외국인 56%", "sub": "명동·홍대·성수점 거래 비중", "en": "56% of sales at 3 Seoul stores", "photo": "auto/musinsa-store-1--commons-v.jpg", "credit": "CartoonChess / CC BY-SA 4.0", "focus_y": 0.5},
-   {"no": "다음", "title": "대만 지사", "sub": "5년간 매장 15개 목표", "en": "Taiwan branch, 15 stores in 5 years", "photo": "auto/seongsu-3--commons-v.jpg", "credit": "CartoonChess / CC BY-SA 4.0", "focus_y": 0.5},
-   {"no": "해외 반응", "title": "일본 X", "sub": "\"올영에 없는 브랜드\" ♥15", "en": "JP: \"Brands Olive Young lacks\"", "photo": "auto/myeongdong-street-1--commons.jpg", "credit": "Izzatfikry99 / CC BY 4.0", "focus_y": 0.6},
-   {"no": "해외 반응", "title": "일본 1위", "sub": "해외 회원·거래액 최다 국가", "en": "Japan: No.1 market by members", "photo": "auto/myeongdong-night-1--commons-v.jpg", "credit": "Sgroey / CC BY-SA 4.0", "focus_y": 0.5},
-   {"no": "해외 반응", "title": "영어권 매체", "sub": "\"스탠다드 2027 매장 40개\"", "en": "\"40 new Musinsa Standard stores\"", "photo": "auto/seongsu-1--commons-v.jpg", "credit": "CartoonChess / CC BY-SA 4.0", "focus_y": 0.5}
+   {
+    "no": "겨울 블프",
+    "title": "4132억 원",
+    "sub": "무진장 세일 첫 4천억 돌파",
+    "en": "₩413.2B in one winter sale",
+    "photo": "auto/myeongdong-street-1--commons.jpg",
+    "credit": "Izzatfikry99 / CC BY 4.0",
+    "focus_y": 0.45
+   },
+   {
+    "no": "판매",
+    "title": "820만 개",
+    "sub": "세일 기간 팔린 상품 수",
+    "en": "8.2M items sold",
+    "photo": "auto/seongsu-3--commons-v.jpg",
+    "credit": "CartoonChess / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 세일",
+    "title": "거래액 +67%",
+    "sub": "글로벌스토어 몬스터세일",
+    "en": "Global store sale +67%",
+    "photo": "auto/myeongdong-night-1--commons-v.jpg",
+    "credit": "Sgroey / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "나라별",
+    "title": "대만 +387%",
+    "sub": "홍콩 +709% 다음으로 급증",
+    "en": "Taiwan +387%, right behind HK",
+    "photo": "auto/myeongdong-night-3--commons-v.jpg",
+    "credit": "Sgroey / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "잘 팔린 것",
+    "title": "러닝화 +157%",
+    "sub": "슬리퍼 +142%도 급증",
+    "en": "Running shoes +157%, slippers +142%",
+    "photo": "auto/seongsu-3--commons-v.jpg",
+    "credit": "CartoonChess / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "매장",
+    "title": "외국인 56%",
+    "sub": "명동·홍대·성수점 거래 비중",
+    "en": "56% of sales at 3 Seoul stores",
+    "photo": "auto/musinsa-store-1--commons-v.jpg",
+    "credit": "CartoonChess / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "다음",
+    "title": "대만 지사",
+    "sub": "5년간 매장 15개 목표",
+    "en": "Taiwan branch, 15 stores in 5 years",
+    "photo": "auto/myeongdong-street-1--commons.jpg",
+    "credit": "Izzatfikry99 / CC BY 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 X",
+    "sub": "\"올영에 없는 브랜드\" ♥15",
+    "en": "JP: \"Brands Olive Young lacks\"",
+    "photo": "auto/myeongdong-street-1--commons.jpg",
+    "credit": "Izzatfikry99 / CC BY 4.0",
+    "focus_y": 0.6
+   },
+   {
+    "no": "해외 반응",
+    "title": "일본 1위",
+    "sub": "해외 회원·거래액 최다 국가",
+    "en": "Japan: No.1 market by members",
+    "photo": "auto/myeongdong-night-1--commons-v.jpg",
+    "credit": "Sgroey / CC BY-SA 4.0",
+    "focus_y": 0.5
+   },
+   {
+    "no": "해외 반응",
+    "title": "영어권 매체",
+    "sub": "\"스탠다드 2027 매장 40개\"",
+    "en": "\"40 new Musinsa Standard stores\"",
+    "photo": "auto/myeongdong-night-3--commons-v.jpg",
+    "credit": "Sgroey / CC BY-SA 4.0",
+    "focus_y": 0.5
+   }
   ],
-  "outro": ["너의 무신사템?", "서울 쇼핑 메이트 태그"],
+  "outro": [
+   "너의 무신사템?",
+   "서울 쇼핑 메이트 태그"
+  ],
   "outro_en": "Tag your Seoul shopping buddy",
   "outro_photo": "auto/musinsa-store-1--commons-v.jpg",
   "outro_credit": "CartoonChess / CC BY-SA 4.0"
