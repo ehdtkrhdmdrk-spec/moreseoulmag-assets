@@ -1,6 +1,44 @@
 {
- "collected_at": "2027-01-02T20:35:23.130296+09:00",
+ "collected_at": "2027-01-03T02:27:39.204110+09:00",
  "posts": [
+  {
+   "id": "17941206909419537",
+   "caption": "한국 패션, 너라면 뭐부터 사 갈래?\n\n▪️ 무신사 무진장 겨울 블프 4132억 원·820만 개(첫 4천억)\n▪️ 같은 기간 글로벌스토어 몬스터세일 거래액 +67%\n▪️ 홍콩 +709% · 대만 +387%\n▪️ 러닝화 +157% · 슬리퍼 +142% · 스포츠 아우터 +91%\n▪️ 명동·홍대·성수점 거래 56%가 외국인(12/10 기준)\n▪️ 2026년 7월 대만 지사, 5년간 매장 15개 목표\n\n홍콩 친구한테 보내 줘 👇\n📷 CartoonChess·Sgroey(CC BY-SA 4.0)·Izzatfikry99(CC BY 4.0) / Wikimedia Commons · 정보: 이코노미스트 12/4, 비바100 12/28, 머니투데이방송 9/21\n\n#무신사 #Musinsa #K패션 #韓國服飾",
+   "comments_count": 0,
+   "like_count": 0,
+   "media_product_type": "REELS",
+   "media_type": "VIDEO",
+   "permalink": "https://www.instagram.com/reel/DhsYoRRpcdT/",
+   "timestamp": "2027-01-02T12:33:13+0000",
+   "poll": {
+    "poll_attachment": {
+     "option_a": "아우터",
+     "option_b": "러닝화",
+     "option_a_votes_percentage": 0,
+     "option_b_votes_percentage": 0,
+     "total_votes": 0,
+     "option_c": "슬리퍼",
+     "option_c_votes_percentage": 0,
+     "expiration_timestamp": "2027-01-05T12:33:21+0000"
+    }
+   },
+   "kst": "2027-01-02T21:33:13+09:00",
+   "format": "릴스",
+   "slot": "21시30",
+   "first_line": "한국 패션, 너라면 뭐부터 사 갈래?",
+   "first_len": 20,
+   "insights": {
+    "reach": 129,
+    "views": 139,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0,
+    "ig_reels_avg_watch_time": 2509,
+    "ig_reels_video_view_total_time": 323664
+   }
+  },
   {
    "id": "18106328672671983",
    "caption": "2027 일본 돔 공연, 너라면 어디 갈래?\n\n▪️ 에이티즈: 5/12~13 도쿄돔, 데뷔 후 첫 입성(약 5.5만 석)\n▪️ 티켓 1만6500엔, 업그레이드석 2만7500엔\n▪️ 아이브: 7/3~4 국립경기장(약 6.7만 석), 데뷔 5년 7개월 만\n▪️ 미사모: 6/30~7/1 도쿄돔, 2년 만의 투어 마지막\n▪️ 아이유: 한국 여성 솔로 첫 도쿄돔 단독(남성 솔로는 2007년 비)\n\n같이 갈 친구 태그해 👇\n📷 Lukas(CC BY 2.0)·DX Broadrec(CC BY-SA 3.0)·Dick Thomas Johnson(CC BY 2.0)·redlegsfan21(CC BY-SA 2.0) / Wikimedia Commons · 스타쉽 엔터테인먼트 · 정보: 전자신문·스포츠경향 12/24~25, Metropolis, 11/23 스포츠경향\n\n#에이티즈 #아이브 #도쿄돔 #kpop",
@@ -30,15 +68,15 @@
    "first_line": "2027 일본 돔 공연, 너라면 어디 갈래?",
    "first_len": 24,
    "insights": {
-    "reach": 116,
-    "views": 125,
+    "reach": 125,
+    "views": 132,
     "likes": 0,
     "comments": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0,
-    "ig_reels_avg_watch_time": 6364,
-    "ig_reels_video_view_total_time": 731929
+    "ig_reels_avg_watch_time": 6487,
+    "ig_reels_video_view_total_time": 797973
    }
   },
   {
@@ -88,15 +126,15 @@
    "first_line": "베몬 투어 또 늘었다,, 이번엔 대만까지",
    "first_len": 22,
    "insights": {
-    "reach": 274,
-    "views": 290,
+    "reach": 283,
+    "views": 298,
     "likes": 17,
     "comments": 0,
     "saved": 2,
     "shares": 2,
     "total_interactions": 23,
-    "ig_reels_avg_watch_time": 4872,
-    "ig_reels_video_view_total_time": 1330193
+    "ig_reels_avg_watch_time": 5072,
+    "ig_reels_video_view_total_time": 1420282
    }
   },
   {
@@ -146,15 +184,15 @@
    "first_line": "483만 명이 왔는데 빈자리는 한 번도 없었다",
    "first_len": 25,
    "insights": {
-    "reach": 208,
-    "views": 242,
+    "reach": 210,
+    "views": 244,
     "likes": 4,
     "comments": 0,
     "saved": 1,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 8719,
-    "ig_reels_video_view_total_time": 1822272
+    "ig_reels_avg_watch_time": 8749,
+    "ig_reels_video_view_total_time": 1846056
    }
   },
   {
@@ -1497,35 +1535,6 @@
     "total_interactions": 1,
     "ig_reels_avg_watch_time": 3916,
     "ig_reels_video_view_total_time": 19582
-   }
-  },
-  {
-   "id": "18105466985383723",
-   "caption": "손석구 돈키호테 액션씬, 에이타 덕분이었다? 🎬\n넷플릭스 푸른길 비하인드와 해외 반응: 손석구·나가야마 에이타 글로벌 1위, 대만·일본·홍콩·미국 반응 정리\n덤: 대만 팬들이 찾아낸 ’노다메 칸타빌레‘ 커플 재회\n📌 정주행 전에 저장해두기\n💬 결말, 울었다 vs 아쉬웠다?\n🔁 아직 안 본 친구한테 보내기\n👉 K이슈의 해외 반응까지, 팔로우하면 매일 @moreseoulmag\n\nEN: The Blue Road (Netflix) — behind the scenes & reactions from Taiwan, Japan, HK\nJP: 『ザ・ブルー・ロード』撮影秘話と台湾・日本・香港の反応\n中文: 《罪藍之路》幕後花絮與台灣、日本、香港反應\n.\n.\n.\n#푸른길 #손석구 #kdramarecs #韓国好きな人と繋がりたい #韓國",
-   "comments_count": 0,
-   "like_count": 14,
-   "media_product_type": "FEED",
-   "media_type": "CAROUSEL_ALBUM",
-   "permalink": "https://www.instagram.com/p/Dgr2leGk7nx/",
-   "timestamp": "2026-12-08T11:03:37+0000",
-   "poll": {
-    "poll_attachment": null
-   },
-   "kst": "2026-12-08T20:03:37+09:00",
-   "format": "카드",
-   "slot": "20시",
-   "first_line": "손석구 돈키호테 액션씬, 에이타 덕분이었다? 🎬",
-   "first_len": 26,
-   "insights": {
-    "reach": 176,
-    "views": 383,
-    "likes": 14,
-    "comments": 0,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 16,
-    "follows": 1,
-    "profile_visits": 5
    }
   }
  ]
