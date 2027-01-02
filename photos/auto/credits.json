@@ -826,5 +826,23 @@
   "page": "https://commons.wikimedia.org/wiki/File:Hwacheon-Chuncheon_Border_Sign_in_ROK_National_Route_46_Suin_Tunnel-Chugok_Tway_Intersection(Westward_Dir).jpg",
   "source": "commons",
   "query": "Hwacheon"
+ },
+ "tokyo-dome-1--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Tokyo_Dome_2007-2.jpg",
+  "title": "Tokyo Dome 2007-2",
+  "author": "User:DX Broadrec",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=2689611",
+  "source": "openverse",
+  "query": "Tokyo Dome"
+ },
+ "tokyo-dome-2--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Tokyo_Dome_night.jpg",
+  "title": "Tokyo Dome night",
+  "author": "Lukas",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=4026560",
+  "source": "openverse",
+  "query": "Tokyo Dome"
  }
 }
