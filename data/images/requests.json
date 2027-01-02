@@ -1,37 +1,21 @@
 [
  {
-  "slug": "cinema-seoul",
+  "slug": "hwacheon-ice2",
   "queries": [
-   "movie theater seats",
-   "cinema auditorium Korea",
-   "CGV theater"
-  ],
-  "count": 5
- },
- {
-  "slug": "hwacheon-ice",
-  "queries": [
-   "Hwacheon Sancheoneo Ice Festival",
-   "Hwacheon ice fishing",
-   "ice fishing festival Korea"
+   "Hwacheon",
+   "Sancheoneo",
+   "ice fishing Korea winter",
+   "Hwacheon-gun"
   ],
   "count": 6
  },
  {
-  "slug": "musinsa-store",
+  "slug": "korea-winter-fest",
   "queries": [
-   "Musinsa store",
-   "Musinsa Standard",
-   "Seongsu-dong shop"
+   "Pyeongchang Trout Festival",
+   "Korea winter festival ice",
+   "Seoul Plaza ice rink"
   ],
-  "count": 5
- },
- {
-  "slug": "hongkong-street",
-  "queries": [
-   "Hong Kong Mong Kok street night",
-   "Taipei Ximending street"
-  ],
-  "count": 4
+  "count": 6
  }
 ]
