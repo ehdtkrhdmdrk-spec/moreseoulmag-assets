@@ -772,5 +772,59 @@
   "page": "https://commons.wikimedia.org/wiki/File:Snowy_shopping_street_in_Seongsu-dong.jpg",
   "source": "commons",
   "query": "Seongsu-dong shop"
+ },
+ "hwacheon-ice2-1--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/ROKS_Hwacheon_in_counter-terror_training_October_2015.jpg",
+  "title": "ROKS Hwacheon in counter-terror training October 2015",
+  "author": "Republic of Korea Armed Forces",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=44649053",
+  "source": "openverse",
+  "query": "Hwacheon"
+ },
+ "hwacheon-ice2-2--openverse.jpg": {
+  "url": "https://live.staticflickr.com/1014/4609421846_a11503fc5d_b.jpg",
+  "title": "Hwacheon Ice Festival_037",
+  "author": "Friar's Balsam",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/25869855@N04/4609421846",
+  "source": "openverse",
+  "query": "Hwacheon"
+ },
+ "hwacheon-ice2-3--openverse.jpg": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Hwacheon-map.png",
+  "title": "Hwacheon-map",
+  "author": "Asfreeas",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=19160518",
+  "source": "openverse",
+  "query": "Hwacheon"
+ },
+ "hwacheon-ice2-4--openverse.jpg": {
+  "url": "https://live.staticflickr.com/1094/4609430338_6a0ec9eb28_b.jpg",
+  "title": "Hwacheon Ice Festival_050",
+  "author": "Friar's Balsam",
+  "license": "CC BY 2.0",
+  "page": "https://www.flickr.com/photos/25869855@N04/4609430338",
+  "source": "openverse",
+  "query": "Hwacheon"
+ },
+ "hwacheon-ice2-5--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Exterior_of_Hwacheon_KSPO_home_ground.jpg/1920px-Exterior_of_Hwacheon_KSPO_home_ground.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Exterior of Hwacheon KSPO home ground.jpg",
+  "author": "Haena96",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Hwacheon_KSPO_home_ground.jpg",
+  "source": "commons",
+  "query": "Hwacheon"
+ },
+ "hwacheon-ice2-6--commons.jpg": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hwacheon-Chuncheon_Border_Sign_in_ROK_National_Route_46_Suin_Tunnel-Chugok_Tway_Intersection%28Westward_Dir%29.jpg/1920px-Hwacheon-Chuncheon_Border_Sign_in_ROK_National_Route_46_Suin_Tunnel-Chugok_Tway_Intersection%28Westward_Dir%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "title": "File:Hwacheon-Chuncheon Border Sign in ROK National Route 46 Suin Tunnel-Chugok Tway Intersection(Westward Dir).jpg",
+  "author": "Jhcbs1019",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hwacheon-Chuncheon_Border_Sign_in_ROK_National_Route_46_Suin_Tunnel-Chugok_Tway_Intersection(Westward_Dir).jpg",
+  "source": "commons",
+  "query": "Hwacheon"
  }
 }
